@@ -1,0 +1,162 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "survival-challenge/oneblock-reborn",
+  "title": "OneBlock Reborn 1.1.6 (Gamerz_Riot)",
+  "updated": "2026-10-29",
+  "brief": "You stand on a single block floating in the sky. Mining it makes a new block appear in its place a moment later (sometimes a chest or a mob); the first blocks are a short tutorial, after which you advance through phases with new kinds of blocks. Mine as many blocks as you can and build a safe platform: falling into the void kills you. No need to open the settings menu.",
+  "survival": "The difficulty is hard: falling into the void kills you at once, and so do the monsters that appear on your\nplatform. A single death ends the run.",
+  "setup": [
+    "difficulty hard",
+    "gamemode survival @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "tp @s 0.5 61 0.5",
+    "spawnpoint @s 0 61 0"
+  ],
+  "stages": [
+    {
+      "id": "phase-2",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Up to phase 2 and beyond",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": {
+        "type": "stat",
+        "stat": [
+          "custom"
+        ],
+        "ids": [
+          "minecraft:deaths"
+        ],
+        "min": 1
+      },
+      "tasks": [
+        {
+          "id": "RF050",
+          "title": "Total progress 50",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 51
+          }
+        },
+        {
+          "id": "RF100",
+          "title": "Total progress 100",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 101
+          }
+        },
+        {
+          "id": "RF150",
+          "title": "Total progress 150",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 151
+          }
+        },
+        {
+          "id": "RF200",
+          "title": "Total progress 200",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 201
+          }
+        },
+        {
+          "id": "RF250",
+          "title": "Total progress 250",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 251
+          }
+        },
+        {
+          "id": "RF300",
+          "title": "Total progress 300",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 301
+          }
+        },
+        {
+          "id": "RF350",
+          "title": "Total progress 350",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 351
+          }
+        },
+        {
+          "id": "RF400",
+          "title": "Total progress 400",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 401
+          }
+        },
+        {
+          "id": "RF450",
+          "title": "Total progress 450",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 451
+          }
+        },
+        {
+          "id": "RF500",
+          "title": "Total progress 500",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=gz-a4-block,limit=1]",
+            "objective": "gz-a4-riot",
+            "min": 501
+          }
+        }
+      ]
+    }
+  ]
+}

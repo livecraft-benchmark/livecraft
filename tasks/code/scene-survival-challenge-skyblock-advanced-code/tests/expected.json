@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "schema_version": 1,
+    "seed": 0,
+    "world_path": "/opt/scene/world.zip",
+    "world_sha256": "545c7fb592bdaabf735a7ca2710621059cd157f49f30a10dfc822670c3894724",
+    "resolution": [
+      960,
+      540
+    ],
+    "gui_scale": 2,
+    "max_episode_ticks": 576000,
+    "max_action_ticks": 400
+  },
+  "mainline": {
+    "setting": "stage",
+    "stage": "island",
+    "on_load": [],
+    "spec": "/opt/scene/eval.json",
+    "death_limit": 50
+  }
+}

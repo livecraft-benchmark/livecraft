@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "dropper/the-hardest-dropper",
+  "name": "The Hardest Dropper",
+  "creator": "DrJones4",
+  "category": "dropper",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.17.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    3,
+    3
+  ],
+  "length": {
+    "levels": 7,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "land_in_water",
+    "checkpoint"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/dropper-maps/the-hardest-dropper"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/dropper-maps/the-hardest-dropper"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

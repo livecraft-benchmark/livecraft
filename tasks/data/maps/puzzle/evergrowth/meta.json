@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "puzzle/evergrowth",
+  "name": "Evergrowth",
+  "creator": "Gamemode 4",
+  "category": "puzzle",
+  "artifact": "world",
+  "tags": [
+    "block-pushing",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": "https://www.curseforge.com/minecraft/worlds/evergrowth",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "unknown",
+  "success_signals": [],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/evergrowth"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 952818,
+    "file_id": 5657449
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

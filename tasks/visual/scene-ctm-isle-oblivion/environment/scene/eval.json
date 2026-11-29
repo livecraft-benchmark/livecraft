@@ -1,0 +1,721 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "ctm/isle-oblivion",
+  "title": "Isle Oblivion (DINOCREATOR & Phoraxe)",
+  "updated": "2026-10-29",
+  "brief": "A beginner-friendly open survival Complete-the-Monument map on a large island. Explore the themed areas, find the 16 coloured wools in their chests and place each one on its matching slot of the Serenity Monument in the middle of the island. Areas can be done in any order. Do not craft or dye wool; dying drops your items.",
+  "setup": [
+    "difficulty normal",
+    "gamemode survival @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "spawnpoint @s 212 11 266",
+    "tp @s 212 11 266 0 45",
+    "forceload add -45 336 -20 360"
+  ],
+  "stages": [
+    {
+      "id": "monument",
+      "sets": [
+        "full"
+      ],
+      "title": "Full monument (16 wools)",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "Each wool scores twice: once when you obtain it and once when it is placed on its monument slot, in any order.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "pink-got",
+          "title": "Obtain pink wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:pink_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -31,
+                  50,
+                  341
+                ],
+                "block": "minecraft:pink_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pink",
+          "title": "Place pink wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -31,
+              50,
+              341
+            ],
+            "block": "minecraft:pink_wool"
+          }
+        },
+        {
+          "id": "magenta-got",
+          "title": "Obtain magenta wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:magenta_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -28,
+                  50,
+                  342
+                ],
+                "block": "minecraft:magenta_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "magenta",
+          "title": "Place magenta wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -28,
+              50,
+              342
+            ],
+            "block": "minecraft:magenta_wool"
+          }
+        },
+        {
+          "id": "purple-got",
+          "title": "Obtain purple wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:purple_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -26,
+                  50,
+                  344
+                ],
+                "block": "minecraft:purple_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "purple",
+          "title": "Place purple wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -26,
+              50,
+              344
+            ],
+            "block": "minecraft:purple_wool"
+          }
+        },
+        {
+          "id": "blue-got",
+          "title": "Obtain blue wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blue_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -25,
+                  50,
+                  347
+                ],
+                "block": "minecraft:blue_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "blue",
+          "title": "Place blue wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -25,
+              50,
+              347
+            ],
+            "block": "minecraft:blue_wool"
+          }
+        },
+        {
+          "id": "light-blue-got",
+          "title": "Obtain light blue wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:light_blue_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -25,
+                  50,
+                  351
+                ],
+                "block": "minecraft:light_blue_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "light-blue",
+          "title": "Place light blue wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -25,
+              50,
+              351
+            ],
+            "block": "minecraft:light_blue_wool"
+          }
+        },
+        {
+          "id": "cyan-got",
+          "title": "Obtain cyan wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:cyan_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -26,
+                  50,
+                  354
+                ],
+                "block": "minecraft:cyan_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cyan",
+          "title": "Place cyan wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -26,
+              50,
+              354
+            ],
+            "block": "minecraft:cyan_wool"
+          }
+        },
+        {
+          "id": "green-got",
+          "title": "Obtain green wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:green_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -28,
+                  50,
+                  356
+                ],
+                "block": "minecraft:green_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "green",
+          "title": "Place green wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -28,
+              50,
+              356
+            ],
+            "block": "minecraft:green_wool"
+          }
+        },
+        {
+          "id": "lime-got",
+          "title": "Obtain lime wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:lime_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -31,
+                  50,
+                  357
+                ],
+                "block": "minecraft:lime_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lime",
+          "title": "Place lime wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -31,
+              50,
+              357
+            ],
+            "block": "minecraft:lime_wool"
+          }
+        },
+        {
+          "id": "yellow-got",
+          "title": "Obtain yellow wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:yellow_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -35,
+                  50,
+                  357
+                ],
+                "block": "minecraft:yellow_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "yellow",
+          "title": "Place yellow wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -35,
+              50,
+              357
+            ],
+            "block": "minecraft:yellow_wool"
+          }
+        },
+        {
+          "id": "orange-got",
+          "title": "Obtain orange wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:orange_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -38,
+                  50,
+                  356
+                ],
+                "block": "minecraft:orange_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "orange",
+          "title": "Place orange wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -38,
+              50,
+              356
+            ],
+            "block": "minecraft:orange_wool"
+          }
+        },
+        {
+          "id": "red-got",
+          "title": "Obtain red wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:red_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -40,
+                  50,
+                  354
+                ],
+                "block": "minecraft:red_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "red",
+          "title": "Place red wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -40,
+              50,
+              354
+            ],
+            "block": "minecraft:red_wool"
+          }
+        },
+        {
+          "id": "brown-got",
+          "title": "Obtain brown wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:brown_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -41,
+                  50,
+                  351
+                ],
+                "block": "minecraft:brown_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brown",
+          "title": "Place brown wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -41,
+              50,
+              351
+            ],
+            "block": "minecraft:brown_wool"
+          }
+        },
+        {
+          "id": "white-got",
+          "title": "Obtain white wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:white_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -41,
+                  50,
+                  347
+                ],
+                "block": "minecraft:white_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "white",
+          "title": "Place white wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -41,
+              50,
+              347
+            ],
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "id": "light-gray-got",
+          "title": "Obtain light gray wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:light_gray_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -40,
+                  50,
+                  344
+                ],
+                "block": "minecraft:light_gray_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "light-gray",
+          "title": "Place light gray wool on the monument",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -40,
+              50,
+              344
+            ],
+            "block": "minecraft:light_gray_wool"
+          }
+        },
+        {
+          "id": "gray-got",
+          "title": "Obtain gray wool",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:gray_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -38,
+                  50,
+                  342
+                ],
+                "block": "minecraft:gray_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gray",
+          "title": "Place gray wool on the monument",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -38,
+              50,
+              342
+            ],
+            "block": "minecraft:gray_wool"
+          }
+        },
+        {
+          "id": "black-got",
+          "title": "Obtain black wool",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:black_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -35,
+                  50,
+                  341
+                ],
+                "block": "minecraft:black_wool"
+              }
+            ]
+          }
+        },
+        {
+          "id": "black",
+          "title": "Place black wool on the monument",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -35,
+              50,
+              341
+            ],
+            "block": "minecraft:black_wool"
+          }
+        }
+      ]
+    }
+  ]
+}

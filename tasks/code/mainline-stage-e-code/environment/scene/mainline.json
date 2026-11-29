@@ -1,0 +1,6 @@
+{
+  "setting": "stage",
+  "stage": "E",
+  "on_load": [],
+  "spec": "/opt/scene/mainline-spec.json"
+}

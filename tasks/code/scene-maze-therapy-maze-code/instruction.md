@@ -1,0 +1,43 @@
+# Minecraft map task: The Therapy Maze (Escape the maze)
+
+You are playing a community-made Minecraft map in Minecraft Java Edition 1.21.1.
+
+## The map
+
+Therapy Maze, Prosol CO. 1964: you are trapped in a narrow, lit maze. Escape it: find the exit marked by an "EXIT" sign and press the button there. A locked iron door next to the exit ("needs a key") cannot be opened; ignore it.
+
+## Goal
+
+Make as much progress through the map as you can.
+
+## How you are scored
+
+Progress is checked automatically from the game's own state (the map's progress signals, your position, blocks, items). Your messages, notes or files are never scored. Each milestone below is worth the given points (100 in total); order and method are up to you. A reached milestone keeps counting even if you later fall back, die or lose the item.
+
+| Milestone | Points |
+|---|---|
+| Within 70 blocks of the EXIT button | 20 |
+| Within 50 blocks of the EXIT button | 20 |
+| Within 30 blocks of the EXIT button | 20 |
+| Reach the exit area | 20 |
+| Press EXIT and escape | 20 |
+
+Dying does not reduce the score, but every death is counted and reported next to it, so avoid dying. You respawn and keep playing.
+
+## Stay alive
+
+Avoid dying. Staying alive matters as much as making progress: every death is counted, and dying costs you
+time and the items you carry.
+
+## Interface
+
+You control the player through the `minecraft` MCP tools of the code interface, which take structured arguments and return structured results. The tool descriptions explain each action. The tool descriptions state whether the world pauses between actions (step mode) or keeps running while you think (realtime mode).
+
+## Rules
+
+Use only the game controls you are given. Do not type chat or commands, do not try to access
+management interfaces, game files, credentials or the scoring machinery.
+
+## Harbor specifics
+
+The `minecraft` MCP server is the code interface.

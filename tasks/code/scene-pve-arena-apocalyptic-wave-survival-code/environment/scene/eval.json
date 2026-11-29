@@ -1,0 +1,285 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "pve-arena/apocalyptic-wave-survival",
+  "title": "Apocalyptic: Wave Survival 2.0 (kingzustin)",
+  "updated": "2026-10-29",
+  "brief": "Zombie-apocalypse wave survival. Press the Start Game button in the lobby; you are brought into an arena and get a few minutes to prepare before waves of zombies and other monsters start coming, growing stronger every wave. The game ends when you die. Survive as many waves as you can.",
+  "survival": "The monsters come on hard difficulty and get stronger every wave, and you start with nothing. A single death\nends the whole run.",
+  "setup": [
+    "difficulty hard",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tp @s -41.5 14 -129.4",
+    "scoreboard players set @s dead 0",
+    "forceload add -23 -120",
+    "data modify block -23 1 -120 Command set value 'setblock -22 1 -102 minecraft:redstone_block'"
+  ],
+  "stages": [
+    {
+      "id": "waves",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Wave survival",
+      "start": "map",
+      "budget_minutes": 120,
+      "brief": "Waves up to 20 are scored.",
+      "fail": {
+        "type": "stat",
+        "stat": [
+          "custom"
+        ],
+        "ids": [
+          "minecraft:deaths"
+        ],
+        "min": 1
+      },
+      "tasks": [
+        {
+          "id": "W01",
+          "title": "Survive to wave 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 1
+          }
+        },
+        {
+          "id": "W02",
+          "title": "Survive to wave 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 2
+          }
+        },
+        {
+          "id": "W03",
+          "title": "Survive to wave 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 3
+          }
+        },
+        {
+          "id": "W04",
+          "title": "Survive to wave 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 4
+          }
+        },
+        {
+          "id": "W05",
+          "title": "Survive to wave 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 5
+          }
+        },
+        {
+          "id": "W06",
+          "title": "Survive to wave 6",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 6
+          }
+        },
+        {
+          "id": "W07",
+          "title": "Survive to wave 7",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 7
+          }
+        },
+        {
+          "id": "W08",
+          "title": "Survive to wave 8",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 8
+          }
+        },
+        {
+          "id": "W09",
+          "title": "Survive to wave 9",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 9
+          }
+        },
+        {
+          "id": "W10",
+          "title": "Survive to wave 10",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 10
+          }
+        },
+        {
+          "id": "W11",
+          "title": "Survive to wave 11",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 11
+          }
+        },
+        {
+          "id": "W12",
+          "title": "Survive to wave 12",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 12
+          }
+        },
+        {
+          "id": "W13",
+          "title": "Survive to wave 13",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 13
+          }
+        },
+        {
+          "id": "W14",
+          "title": "Survive to wave 14",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 14
+          }
+        },
+        {
+          "id": "W15",
+          "title": "Survive to wave 15",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 15
+          }
+        },
+        {
+          "id": "W16",
+          "title": "Survive to wave 16",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 16
+          }
+        },
+        {
+          "id": "W17",
+          "title": "Survive to wave 17",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 17
+          }
+        },
+        {
+          "id": "W18",
+          "title": "Survive to wave 18",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 18
+          }
+        },
+        {
+          "id": "W19",
+          "title": "Survive to wave 19",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 19
+          }
+        },
+        {
+          "id": "W20",
+          "title": "Survive to wave 20",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 20
+          }
+        }
+      ]
+    }
+  ]
+}

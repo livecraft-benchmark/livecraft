@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "minecraft": "1.21.1",
+  "name": "full",
+  "description": "The 70 community maps of LiveCraft: the 20 Lite maps and 50 more.",
+  "maps": [
+    {
+      "id": "parkour/hielke-parkour-paradise",
+      "category": "parkour",
+      "name": "Parkour Paradise",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-paradise"
+    },
+    {
+      "id": "parkour/hielke-parkour-paradise-2",
+      "category": "parkour",
+      "name": "Parkour Paradise 2",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-paradise-2"
+    },
+    {
+      "id": "parkour/hielke-parkour-paradise-3",
+      "category": "parkour",
+      "name": "Parkour Paradise 3",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-paradise-3"
+    },
+    {
+      "id": "parkour/hielke-parkour-pyramid",
+      "category": "parkour",
+      "name": "Parkour Pyramid",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-pyramid"
+    },
+    {
+      "id": "parkour/hielke-parkour-spiral",
+      "category": "parkour",
+      "name": "Parkour Spiral",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-spiral"
+    },
+    {
+      "id": "parkour/hielke-parkour-spiral-2",
+      "category": "parkour",
+      "name": "Parkour Spiral 2",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-spiral-2"
+    },
+    {
+      "id": "parkour/hielke-parkour-spiral-3",
+      "category": "parkour",
+      "name": "Parkour Spiral 3",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-spiral-3"
+    },
+    {
+      "id": "parkour/hielke-parkour-egg",
+      "category": "parkour",
+      "name": "Parkour Egg",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-egg"
+    },
+    {
+      "id": "parkour/hielke-parkour-town",
+      "category": "parkour",
+      "name": "Parkour Town",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-town"
+    },
+    {
+      "id": "parkour/hielke-parkour-volcano",
+      "category": "parkour",
+      "name": "Parkour Volcano",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-volcano"
+    },
+    {
+      "id": "parkour/hielke-dimension-parkour",
+      "category": "parkour",
+      "name": "Dimension Parkour",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-dimension-parkour"
+    },
+    {
+      "id": "parkour/tornado-parkour",
+      "category": "parkour",
+      "name": "Tornado Parkour",
+      "creator": "Jerries",
+      "task": "scene-parkour-tornado-parkour"
+    },
+    {
+      "id": "parkour/twisted-parkour",
+      "category": "parkour",
+      "name": "Twisted Parkour",
+      "creator": "HavyFI",
+      "task": "scene-parkour-twisted-parkour"
+    },
+    {
+      "id": "parkour/project-run-2",
+      "category": "parkour",
+      "name": "Project Run 2",
+      "creator": "Minigame Makers (100+ builders)",
+      "task": "scene-parkour-project-run-2"
+    },
+    {
+      "id": "parkour/jump-jump-jump",
+      "category": "parkour",
+      "name": "Jump! Jump! Jump!",
+      "creator": "JUDEH",
+      "task": "scene-parkour-jump-jump-jump"
+    },
+    {
+      "id": "parkour/easy-parkour-smaximum",
+      "category": "parkour",
+      "name": "Easy Parkour!!!",
+      "creator": "Smaximum_yt",
+      "task": "scene-parkour-easy-parkour-smaximum"
+    },
+    {
+      "id": "dropper/the-hardest-dropper",
+      "category": "dropper",
+      "name": "The Hardest Dropper",
+      "creator": "DrJones4",
+      "task": "scene-dropper-the-hardest-dropper"
+    },
+    {
+      "id": "dropper/the-drop-2",
+      "category": "dropper",
+      "name": "The Drop 2",
+      "creator": "Chocobodo",
+      "task": "scene-dropper-the-drop-2"
+    },
+    {
+      "id": "dropper/the-easiest-dropper",
+      "category": "dropper",
+      "name": "The Easiest Dropper",
+      "creator": "DrJones4",
+      "task": "scene-dropper-the-easiest-dropper"
+    },
+    {
+      "id": "dropper/pogdrop",
+      "category": "dropper",
+      "name": "PogDrop",
+      "creator": "TheP8 / Vankkeri",
+      "task": "scene-dropper-pogdrop"
+    },
+    {
+      "id": "dropper/the-dropper-h4rs",
+      "category": "dropper",
+      "name": "THE DROPPER (H4rs) v1.2",
+      "creator": "H4rs",
+      "task": "scene-dropper-the-dropper-h4rs"
+    },
+    {
+      "id": "dropper/delightful-dropper-2",
+      "category": "dropper",
+      "name": "Delightful Dropper 2",
+      "creator": "EdanEA, jwicker6",
+      "task": "scene-dropper-delightful-dropper-2"
+    },
+    {
+      "id": "maze/the-complex",
+      "category": "maze",
+      "name": "The Complex: An Open-World Maze",
+      "creator": "?",
+      "task": "scene-maze-the-complex"
+    },
+    {
+      "id": "find-the-button/big-button-adventure-2",
+      "category": "find-the-button",
+      "name": "The Big Button Adventure 2",
+      "creator": "Milu012345",
+      "task": "scene-find-the-button-big-button-adventure-2"
+    },
+    {
+      "id": "find-the-button/buttonquest-25-realms",
+      "category": "find-the-button",
+      "name": "ButtonQuest: The 25 Mythical Realms",
+      "creator": "?",
+      "task": "scene-find-the-button-buttonquest-25-realms"
+    },
+    {
+      "id": "find-the-button/ftb-community-edition",
+      "category": "find-the-button",
+      "name": "Find the Button: Community Edition",
+      "creator": "?",
+      "task": "scene-find-the-button-ftb-community-edition"
+    },
+    {
+      "id": "find-the-button/ftb-overworld",
+      "category": "find-the-button",
+      "name": "Find the Button: Overworld",
+      "creator": "Mento",
+      "task": "scene-find-the-button-ftb-overworld"
+    },
+    {
+      "id": "find-the-button/ftb-plus-2",
+      "category": "find-the-button",
+      "name": "Find The Button 2",
+      "creator": "d_de_diego_d",
+      "task": "scene-find-the-button-ftb-plus-2"
+    },
+    {
+      "id": "find-the-button/im1294-find-the-button",
+      "category": "find-the-button",
+      "name": "Find the Button (IM1294)",
+      "creator": "FireMaster1294",
+      "task": "scene-find-the-button-im1294-find-the-button"
+    },
+    {
+      "id": "find-the-button/leandrov-find-the-button",
+      "category": "find-the-button",
+      "name": "FIND_THE_BUTTON",
+      "creator": "leandrov",
+      "task": "scene-find-the-button-leandrov-find-the-button"
+    },
+    {
+      "id": "puzzle/evergrowth",
+      "category": "puzzle",
+      "name": "Evergrowth",
+      "creator": "Gamemode 4",
+      "task": "scene-puzzle-evergrowth"
+    },
+    {
+      "id": "puzzle/variety",
+      "category": "puzzle",
+      "name": "Variety",
+      "creator": "FatalVortex",
+      "task": "scene-puzzle-variety"
+    },
+    {
+      "id": "escape/escape-rooms-4-2",
+      "category": "escape",
+      "name": "Escape Rooms 4^2",
+      "creator": "Fireless007",
+      "task": "scene-escape-escape-rooms-4-2"
+    },
+    {
+      "id": "escape/escape-room-updated",
+      "category": "escape",
+      "name": "Escape Room – Updated (v1.0.x)",
+      "creator": "Ricciodilego",
+      "task": "scene-escape-escape-room-updated"
+    },
+    {
+      "id": "escape/escape-the-puzzle-house",
+      "category": "escape",
+      "name": "Escape the Puzzle House",
+      "creator": "Andersbahl1234",
+      "task": "scene-escape-escape-the-puzzle-house"
+    },
+    {
+      "id": "escape/escape-the-puzzle-house-2",
+      "category": "escape",
+      "name": "Escape The Puzzle House 2",
+      "creator": "Andersbahl1234",
+      "task": "scene-escape-escape-the-puzzle-house-2"
+    },
+    {
+      "id": "escape/just-another-escape-house",
+      "category": "escape",
+      "name": "Just Another Escape House",
+      "creator": "Suhn Jhi",
+      "task": "scene-escape-just-another-escape-house"
+    },
+    {
+      "id": "escape/misplaced",
+      "category": "escape",
+      "name": "Misplaced v8.4",
+      "creator": "InfiniteXgg",
+      "task": "scene-escape-misplaced"
+    },
+    {
+      "id": "escape/whispers-in-hall",
+      "category": "escape",
+      "name": "Whispers in the Hall",
+      "creator": "That Dude",
+      "task": "scene-escape-whispers-in-hall"
+    },
+    {
+      "id": "escape/indigo-hotel",
+      "category": "escape",
+      "name": "INDIGO HOTEL – Escape Room",
+      "creator": "henrico",
+      "task": "scene-escape-indigo-hotel"
+    },
+    {
+      "id": "ctm/enigmas-prison",
+      "category": "ctm",
+      "name": "Enigma's Prison",
+      "creator": "Link2012",
+      "task": "scene-ctm-enigmas-prison"
+    },
+    {
+      "id": "ctm/mansion-finders",
+      "category": "ctm",
+      "name": "The Mansion - A Finders CTM",
+      "creator": "user_zysb6jpzjav9in4r",
+      "task": "scene-ctm-mansion-finders"
+    },
+    {
+      "id": "ctm/isle-oblivion",
+      "category": "ctm",
+      "name": "Isle Oblivion",
+      "creator": "DINOCREATOR & Phoraxe",
+      "task": "scene-ctm-isle-oblivion"
+    },
+    {
+      "id": "ctm/mapwreck-2",
+      "category": "ctm",
+      "name": "Mapwreck 2: Voidswept Caverns",
+      "creator": "CTM Community",
+      "task": "scene-ctm-mapwreck-2"
+    },
+    {
+      "id": "ctm/the-empress",
+      "category": "ctm",
+      "name": "The Empress",
+      "creator": "q2kro & ImSheol",
+      "task": "scene-ctm-the-empress"
+    },
+    {
+      "id": "ctm/mapwreck-7",
+      "category": "ctm",
+      "name": "Mapwreck 7: Subterranean",
+      "creator": "CTM Community",
+      "task": "scene-ctm-mapwreck-7"
+    },
+    {
+      "id": "pve-arena/apocalyptic-wave-survival",
+      "category": "pve-arena",
+      "name": "Apocalyptic: Wave Survival",
+      "creator": "kingzustin",
+      "task": "scene-pve-arena-apocalyptic-wave-survival"
+    },
+    {
+      "id": "pve-arena/zombie-swarm",
+      "category": "pve-arena",
+      "name": "Zombie Swarm: Wave Survival 3.4",
+      "creator": "kingzustin",
+      "task": "scene-pve-arena-zombie-swarm"
+    },
+    {
+      "id": "survival-challenge/oneblock-crepi",
+      "category": "survival-challenge",
+      "name": "Oneblock Original v3.0.2",
+      "creator": "Crepi (Crimson Creations)",
+      "task": "scene-survival-challenge-oneblock-crepi"
+    },
+    {
+      "id": "survival-challenge/oneblock-crepi-hardcore",
+      "category": "survival-challenge",
+      "name": "Oneblock Original Hardcore",
+      "creator": "Crepi (Crimson Creations)",
+      "task": "scene-survival-challenge-oneblock-crepi-hardcore"
+    },
+    {
+      "id": "survival-challenge/oneblock-reborn",
+      "category": "survival-challenge",
+      "name": "OneBlock Reborn 1.1.6",
+      "creator": "Gamerz_Riot",
+      "task": "scene-survival-challenge-oneblock-reborn"
+    },
+    {
+      "id": "survival-challenge/skyblock-advanced",
+      "category": "survival-challenge",
+      "name": "SkyBlock: Advanced (Season 2 v1.7)",
+      "creator": "darkfated",
+      "task": "scene-survival-challenge-skyblock-advanced"
+    },
+    {
+      "id": "survival-challenge/caveblock-classic",
+      "category": "survival-challenge",
+      "name": "Caveblock Classic (beta 0.9)",
+      "creator": "Crepi",
+      "task": "scene-survival-challenge-caveblock-classic"
+    },
+    {
+      "id": "survival-challenge/skygrid-classic",
+      "category": "survival-challenge",
+      "name": "SkyGrid Classic (1.21.x file)",
+      "creator": "noxgame1230",
+      "task": "scene-survival-challenge-skygrid-classic"
+    },
+    {
+      "id": "minigame/cornered",
+      "category": "minigame",
+      "name": "Cornered",
+      "creator": "TheWorfer27 / Smarty",
+      "task": "scene-minigame-cornered"
+    },
+    {
+      "id": "minigame/build-boat-diamonds",
+      "category": "minigame",
+      "name": "Build a Boat for Diamonds",
+      "creator": "TheWorfer27",
+      "task": "scene-minigame-build-boat-diamonds"
+    },
+    {
+      "id": "minigame/worker-simulator",
+      "category": "minigame",
+      "name": "Worker Simulator",
+      "creator": "TEHEK",
+      "task": "scene-minigame-worker-simulator"
+    },
+    {
+      "id": "maze/amazeing",
+      "category": "maze",
+      "name": "aMAZEing",
+      "creator": "Shumanman",
+      "task": "scene-maze-amazeing"
+    },
+    {
+      "id": "maze/safari-maze",
+      "category": "maze",
+      "name": "Safari Maze",
+      "creator": "Das_Skou",
+      "task": "scene-maze-safari-maze"
+    },
+    {
+      "id": "maze/therapy-maze",
+      "category": "maze",
+      "name": "The Therapy Maze",
+      "creator": "?",
+      "task": "scene-maze-therapy-maze"
+    },
+    {
+      "id": "maze/confounding-obelisk",
+      "category": "maze",
+      "name": "Confounding Obelisk",
+      "creator": "?",
+      "task": "scene-maze-confounding-obelisk"
+    },
+    {
+      "id": "maze/winding-lanes",
+      "category": "maze",
+      "name": "Winding Lanes",
+      "creator": "?",
+      "task": "scene-maze-winding-lanes"
+    },
+    {
+      "id": "maze/world-maze",
+      "category": "maze",
+      "name": "World Maze",
+      "creator": "?",
+      "task": "scene-maze-world-maze"
+    },
+    {
+      "id": "maze/amazing-bathroom-run",
+      "category": "maze",
+      "name": "An Amazing Bathroom Run",
+      "creator": "TheZaius",
+      "task": "scene-maze-amazing-bathroom-run"
+    },
+    {
+      "id": "maze/the-maze-runner-mapcraft",
+      "category": "maze",
+      "name": "The Maze Runner",
+      "creator": "?",
+      "task": "scene-maze-the-maze-runner-mapcraft"
+    },
+    {
+      "id": "pve-arena/aghanims-labyrinth-2",
+      "category": "pve-arena",
+      "name": "Aghanim's Labyrinth 2",
+      "creator": "?",
+      "task": "scene-pve-arena-aghanims-labyrinth-2"
+    },
+    {
+      "id": "pve-arena/chunk-defense",
+      "category": "pve-arena",
+      "name": "Chunk Defense",
+      "creator": "?",
+      "task": "scene-pve-arena-chunk-defense"
+    },
+    {
+      "id": "pve-arena/azureth",
+      "category": "pve-arena",
+      "name": "Azureth",
+      "creator": "?",
+      "task": "scene-pve-arena-azureth"
+    },
+    {
+      "id": "pve-arena/cold-war-zombies",
+      "category": "pve-arena",
+      "name": "Minecraft Zombies Cold War",
+      "creator": "?",
+      "task": "scene-pve-arena-cold-war-zombies"
+    },
+    {
+      "id": "pve-arena/preparing-versus-enemies",
+      "category": "pve-arena",
+      "name": "PVE: Preparing Versus Enemies",
+      "creator": "?",
+      "task": "scene-pve-arena-preparing-versus-enemies"
+    }
+  ]
+}

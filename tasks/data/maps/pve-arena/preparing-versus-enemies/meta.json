@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pve-arena/preparing-versus-enemies",
+  "name": "PVE: Preparing Versus Enemies",
+  "creator": "Joepstin",
+  "category": "pve-arena",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.19.1",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "boss_kill"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/pve-maps/pve-preparing-versus-enemies-1-0"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/pve-maps/pve-preparing-versus-enemies-1-0"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

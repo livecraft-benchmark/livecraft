@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "seed": 0,
+  "world_path": "/opt/scene/world.zip",
+  "world_sha256": "183f2e16e35fd25794c4112d87eca17ab1c0fb60a92d86a30a9b929cbd99eb08",
+  "resolution": [
+    960,
+    540
+  ],
+  "gui_scale": 2,
+  "max_episode_ticks": 864000,
+  "max_action_ticks": 400
+}

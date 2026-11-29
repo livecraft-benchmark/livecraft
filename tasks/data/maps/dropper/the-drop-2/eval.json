@@ -1,0 +1,320 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "dropper/the-drop-2",
+  "title": "The Drop 2 (Chocobodo)",
+  "updated": "2026-10-29",
+  "brief": "A dropper map: each level is a tall shaft. Jump in and steer through the obstacles while falling so that you land in the water at the bottom (landing anywhere else is deadly), then find and press the button at the bottom of the shaft to be sent to the next level. Health does not regenerate naturally.",
+  "survival": "Health does not regenerate on this map, so damage from obstacles stays with you, and landing anywhere but the water is deadly. Every death sends you back and costs you progress. Do not die.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect give @s minecraft:night_vision infinite 0 true",
+    "forceload add 56 -19 94 19",
+    "forceload add 56 81 94 119",
+    "forceload add 56 -119 94 -81",
+    "forceload add 56 -219 94 -181",
+    "forceload add 56 181 94 219",
+    "forceload add -94 -19 -56 19",
+    "forceload add -94 -119 -56 -81",
+    "forceload add -94 81 -56 119",
+    "forceload add -94 -219 -56 -181",
+    "forceload add -94 181 -56 219",
+    "fill 84 -62 2 86 -61 4 minecraft:structure_void replace minecraft:air",
+    "fill 74 -63 199 76 -63 201 minecraft:structure_void replace minecraft:air",
+    "fill -72 -62 -102 -70 -62 -100 minecraft:structure_void replace minecraft:air",
+    "fill -76 -62 202 -74 -62 204 minecraft:structure_void replace minecraft:air",
+    "fill 56 -63 -19 94 -59 19 minecraft:water replace minecraft:air",
+    "fill 56 -63 81 94 -63 119 minecraft:water replace minecraft:air",
+    "fill 56 -63 -119 94 -63 -81 minecraft:water replace minecraft:air",
+    "fill 56 -63 -219 94 -62 -181 minecraft:water replace minecraft:air",
+    "fill 56 -63 181 94 -63 219 minecraft:water replace minecraft:air",
+    "fill -94 -63 -19 -56 -63 19 minecraft:water replace minecraft:air",
+    "fill -94 -63 -119 -56 -62 -81 minecraft:water replace minecraft:air",
+    "fill -94 -63 81 -56 -63 119 minecraft:water replace minecraft:air",
+    "fill -94 -63 -219 -56 -63 -181 minecraft:water replace minecraft:air",
+    "fill -94 -63 181 -56 -62 219 minecraft:water replace minecraft:air"
+  ],
+  "stages": [
+    {
+      "id": "levels-1-10",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Levels 1-10",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "spawnpoint @s 75 311 -5",
+        "tp @s 75 311 -5 0 0"
+      ],
+      "brief": "Levels 1-10 are scored.",
+      "fail": {
+        "type": "stat",
+        "stat": [
+          "custom"
+        ],
+        "ids": [
+          "minecraft:deaths"
+        ],
+        "min": 5
+      },
+      "tasks": [
+        {
+          "id": "L01-bottom-full",
+          "title": "Level 1 (Trees): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=55,y=-64,z=-20,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L01-button-full",
+          "title": "Level 1 (Trees): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              75,
+              301,
+              90
+            ]
+          }
+        },
+        {
+          "id": "L02-bottom-full",
+          "title": "Level 2 (Rainbow): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=55,y=-64,z=80,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L02-button-full",
+          "title": "Level 2 (Rainbow): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              75,
+              310,
+              -100
+            ]
+          }
+        },
+        {
+          "id": "L03-bottom-full",
+          "title": "Level 3 (Redstone): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=55,y=-64,z=-120,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L03-button-full",
+          "title": "Level 3 (Redstone): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              75,
+              310,
+              -206
+            ]
+          }
+        },
+        {
+          "id": "L04-bottom-full",
+          "title": "Level 4 (Dungeon): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=55,y=-64,z=-220,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L04-button-full",
+          "title": "Level 4 (Dungeon): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              75,
+              313,
+              193
+            ]
+          }
+        },
+        {
+          "id": "L05-bottom-full",
+          "title": "Level 5 (Wood): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=55,y=-64,z=180,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L05-button-full",
+          "title": "Level 5 (Wood): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -75,
+              310,
+              -6
+            ]
+          }
+        },
+        {
+          "id": "L06-bottom-full",
+          "title": "Level 6 (Nether): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=-95,y=-64,z=-20,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L06-button-full",
+          "title": "Level 6 (Nether): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -75,
+              311,
+              -108
+            ]
+          }
+        },
+        {
+          "id": "L07-bottom-full",
+          "title": "Level 7 (Ocean): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=-95,y=-64,z=-120,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L07-button-full",
+          "title": "Level 7 (Ocean): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -75,
+              311,
+              89
+            ]
+          }
+        },
+        {
+          "id": "L08-bottom-full",
+          "title": "Level 8 (The End): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=-95,y=-64,z=80,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L08-button-full",
+          "title": "Level 8 (The End): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -75,
+              311,
+              -208
+            ]
+          }
+        },
+        {
+          "id": "L09-bottom-full",
+          "title": "Level 9 (Misc Blocks): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=-95,y=-64,z=-220,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L09-button-full",
+          "title": "Level 9 (Misc Blocks): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -75,
+              311,
+              192
+            ]
+          }
+        },
+        {
+          "id": "L10-bottom-full",
+          "title": "Level 10 (Richities): reach the bottom alive",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=-95,y=-64,z=180,dx=40,dy=6,dz=40]"
+          }
+        },
+        {
+          "id": "L10-button-full",
+          "title": "Level 10 (Richities): press the bottom button",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

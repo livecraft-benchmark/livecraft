@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "ctm/enigmas-prison",
+  "name": "Enigma's Prison",
+  "creator": "Link2012",
+  "category": "ctm",
+  "artifact": "world",
+  "tags": [
+    "extreme-gauntlet",
+    "singleplayer",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    4,
+    4
+  ],
+  "length": {
+    "levels": 2,
+    "est_minutes": [
+      10,
+      10
+    ]
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "bundled",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "wool_placed"
+  ],
+  "source": {
+    "page": "https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/maps/3165908-ctm-collection-links-potato-pack-7-new-maps-48"
+  },
+  "download": {
+    "method": "manual",
+    "page": "https://www.mediafire.com/file/yrfyoqoxxzla362/Enigma%2527s_Prison.zip/file"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

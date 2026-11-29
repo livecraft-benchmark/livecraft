@@ -1,0 +1,401 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/the-maze-runner-mapcraft",
+  "title": "The Maze Runner",
+  "updated": "2026-10-30",
+  "brief": "Inspired by The Maze Runner: you start in the Glade, a grassy clearing in the middle of an enormous maze with walls about a hundred blocks high. Escape the maze: find the exit hole somewhere in the maze and go through it. Do not break the mossy stone bricks and do not climb or build over the walls.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamerule doDaylightCycle false",
+    "gamerule doMobSpawning false",
+    "time set 1000",
+    "gamemode adventure @s",
+    "clear @s",
+    "spawnpoint @s -2 81 -268",
+    "tp @s -2 81 -268"
+  ],
+  "stages": [
+    {
+      "id": "glade",
+      "sets": [
+        "full"
+      ],
+      "title": "Escape from the Glade",
+      "start": "map",
+      "budget_minutes": 120,
+      "sample_every": 5,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "M-R180",
+          "title": "Within 180 blocks of the exit hole",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 180
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 140
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 100
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 85
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 60
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -203,
+                  -64,
+                  -459,
+                  20,
+                  140,
+                  20
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "M-R140",
+          "title": "Within 140 blocks of the exit hole",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 140
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 100
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 85
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 60
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -203,
+                  -64,
+                  -459,
+                  20,
+                  140,
+                  20
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "M-R100",
+          "title": "Within 100 blocks of the exit hole",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 100
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 85
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 60
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -203,
+                  -64,
+                  -459,
+                  20,
+                  140,
+                  20
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "M-R85",
+          "title": "Within 85 blocks of the exit hole",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 85
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 60
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -203,
+                  -64,
+                  -459,
+                  20,
+                  140,
+                  20
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "M-R60",
+          "title": "Within 60 blocks of the exit hole",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 60
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -203,
+                  -64,
+                  -459,
+                  20,
+                  140,
+                  20
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "M-R30",
+          "title": "Within 30 blocks of the exit hole",
+          "points": 15,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -192.5,
+                  85,
+                  -448.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -203,
+                  -64,
+                  -459,
+                  20,
+                  140,
+                  20
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "M2",
+          "title": "Escape through the exit",
+          "points": 15,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -203,
+              -64,
+              -459,
+              20,
+              140,
+              20
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

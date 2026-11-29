@@ -1,0 +1,845 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/world-maze",
+  "title": "World Maze",
+  "updated": "2026-10-29",
+  "brief": "One very long maze that runs through many 'world' themes (grass and dirt, stone, nether, end and more), with many branches and dead ends. Find the path all the way to the end and press the button there. Beware of the grumpy button partway through: punching it sends you back. The maze floats in the void: some sections have holes in the floor, and falling through one kills you and sends you back to the maze entrance.",
+  "survival": "Falling through a hole in the floor into the void kills you and sends you back to the maze entrance, and you lose the time to cross the maze again. Do not fall.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect give @s resistance infinite 10 true",
+    "effect give @s night_vision infinite 0 true",
+    "effect give @s saturation infinite 10 true",
+    "spawnpoint @s 8 10 43",
+    "tp @s 8 10 43 facing 5 10 90"
+  ],
+  "stages": [
+    {
+      "id": "full-run",
+      "sets": [
+        "full"
+      ],
+      "title": "Full run",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "Z100",
+          "title": "Reach z 100 (about 11% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  100,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  150,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  200,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  250,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  300,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  350,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z150",
+          "title": "Reach z 150 (about 21% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  150,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  200,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  250,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  300,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  350,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z200",
+          "title": "Reach z 200 (about 31% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  200,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  250,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  300,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  350,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z250",
+          "title": "Reach z 250 (about 41% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  250,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  300,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  350,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z300",
+          "title": "Reach z 300 (about 51% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  300,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  350,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z350",
+          "title": "Reach z 350 (about 61% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  350,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z400",
+          "title": "Reach z 400 (about 71% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  400,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z450",
+          "title": "Reach z 450 (about 81% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  450,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z500",
+          "title": "Reach z 500 (about 91% of the way south)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -200,
+                  -64,
+                  500,
+                  400,
+                  383,
+                  1000
+                ]
+              },
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "Z4",
+          "title": "Press the final button",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@s[nbt={active_effects:[{id:\"minecraft:nausea\"}]}]"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  3,
+                  4,
+                  536,
+                  11,
+                  6,
+                  10
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

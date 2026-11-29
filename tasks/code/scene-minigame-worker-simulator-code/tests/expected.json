@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "schema_version": 1,
+    "seed": 0,
+    "world_path": "/opt/scene/world.zip",
+    "world_sha256": "7052293d45de4389e943b54c90ef43e2b4c2cea62714b5aa320f33c5b4a5698b",
+    "resolution": [
+      960,
+      540
+    ],
+    "gui_scale": 2,
+    "max_episode_ticks": 576000,
+    "max_action_ticks": 400
+  },
+  "mainline": {
+    "setting": "stage",
+    "stage": "loader",
+    "on_load": [],
+    "spec": "/opt/scene/eval.json",
+    "death_limit": 50
+  }
+}

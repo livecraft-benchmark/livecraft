@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "ctm/mapwreck-2",
+  "name": "Mapwreck 2: Voidswept Caverns",
+  "creator": "CTM Community",
+  "category": "ctm",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.16.5",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": [
+    2,
+    3
+  ],
+  "length": {
+    "levels": 16,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "wool_placed"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/ctm-maps/mapwreck-2-voidswept-caverns"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/ctm-maps/mapwreck-2-voidswept-caverns"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "parkour/tornado-parkour",
+  "name": "Tornado Parkour",
+  "creator": "Jerries",
+  "category": "parkour",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21",
+    "expected_compat": "check"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "checkpoint"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/parkour-maps/tornado-parkour-by-jerries"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/parkour-maps/tornado-parkour-by-jerries"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

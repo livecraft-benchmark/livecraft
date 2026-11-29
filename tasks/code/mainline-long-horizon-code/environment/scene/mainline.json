@@ -1,0 +1,6 @@
+{
+  "setting": "long_horizon",
+  "stage": null,
+  "on_load": [],
+  "spec": "/opt/scene/mainline-spec.json"
+}

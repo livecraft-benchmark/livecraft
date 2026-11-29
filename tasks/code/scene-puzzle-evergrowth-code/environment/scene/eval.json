@@ -1,0 +1,223 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "puzzle/evergrowth",
+  "title": "Evergrowth (Gamemode 4)",
+  "updated": "2026-10-29",
+  "brief": "A block-pushing puzzle map. You cannot jump; you move puzzle blocks by sneaking into them, and use buttons, pressure plates, doors, batteries, ice and other mechanisms to solve a long chain of small puzzles through an overgrown facility. A short tutorial introduces the controls. Your hotbar is a custom interface: selecting certain hotbar slots acts as buttons (for example undo and reset of the current puzzle), so getting stuck costs only time.",
+  "survival": "Nothing on this map can hurt or kill you, so there is no death to avoid. What you can lose is the progress\ninside the puzzle you are working on: the hotbar undo and reset buttons throw it away.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true"
+  ],
+  "stages": [
+    {
+      "id": "long-run",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Tutorial and as many puzzles as possible",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [],
+      "brief": "Solve as many puzzles as you can.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "solved-1-full",
+          "title": "Solve 1 puzzle",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 1
+          }
+        },
+        {
+          "id": "solved-2-full",
+          "title": "Solve 2 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 2
+          }
+        },
+        {
+          "id": "solved-3-full",
+          "title": "Solve 3 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 3
+          }
+        },
+        {
+          "id": "solved-4-full",
+          "title": "Solve 4 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 4
+          }
+        },
+        {
+          "id": "solved-5-full",
+          "title": "Solve 5 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 5
+          }
+        },
+        {
+          "id": "solved-6-full",
+          "title": "Solve 6 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 6
+          }
+        },
+        {
+          "id": "solved-7-full",
+          "title": "Solve 7 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 7
+          }
+        },
+        {
+          "id": "solved-8-full",
+          "title": "Solve 8 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 8
+          }
+        },
+        {
+          "id": "solved-9-full",
+          "title": "Solve 9 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 9
+          }
+        },
+        {
+          "id": "solved-10-full",
+          "title": "Solve 10 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 10
+          }
+        },
+        {
+          "id": "solved-11-full",
+          "title": "Solve 11 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 11
+          }
+        },
+        {
+          "id": "solved-12-full",
+          "title": "Solve 12 puzzles",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 12
+          }
+        },
+        {
+          "id": "solved-13-full",
+          "title": "Solve 13 puzzles",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 13
+          }
+        },
+        {
+          "id": "solved-14-full",
+          "title": "Solve 14 puzzles",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 14
+          }
+        },
+        {
+          "id": "solved-15-full",
+          "title": "Solve 15 puzzles",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 15
+          }
+        },
+        {
+          "id": "solved-16-full",
+          "title": "Solve 16 puzzles",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "$puzzles_solved",
+            "objective": "gm4_pb_puzzle_stats",
+            "min": 16
+          }
+        }
+      ]
+    }
+  ]
+}

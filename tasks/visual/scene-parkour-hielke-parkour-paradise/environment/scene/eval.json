@@ -1,0 +1,258 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "parkour/hielke-parkour-paradise",
+  "title": "Parkour Paradise (Hielke)",
+  "updated": "2026-10-24",
+  "brief": "Parkour Paradise: a linear parkour course of 100 short levels that get gradually harder, laid out as a grid of small floating islands. You start at level 1; complete each level's jumps to reach the next one, in order. You cannot be hurt, but falling may drop you back to an earlier level. Clear as many levels as you can.",
+  "survival": "You cannot be hurt on this map, but every fall drops you back to an earlier level and costs you the progress you made since. Do not fall.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "function main:restart",
+    "function main:tp/to_start"
+  ],
+  "stages": [
+    {
+      "id": "levels-1-100",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Levels 1-100",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "All 100 levels and the finish are scored.",
+      "fail": null,
+      "progress": {
+        "type": "score",
+        "holder": "@s",
+        "objective": "level"
+      },
+      "tasks": [
+        {
+          "id": "F005",
+          "title": "Clear levels 1-5",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 6
+          }
+        },
+        {
+          "id": "F010",
+          "title": "Clear levels 6-10",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 11
+          }
+        },
+        {
+          "id": "F015",
+          "title": "Clear levels 11-15",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 16
+          }
+        },
+        {
+          "id": "F020",
+          "title": "Clear levels 16-20",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 21
+          }
+        },
+        {
+          "id": "F025",
+          "title": "Clear levels 21-25",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 26
+          }
+        },
+        {
+          "id": "F030",
+          "title": "Clear levels 26-30",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 31
+          }
+        },
+        {
+          "id": "F035",
+          "title": "Clear levels 31-35",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 36
+          }
+        },
+        {
+          "id": "F040",
+          "title": "Clear levels 36-40",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 41
+          }
+        },
+        {
+          "id": "F045",
+          "title": "Clear levels 41-45",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 46
+          }
+        },
+        {
+          "id": "F050",
+          "title": "Clear levels 46-50",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 51
+          }
+        },
+        {
+          "id": "F055",
+          "title": "Clear levels 51-55",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 56
+          }
+        },
+        {
+          "id": "F060",
+          "title": "Clear levels 56-60",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 61
+          }
+        },
+        {
+          "id": "F065",
+          "title": "Clear levels 61-65",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 66
+          }
+        },
+        {
+          "id": "F070",
+          "title": "Clear levels 66-70",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 71
+          }
+        },
+        {
+          "id": "F075",
+          "title": "Clear levels 71-75",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 76
+          }
+        },
+        {
+          "id": "F080",
+          "title": "Clear levels 76-80",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 81
+          }
+        },
+        {
+          "id": "F085",
+          "title": "Clear levels 81-85",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 86
+          }
+        },
+        {
+          "id": "F090",
+          "title": "Clear levels 86-90",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 91
+          }
+        },
+        {
+          "id": "F095",
+          "title": "Clear levels 91-95",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 96
+          }
+        },
+        {
+          "id": "F100",
+          "title": "Clear levels 96-100 and reach the finish",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "tag",
+            "tag": "finished"
+          }
+        }
+      ]
+    }
+  ]
+}

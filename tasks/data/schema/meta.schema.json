@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tasks/meta.schema.json",
+  "title": "Map / datapack catalogue entry",
+  "type": "object",
+  "required": ["schema_version", "id", "name", "creator", "category", "artifact", "mc", "difficulty",
+               "length", "players", "popularity", "requirements", "text_reliance", "success_signals",
+               "source", "download", "license"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z-]+/[a-z0-9-]+$", "description": "<category>/<slug>; equals the folder path under maps/"},
+    "name": {"type": "string"},
+    "creator": {"type": "string"},
+    "category": {"enum": ["parkour", "dropper", "find-the-button", "escape", "puzzle", "maze", "trivia", "ctm",
+                          "survival-challenge", "pve-arena", "challenge-pack", "minigame", "utility"]},
+    "artifact": {"enum": ["world", "datapack"]},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "mc": {
+      "type": "object", "required": ["made_for", "expected_compat"], "additionalProperties": false,
+      "properties": {
+        "made_for": {"type": "string", "description": "version the author published for (as stated)"},
+        "expected_compat": {"enum": ["ok", "upgrade", "check", "risky", "no"],
+                            "description": "expected compatibility with 1.21.1, judged from the published version"}
+      }
+    },
+    "difficulty": {"type": ["array", "null"], "items": {"type": "integer", "minimum": 1, "maximum": 4},
+                   "minItems": 2, "maxItems": 2, "description": "[min, max] on 1=easy 2=medium 3=hard 4=extreme"},
+    "length": {
+      "type": "object", "required": ["levels", "est_minutes"], "additionalProperties": false,
+      "properties": {
+        "levels": {"type": ["integer", "null"], "description": "levels / rooms / areas / wool count"},
+        "est_minutes": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 2, "maxItems": 2}
+      }
+    },
+    "players": {"type": ["array", "null"], "items": {"type": ["integer", "null"]}, "minItems": 2, "maxItems": 2,
+                "description": "[min, max]; max null = unbounded"},
+    "popularity": {
+      "type": "object", "required": ["downloads", "views", "source", "as_of"], "additionalProperties": false,
+      "properties": {
+        "downloads": {"type": ["integer", "null"]},
+        "views": {"type": ["integer", "null"]},
+        "source": {"type": ["string", "null"]},
+        "as_of": {"type": "string"}
+      }
+    },
+    "requirements": {
+      "type": "object", "required": ["resource_pack", "mods", "command_blocks"], "additionalProperties": false,
+      "properties": {
+        "resource_pack": {"enum": ["none", "bundled", "required", "unknown"]},
+        "mods": {"type": "array", "items": {"type": "string"}},
+        "command_blocks": {"type": ["boolean", "null"]}
+      }
+    },
+    "text_reliance": {"enum": ["low", "medium", "high", "unknown"]},
+    "success_signals": {"type": "array", "items": {"type": "string"},
+                        "description": "how the map itself marks progress"},
+    "source": {"type": "object", "required": ["page"], "properties": {"page": {"type": "string"}}},
+    "download": {
+      "type": "object", "required": ["method"],
+      "oneOf": [
+        {"properties": {"method": {"const": "github"}}, "required": ["repo", "commit", "path"]},
+        {"properties": {"method": {"const": "curseforge"}}, "required": ["project_id", "file_id"]},
+        {"properties": {"method": {"const": "modrinth"}}, "required": ["project_id", "version_id", "url", "file_name", "sha512"]},
+        {"properties": {"method": {"const": "mapcraft"}}, "required": ["page"]},
+        {"properties": {"method": {"const": "direct"}}, "required": ["url"]},
+        {"properties": {"method": {"const": "manual"}}, "required": ["page"]}
+      ]
+    },
+    "license": {
+      "type": "object", "required": ["redistribution"],
+      "properties": {"redistribution": {"enum": ["unknown", "allowed", "forbidden"]}, "note": {"type": "string"}}
+    },
+    "notes": {"type": "string"}
+  }
+}

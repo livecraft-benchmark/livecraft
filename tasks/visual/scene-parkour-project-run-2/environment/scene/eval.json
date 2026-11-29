@@ -1,0 +1,286 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "parkour/project-run-2",
+  "title": "Project Run 2 (Minigame Makers)",
+  "updated": "2026-10-29",
+  "brief": "A huge parkour world made of many square plots, each built by a different author (mostly parkour, with some puzzles and special mechanics). Start in the lobby, press the button at the big gate to open it, then choose your own route from plot to plot. A plot counts once you get through it and continue into the next plot (or finish it, for an ending plot); stepping into a plot and back out the way you came does not count. Some plots are endings that finish your run and send you back to the lobby.",
+  "survival": "Falling off a plot or dying sends you back to your last checkpoint and costs you the time to redo the stretch since. Do not die.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "advancement revoke @s from pr:root"
+  ],
+  "stages": [
+    {
+      "id": "free-run",
+      "sets": [
+        "full"
+      ],
+      "title": "Free run",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "tp @s -72.5 1 40.5 -90 0",
+        "forceload add -100 -4",
+        "tag @s remove mag.finished",
+        "setblock -100 -64 -4 minecraft:repeating_command_block{auto:1b,Command:\"execute if entity @e[type=minecraft:firework_rocket,x=-104,y=-64,z=-8,dx=96,dy=384,dz=80] run tag @a add mag.finished\"}",
+        "scoreboard objectives add mag.cur dummy",
+        "scoreboard objectives add mag.d dummy",
+        "scoreboard objectives add mag.pid dummy",
+        "scoreboard objectives add mag.plots dummy",
+        "kill @e[type=minecraft:marker,tag=mag.done]",
+        "scoreboard players operation @s mag.cur = @s pr.plot",
+        "scoreboard players set @s mag.plots 0",
+        "setblock -102 -64 -1 minecraft:repeating_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a unless score @s pr.plot = @s mag.cur run tag @s add mag.moved\"}",
+        "setblock -102 -64 -2 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved] run scoreboard players operation @s mag.d = @s pr.plot\"}",
+        "setblock -102 -64 -3 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved] run scoreboard players operation @s mag.d -= @s mag.cur\"}",
+        "setblock -102 -64 -4 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved,scores={pr.checkpoint_side=0,mag.d=-1}] unless score @s mag.cur = #spawn_plot pr.value run tag @s add mag.cleared\"}",
+        "setblock -102 -64 -5 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved,scores={pr.checkpoint_side=1,mag.d=1}] unless score @s mag.cur = #spawn_plot pr.value run tag @s add mag.cleared\"}",
+        "setblock -102 -64 -6 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved,scores={pr.checkpoint_side=2,mag.d=-64}] unless score @s mag.cur = #spawn_plot pr.value run tag @s add mag.cleared\"}",
+        "setblock -102 -64 -7 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved,scores={pr.checkpoint_side=3,mag.d=64}] unless score @s mag.cur = #spawn_plot pr.value run tag @s add mag.cleared\"}",
+        "setblock -102 -64 -8 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved] if score @s pr.plot = #spawn_plot pr.value unless score @s mag.cur = #spawn_plot pr.value at @s if entity @e[type=minecraft:firework_rocket,distance=..4] run tag @s add mag.cleared\"}",
+        "setblock -102 -64 -9 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.cleared] as @e[type=minecraft:marker,tag=mag.done] if score @s mag.pid = @a[tag=mag.cleared,limit=1] mag.cur run tag @a remove mag.cleared\"}",
+        "setblock -102 -64 -10 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.cleared] run summon minecraft:marker -100 -63 -4 {Tags:[\\\"mag.done\\\",\\\"mag.new\\\"]}\"}",
+        "setblock -102 -64 -11 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.cleared] run scoreboard players operation @e[type=minecraft:marker,tag=mag.new] mag.pid = @s mag.cur\"}",
+        "setblock -102 -64 -12 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"tag @e[type=minecraft:marker,tag=mag.new] remove mag.new\"}",
+        "setblock -102 -64 -13 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a[tag=mag.moved] run scoreboard players operation @s mag.cur = @s pr.plot\"}",
+        "setblock -102 -64 -14 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"tag @a remove mag.moved\"}",
+        "setblock -102 -64 -15 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"tag @a remove mag.cleared\"}",
+        "setblock -102 -64 -16 minecraft:chain_command_block[facing=north]{auto:1b,TrackOutput:0b,Command:\"execute as @a store result score @s mag.plots if entity @e[type=minecraft:marker,tag=mag.done]\"}"
+      ],
+      "sample_every": 100,
+      "fail": null,
+      "progress": {
+        "type": "score",
+        "holder": "@s",
+        "objective": "mag.plots"
+      },
+      "tasks": [
+        {
+          "id": "PLOTS1",
+          "title": "Clear 1 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 1
+          }
+        },
+        {
+          "id": "PLOTS2",
+          "title": "Clear 2 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 2
+          }
+        },
+        {
+          "id": "PLOTS3",
+          "title": "Clear 3 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 3
+          }
+        },
+        {
+          "id": "PLOTS4",
+          "title": "Clear 4 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 4
+          }
+        },
+        {
+          "id": "PLOTS5",
+          "title": "Clear 5 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 5
+          }
+        },
+        {
+          "id": "PLOTS6",
+          "title": "Get through 6 plots (any)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 6
+          }
+        },
+        {
+          "id": "PLOTS7",
+          "title": "Clear 7 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 7
+          }
+        },
+        {
+          "id": "PLOTS8",
+          "title": "Get through 8 plots (any)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 8
+          }
+        },
+        {
+          "id": "PLOTS9",
+          "title": "Clear 9 plot(s)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "mag.plots",
+            "min": 9
+          }
+        },
+        {
+          "id": "ENDING",
+          "title": "Reach any ending",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n5_n3"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_3_5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_5_n1"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n6_2"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n5_1"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n1_n5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n2_n6"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n5_3"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n1_5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_6_n2"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_1_5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_2_n6"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_2_6"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_5_3"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_5_1"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n5_n1"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_1_n5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n3_5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n2_6"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_6_2"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_n3_n5"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_5_n3"
+                  },
+                  {
+                    "type": "advancement",
+                    "id": "pr:plot_3_n5"
+                  }
+                ]
+              },
+              {
+                "type": "tag",
+                "tag": "mag.finished"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

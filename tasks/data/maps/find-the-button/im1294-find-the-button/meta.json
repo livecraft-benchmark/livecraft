@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "find-the-button/im1294-find-the-button",
+  "name": "Find the Button (IM1294)",
+  "creator": "FireMaster1294",
+  "category": "find-the-button",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.20.5",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    1,
+    4
+  ],
+  "length": {
+    "levels": 27,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 9042,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "medium",
+  "success_signals": [
+    "button_pressed",
+    "teleport"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/im1294-find-the-button"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 828690,
+    "file_id": 5286243
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

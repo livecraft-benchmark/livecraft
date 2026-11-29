@@ -1,0 +1,279 @@
+{
+  "checkpoint": "S_E",
+  "seed": 2024,
+  "origin": "generated",
+  "minecraft_version": "1.21.1",
+  "world_zip": "S_E-2024.zip",
+  "world_sha256": "b46f021f07106630a67229e316b548241177b47be0d7d328144dd028dcd0a786",
+  "created_at": "2026-10-23T10:25:20Z",
+  "spec_revision": "3.3",
+  "setup": [
+    {
+      "command": "gamerule spawnRadius 0",
+      "success": true,
+      "messages": [
+        "Gamerule spawnRadius is now set to: 0"
+      ]
+    },
+    {
+      "command": "weather clear 6000",
+      "success": true,
+      "messages": [
+        "Set the weather to clear"
+      ]
+    },
+    {
+      "command": "fill -3 70 -3 3 74 3 minecraft:air",
+      "success": true,
+      "messages": [
+        "Successfully filled 83 block(s)"
+      ]
+    },
+    {
+      "command": "fill -2 67 -2 2 68 2 minecraft:dirt replace minecraft:air",
+      "success": false,
+      "messages": [
+        "No blocks were filled"
+      ]
+    },
+    {
+      "command": "fill -2 69 -2 2 72 2 minecraft:oak_planks hollow",
+      "success": true,
+      "messages": [
+        "Successfully filled 82 block(s)"
+      ]
+    },
+    {
+      "command": "setblock 0 70 2 minecraft:oak_door[facing=north,half=lower,hinge=left]",
+      "success": true,
+      "messages": [
+        "Changed the block at 0, 70, 2"
+      ]
+    },
+    {
+      "command": "setblock 0 71 2 minecraft:oak_door[facing=north,half=upper,hinge=left]",
+      "success": true,
+      "messages": [
+        "Changed the block at 0, 71, 2"
+      ]
+    },
+    {
+      "command": "setblock -1 70 -1 minecraft:red_bed[facing=east,part=foot]",
+      "success": true,
+      "messages": [
+        "Changed the block at -1, 70, -1"
+      ]
+    },
+    {
+      "command": "setblock 0 70 -1 minecraft:red_bed[facing=east,part=head]",
+      "success": true,
+      "messages": [
+        "Changed the block at 0, 70, -1"
+      ]
+    },
+    {
+      "command": "setblock 1 70 -1 minecraft:crafting_table",
+      "success": true,
+      "messages": [
+        "Changed the block at 1, 70, -1"
+      ]
+    },
+    {
+      "command": "setblock 1 70 0 minecraft:furnace[facing=west]",
+      "success": true,
+      "messages": [
+        "Changed the block at 1, 70, 0"
+      ]
+    },
+    {
+      "command": "setblock -1 71 1 minecraft:wall_torch[facing=east]",
+      "success": true,
+      "messages": [
+        "Changed the block at -1, 71, 1"
+      ]
+    },
+    {
+      "command": "setblock -1 70 0 minecraft:chest[facing=east]",
+      "success": true,
+      "messages": [
+        "Changed the block at -1, 70, 0"
+      ]
+    },
+    {
+      "command": "tp @s 0.5 70 0.5 0 0",
+      "success": true,
+      "messages": [
+        "Teleported Agent to 0.500000, 70.000000, 0.500000"
+      ]
+    },
+    {
+      "command": "clear @s",
+      "success": false,
+      "messages": [
+        "No items were found on player Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:blaze_rod 8",
+      "success": true,
+      "messages": [
+        "Gave 8 [Blaze Rod] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:ender_pearl 16",
+      "success": true,
+      "messages": [
+        "Gave 16 [Ender Pearl] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:diamond_pickaxe 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Diamond Pickaxe] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:iron_sword 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Iron Sword] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:bow 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Bow] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:arrow 64",
+      "success": true,
+      "messages": [
+        "Gave 64 [Arrow] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:cooked_beef 32",
+      "success": true,
+      "messages": [
+        "Gave 32 [Steak] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:cobblestone 128",
+      "success": true,
+      "messages": [
+        "Gave 128 [Cobblestone] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:torch 32",
+      "success": true,
+      "messages": [
+        "Gave 32 [Torch] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:water_bucket 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Water Bucket] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:crafting_table 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Crafting Table] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:white_bed 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [White Bed] to Agent"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.head with minecraft:iron_helmet",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Helmet]"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.chest with minecraft:iron_chestplate",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Chestplate]"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.legs with minecraft:iron_leggings",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Leggings]"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.feet with minecraft:iron_boots",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Boots]"
+      ]
+    },
+    {
+      "command": "item replace entity @s weapon.offhand with minecraft:shield",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Shield]"
+      ]
+    },
+    {
+      "command": "time set 144000",
+      "success": true,
+      "messages": [
+        "Set the time to 144000"
+      ]
+    },
+    {
+      "command": "spawnpoint @s 0 70 -1",
+      "success": true,
+      "messages": [
+        "Set spawn point to 0, 70, -1 [0.0] in minecraft:overworld for Agent"
+      ]
+    },
+    {
+      "command": "effect clear @s",
+      "success": false,
+      "messages": [
+        "Target has no effects to remove"
+      ]
+    }
+  ],
+  "on_load": [],
+  "start_state": {
+    "dimension": "minecraft:overworld",
+    "pos": [
+      0.5,
+      70.0,
+      0.5
+    ],
+    "respawn": {
+      "dimension": "minecraft:overworld",
+      "pos": [
+        0.0,
+        70.0,
+        -1.0
+      ]
+    },
+    "world_spawn": [
+      0.0,
+      70.0,
+      0.0
+    ]
+  }
+}

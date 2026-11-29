@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "escape/escape-the-puzzle-house-2",
+  "name": "Escape The Puzzle House 2",
+  "creator": "Andersbahl1234",
+  "category": "escape",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    2,
+    2
+  ],
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "medium",
+  "success_signals": [
+    "exit_reached"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/puzzle-maps/escape-the-puzzle-house-2"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/puzzle-maps/escape-the-puzzle-house-2"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

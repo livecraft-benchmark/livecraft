@@ -1,0 +1,564 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/escape-room-updated",
+  "title": "Escape Room - Updated (Ricciodilego)",
+  "updated": "2026-10-29",
+  "brief": "A five-level challenge map: a combat room, a parkour course, a dark house, an escape room and a sealed survival room. Start in the white lobby (press the Start button to receive your gear) and clear the levels one after another. Read the signs: they tell you what to do, including where to go after a level is solved. In the last level (a sealed room in survival mode) the goal is to retrieve the blaze rod hidden in the room; do not eat chorus fruit there.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "spawnpoint @s 0 1 0",
+    "tp @s 0.5 1 0.5",
+    "forceload add -32 -16 63 79",
+    "setblock 0 2 -1 minecraft:air",
+    "setblock -13 2 39 minecraft:air",
+    "setblock 14 2 39 minecraft:air",
+    "setblock 21 -9 55 minecraft:air",
+    "setblock 43 7 7 minecraft:air",
+    "setblock 52 6 64 minecraft:air",
+    "data merge block 2 -1 0 {Command:\"spawnpoint @a 0 1 0\"}",
+    "data merge block 4 2 -5 {Command:\"spawnpoint @a 0 1 38\"}",
+    "data merge block 0 -1 38 {Command:\"spawnpoint @a 0 1 38\"}",
+    "data merge block -17 2 37 {Command:\"spawnpoint @a 17 6 71\"}",
+    "data merge block 18 2 37 {Command:\"spawnpoint @a 17 6 71\"}",
+    "data merge block -11 4 54 {Command:\"spawnpoint @a -11 6 54\"}",
+    "data merge block 21 -11 56 {Command:\"spawnpoint @a 21 -9 56\"}",
+    "data merge block 22 -11 56 {Command:\"spawnpoint @a 21 -9 56\"}",
+    "data merge block 17 -9 58 {Command:\"spawnpoint @a 36 -9 48 90\"}",
+    "data merge block 36 -13 52 {Command:\"spawnpoint @a 36 -9 48 90\"}",
+    "data merge block 8 1 79 {Command:\"spawnpoint @a 8 3 79\"}",
+    "data merge block 24 1 76 {Command:\"spawnpoint @a 17 6 71\"}",
+    "data merge block 19 -2 78 {Command:\"spawnpoint @a 17 6 71\"}"
+  ],
+  "stages": [
+    {
+      "id": "levels-1-5",
+      "sets": [
+        "full"
+      ],
+      "title": "Levels 1-5",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L1",
+          "title": "Level 1 (combat room): reach the level 2 hub",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -2,
+              0,
+              37,
+              4,
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "L2-checkpoint",
+          "title": "Level 2 (parkour): reach the checkpoint",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -11,
+                  6,
+                  54
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  15,
+                  5,
+                  69,
+                  4,
+                  3,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  34,
+                  -10,
+                  47,
+                  4,
+                  3,
+                  3
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  51,
+                  4,
+                  59,
+                  4,
+                  4,
+                  3
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L2",
+          "title": "Level 2 (parkour): reach the level 3 start",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              15,
+              5,
+              69,
+              4,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "id": "L3-checkpoint",
+          "title": "Level 3 (dark house): reach the checkpoint inside the house",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  8,
+                  3,
+                  79
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  21,
+                  -9,
+                  56
+                ]
+              },
+              {
+                "type": "block",
+                "pos": [
+                  36,
+                  -12,
+                  54
+                ],
+                "block": "minecraft:redstone_block"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  34,
+                  -10,
+                  47,
+                  4,
+                  3,
+                  3
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  51,
+                  4,
+                  59,
+                  4,
+                  4,
+                  3
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L3-underground",
+          "title": "Level 3: reach the underground corridor",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  21,
+                  -9,
+                  56
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  21,
+                  -9,
+                  56,
+                  1,
+                  1,
+                  9
+                ]
+              },
+              {
+                "type": "block",
+                "pos": [
+                  36,
+                  -12,
+                  54
+                ],
+                "block": "minecraft:redstone_block"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  34,
+                  -10,
+                  47,
+                  4,
+                  3,
+                  3
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  51,
+                  4,
+                  59,
+                  4,
+                  4,
+                  3
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L3-chest",
+          "title": "Level 3: open the door below the lobby",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  36,
+                  -12,
+                  54
+                ],
+                "block": "minecraft:redstone_block"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  34,
+                  -10,
+                  47,
+                  4,
+                  3,
+                  3
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  51,
+                  4,
+                  59,
+                  4,
+                  4,
+                  3
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L3",
+          "title": "Level 3 (dark house): reach the level 4 start",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              34,
+              -10,
+              47,
+              4,
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "id": "L4-room",
+          "title": "Level 4: climb the stairs into the escape room",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  31,
+                  6,
+                  -3,
+                  12,
+                  8,
+                  11
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  18,
+                  2,
+                  -12,
+                  18,
+                  2,
+                  14
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  51,
+                  4,
+                  59,
+                  4,
+                  4,
+                  3
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L4-hatch",
+          "title": "Level 4: reach the passage back to the lobby",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  18,
+                  2,
+                  -12,
+                  18,
+                  2,
+                  14
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  51,
+                  4,
+                  59,
+                  4,
+                  4,
+                  3
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L4",
+          "title": "Level 4 (escape room): get sent to the level 5 room",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              51,
+              4,
+              59,
+              4,
+              4,
+              3
+            ]
+          }
+        },
+        {
+          "id": "L5-trapdoor",
+          "title": "Level 5: obtain a trapdoor",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:oak_trapdoor"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  52,
+                  5,
+                  47,
+                  0,
+                  0,
+                  6
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L5-passage",
+          "title": "Level 5: reach the inner passage",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  52,
+                  5,
+                  47,
+                  0,
+                  0,
+                  6
+                ]
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blaze_rod"
+                ],
+                "min": 1,
+                "when": "ever"
+              }
+            ]
+          }
+        },
+        {
+          "id": "L5",
+          "title": "Level 5 (sealed survival room): retrieve the blaze rod hidden in the room",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:blaze_rod"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        }
+      ]
+    }
+  ]
+}

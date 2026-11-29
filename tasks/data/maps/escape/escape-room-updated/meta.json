@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "escape/escape-room-updated",
+  "name": "Escape Room – Updated (v1.0.x)",
+  "creator": "Ricciodilego",
+  "category": "escape",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    2,
+    2
+  ],
+  "length": {
+    "levels": 5,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 10708,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "bundled",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "stage_cleared"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/escape-room-updated"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 1092364,
+    "file_id": 5791664
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

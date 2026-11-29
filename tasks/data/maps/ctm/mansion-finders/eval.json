@@ -1,0 +1,324 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "ctm/mansion-finders",
+  "title": "The Mansion - A Finders CTM",
+  "updated": "2026-10-29",
+  "brief": "A puzzle-style 'finders' map in a large mansion (normal mode). Ten special diamonds named 'Precious Diamond 1' to '10' are hidden around the mansion; clues are in books on lecterns and in titles, so read them. Each diamond you drop into the storage barrel in the main hall clears one row of the glass mural there. Start the map with the button in front of you in the starting room (play normal mode, not hard mode): the first press plays a short tutorial, then press the start button again to begin.",
+  "survival": "There are no hostile monsters in the mansion, but fall damage is on. Dying drops every item you carry,\nincluding any Precious Diamond you have already found.",
+  "setup": [
+    "difficulty peaceful",
+    "gamemode adventure @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "tp @s -50.5 1 -35.5 0 0",
+    "forceload add -6 -34 -2 -34"
+  ],
+  "stages": [
+    {
+      "id": "diamonds-1-10",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "All ten diamonds",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "All ten diamonds are scored.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "got-1",
+          "title": "Find Precious Diamond 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 1\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-1",
+          "title": "Deliver Precious Diamond 1 (mural row 1 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              14,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-2",
+          "title": "Find Precious Diamond 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 2\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-2",
+          "title": "Deliver Precious Diamond 2 (mural row 2 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              13,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-3",
+          "title": "Find Precious Diamond 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 3\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-3",
+          "title": "Deliver Precious Diamond 3 (mural row 3 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              12,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-4",
+          "title": "Find Precious Diamond 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 4\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-4",
+          "title": "Deliver Precious Diamond 4 (mural row 4 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              11,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-5",
+          "title": "Find Precious Diamond 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 5\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-5",
+          "title": "Deliver Precious Diamond 5 (mural row 5 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              10,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-6",
+          "title": "Find Precious Diamond 6",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 6\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-6",
+          "title": "Deliver Precious Diamond 6 (mural row 6 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              9,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-7",
+          "title": "Find Precious Diamond 7",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 7\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-7",
+          "title": "Deliver Precious Diamond 7 (mural row 7 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              8,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-8",
+          "title": "Find Precious Diamond 8",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 8\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-8",
+          "title": "Deliver Precious Diamond 8 (mural row 8 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              7,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-9",
+          "title": "Find Precious Diamond 9",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 9\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-9",
+          "title": "Deliver Precious Diamond 9 (mural row 9 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              6,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "got-10",
+          "title": "Find Precious Diamond 10",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond[minecraft:custom_name='\"Precious Diamond 10\"']"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "row-10",
+          "title": "Deliver Precious Diamond 10 (mural row 10 cleared)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -4,
+              5,
+              -34
+            ],
+            "block": "minecraft:air"
+          }
+        }
+      ]
+    }
+  ]
+}

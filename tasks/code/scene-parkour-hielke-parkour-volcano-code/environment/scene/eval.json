@@ -1,0 +1,5658 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "parkour/hielke-parkour-volcano",
+  "title": "Parkour Volcano (Hielke)",
+  "updated": "2026-10-29",
+  "brief": "A parkour map around a volcano. First jump your way up and around the islands that circle the volcano, then go inside the volcano and escape upward from the rising lava to the crater top. Pressure plates are checkpoints: stepping on one makes it your respawn point. Lava, falls and some special blocks kill you; you respawn at your last checkpoint. Shortcuts that skip the outer islands (such as the 'Volcano only' cave) do not count.",
+  "survival": "Lava, falls and some special blocks can kill you. Every death sends you back to your last checkpoint and costs you the time to redo the stretch since. Do not die.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tag @s remove spawn",
+    "tag @s remove volcano_only"
+  ],
+  "stages": [
+    {
+      "id": "full-route",
+      "sets": [
+        "full"
+      ],
+      "title": "Outer islands and volcano",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "tp @s -1.5 148 88.5 0 0",
+        "spawnpoint @s -2 148 88",
+        "tag @s add init_plate"
+      ],
+      "brief": "You start at the beginning of the island course. Climb around the islands, then enter the volcano and escape the rising lava to the crater top.",
+      "fail": null,
+      "progress": {
+        "type": "respawn_order",
+        "positions": [
+          [
+            -24,
+            154,
+            96
+          ],
+          [
+            -48,
+            158,
+            109
+          ],
+          [
+            -63,
+            161,
+            122
+          ],
+          [
+            -80,
+            164,
+            143
+          ],
+          [
+            -82,
+            170,
+            188
+          ],
+          [
+            -56,
+            177,
+            249
+          ],
+          [
+            -27,
+            181,
+            260
+          ],
+          [
+            10,
+            185,
+            261
+          ],
+          [
+            31,
+            187,
+            253
+          ],
+          [
+            60,
+            191,
+            237
+          ],
+          [
+            71,
+            194,
+            214
+          ],
+          [
+            61,
+            199,
+            166
+          ],
+          [
+            54,
+            199,
+            131
+          ],
+          [
+            23,
+            202,
+            110
+          ],
+          [
+            -34,
+            207,
+            118
+          ],
+          [
+            -48,
+            210,
+            132
+          ],
+          [
+            -61,
+            213,
+            178
+          ],
+          [
+            -68,
+            216,
+            197
+          ],
+          [
+            -38,
+            223,
+            238
+          ],
+          [
+            13,
+            229,
+            246
+          ],
+          [
+            47,
+            232,
+            227
+          ],
+          [
+            60,
+            236,
+            202
+          ],
+          [
+            57,
+            239,
+            167
+          ],
+          [
+            41,
+            242,
+            140
+          ],
+          [
+            5,
+            245,
+            123
+          ],
+          [
+            -31,
+            245,
+            145
+          ],
+          [
+            -47,
+            251,
+            160
+          ],
+          [
+            -38,
+            240,
+            191
+          ],
+          [
+            -52,
+            254,
+            199
+          ],
+          [
+            -26,
+            258,
+            228
+          ],
+          [
+            19,
+            250,
+            235
+          ],
+          [
+            26,
+            265,
+            223
+          ],
+          [
+            46,
+            271,
+            192
+          ]
+        ]
+      },
+      "tasks": [
+        {
+          "id": "CP01",
+          "title": "Outer islands: checkpoint 1 of 33 (or any later one)",
+          "points": 2,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -24,
+                  154,
+                  96
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  158,
+                  109
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -63,
+                  161,
+                  122
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -80,
+                  164,
+                  143
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -82,
+                  170,
+                  188
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -56,
+                  177,
+                  249
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP02",
+          "title": "Outer islands: checkpoint 2 of 33 (or any later one)",
+          "points": 2,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  158,
+                  109
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -63,
+                  161,
+                  122
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -80,
+                  164,
+                  143
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -82,
+                  170,
+                  188
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -56,
+                  177,
+                  249
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP03",
+          "title": "Outer islands: checkpoint 3 of 33 (or any later one)",
+          "points": 2,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -63,
+                  161,
+                  122
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -80,
+                  164,
+                  143
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -82,
+                  170,
+                  188
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -56,
+                  177,
+                  249
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP04",
+          "title": "Outer islands: checkpoint 4 of 33 (or any later one)",
+          "points": 2,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -80,
+                  164,
+                  143
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -82,
+                  170,
+                  188
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -56,
+                  177,
+                  249
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP05",
+          "title": "Outer islands: checkpoint 5 of 33 (or any later one)",
+          "points": 2,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -82,
+                  170,
+                  188
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -56,
+                  177,
+                  249
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP06",
+          "title": "Outer islands: checkpoint 6 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -56,
+                  177,
+                  249
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP07",
+          "title": "Outer islands: checkpoint 7 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -27,
+                  181,
+                  260
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP08",
+          "title": "Outer islands: checkpoint 8 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  10,
+                  185,
+                  261
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP09",
+          "title": "Outer islands: checkpoint 9 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  31,
+                  187,
+                  253
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP10",
+          "title": "Outer islands: checkpoint 10 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  191,
+                  237
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP11",
+          "title": "Outer islands: checkpoint 11 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  71,
+                  194,
+                  214
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP12",
+          "title": "Outer islands: checkpoint 12 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  61,
+                  199,
+                  166
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP13",
+          "title": "Outer islands: checkpoint 13 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  54,
+                  199,
+                  131
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP14",
+          "title": "Outer islands: checkpoint 14 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  23,
+                  202,
+                  110
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP15",
+          "title": "Outer islands: checkpoint 15 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -34,
+                  207,
+                  118
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP16",
+          "title": "Outer islands: checkpoint 16 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -48,
+                  210,
+                  132
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP17",
+          "title": "Outer islands: checkpoint 17 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -61,
+                  213,
+                  178
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP18",
+          "title": "Outer islands: checkpoint 18 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -68,
+                  216,
+                  197
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP19",
+          "title": "Outer islands: checkpoint 19 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  223,
+                  238
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP20",
+          "title": "Outer islands: checkpoint 20 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  13,
+                  229,
+                  246
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP21",
+          "title": "Outer islands: checkpoint 21 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  47,
+                  232,
+                  227
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP22",
+          "title": "Outer islands: checkpoint 22 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  60,
+                  236,
+                  202
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP23",
+          "title": "Outer islands: checkpoint 23 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  57,
+                  239,
+                  167
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP24",
+          "title": "Outer islands: checkpoint 24 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  41,
+                  242,
+                  140
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP25",
+          "title": "Outer islands: checkpoint 25 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  5,
+                  245,
+                  123
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP26",
+          "title": "Outer islands: checkpoint 26 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -31,
+                  245,
+                  145
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP27",
+          "title": "Outer islands: checkpoint 27 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -47,
+                  251,
+                  160
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP28",
+          "title": "Outer islands: checkpoint 28 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -38,
+                  240,
+                  191
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP29",
+          "title": "Outer islands: checkpoint 29 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -52,
+                  254,
+                  199
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP30",
+          "title": "Outer islands: checkpoint 30 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  -26,
+                  258,
+                  228
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP31",
+          "title": "Outer islands: checkpoint 31 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  19,
+                  250,
+                  235
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP32",
+          "title": "Outer islands: checkpoint 32 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  26,
+                  265,
+                  223
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CP33",
+          "title": "Outer islands: checkpoint 33 of 33 (or any later one)",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              46,
+              271,
+              192
+            ]
+          }
+        },
+        {
+          "id": "VOLCANO",
+          "title": "Take the elevator into the volcano",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "main:map/volcano"
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  46,
+                  271,
+                  192
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "DONE",
+          "title": "Escape the rising lava to the crater top",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "main:map/completed"
+              },
+              {
+                "type": "tag",
+                "tag": "finished"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

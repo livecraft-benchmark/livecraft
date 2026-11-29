@@ -1,0 +1,324 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/escape-the-puzzle-house-2",
+  "title": "Escape The Puzzle House 2 (Andersbahl1234)",
+  "updated": "2026-10-29",
+  "brief": "Your late father left a mansion full of secrets and a hidden treasure. Explore the house, find and read the books (they hold the clues, some as picture codes), solve the puzzles that unlock the upstairs, the basement and other locked rooms, and escape. Ten items named \"Point\" are hidden in the house: find as many as you can.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "forceload add 64 -96 127 47",
+    "tp @s 5 20 -1"
+  ],
+  "stages": [
+    {
+      "id": "whole-house",
+      "sets": [
+        "full"
+      ],
+      "title": "Whole house",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "bookshelf",
+          "title": "Open the first hidden passage",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              79,
+              25,
+              12
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "plates-half",
+          "title": "Reach the middle of the pressure-plate floor",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  73,
+                  24,
+                  24,
+                  4,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "block",
+                "pos": [
+                  107,
+                  -7,
+                  -43
+                ],
+                "block": "minecraft:sea_lantern"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  87,
+                  17,
+                  -96,
+                  6,
+                  4,
+                  6
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "plates-cross",
+          "title": "Cross the pressure-plate floor",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  73,
+                  24,
+                  31,
+                  4,
+                  1,
+                  6
+                ]
+              },
+              {
+                "type": "block",
+                "pos": [
+                  107,
+                  -7,
+                  -43
+                ],
+                "block": "minecraft:sea_lantern"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  87,
+                  17,
+                  -96,
+                  6,
+                  4,
+                  6
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "key",
+          "title": "Get the Key",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:trial_key"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  109,
+                  -12,
+                  -20
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "points-2",
+          "title": "Collect 2 Points",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 2,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "lock-2",
+          "title": "Open the locked door upstairs",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              109,
+              20,
+              13
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "upstairs",
+          "title": "Unlock the \"LOCKED\" door (upstairs)",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              114,
+              19,
+              -6
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "points-4",
+          "title": "Collect 4 Points",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 4,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "basement",
+          "title": "Unlock the basement",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              112,
+              18,
+              -23
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "points-6",
+          "title": "Collect 6 Points",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 6,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "key-lock",
+          "title": "Use the Key",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              109,
+              -12,
+              -20
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "points-8",
+          "title": "Collect 8 Points",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 8,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "points-10",
+          "title": "Collect 10 Points",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 10,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "escape",
+          "title": "Escape to the ending yard",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  107,
+                  -7,
+                  -43
+                ],
+                "block": "minecraft:sea_lantern"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  87,
+                  17,
+                  -96,
+                  6,
+                  4,
+                  6
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

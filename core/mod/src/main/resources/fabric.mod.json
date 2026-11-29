@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "livecraft",
+	"version": "${version}",
+	"name": "LiveCraft Environment",
+	"description": "Lock-step pixels + keyboard/mouse control of the vanilla client for agents; on a dedicated server only the read-only evaluation host.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"client": ["livecraft.EnvMod"],
+		"server": ["livecraft.ServerHost"]
+	},
+	"mixins": ["livecraft.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16",
+		"minecraft": "1.21.1",
+		"java": ">=21"
+	}
+}

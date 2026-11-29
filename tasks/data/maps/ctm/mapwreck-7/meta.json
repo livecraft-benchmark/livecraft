@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "ctm/mapwreck-7",
+  "name": "Mapwreck 7: Subterranean",
+  "creator": "CTM Community",
+  "category": "ctm",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.20.4",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "wool_placed"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/ctm-maps/mapwreck-7-subterranean-1-4"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/ctm-maps/mapwreck-7-subterranean-1-4"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

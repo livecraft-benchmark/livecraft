@@ -1,0 +1,312 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/escape-rooms-4-2",
+  "title": "Escape Rooms 4^2 (Fireless007)",
+  "updated": "2026-10-29",
+  "brief": "A chain of 16 small escape rooms followed by a final tower climb. You start in an overgrown lobby that is itself a puzzle: find its exit. Each room shows its goal as a big on-screen title when you enter it; the detailed rules are written on signs in the room. Solve each room to open the way to the next one. Dying sends you back to the start of the current room.",
+  "survival": "Some rooms contain hostile creatures, water and drops. Every death sends you back to the start of the current room, costs you the items you carry and undoes your progress in that room. Do not die.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "scoreboard players reset * DeathCount",
+    "data merge block 15 -64 3 {Command:\"spawnpoint @a 22 -59 0\"}",
+    "data merge block 2 -60 13 {Command:\"spawnpoint @a 1 -55 13\"}",
+    "setblock 19 -57 7 air",
+    "setblock 17 -57 12 minecraft:chain[axis=y]",
+    "setblock 14 -56 10 minecraft:chain[axis=y]",
+    "spawnpoint @s -4 -60 20",
+    "tp @s -3.5 -60 20.5"
+  ],
+  "stages": [
+    {
+      "id": "all-rooms",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Lobby + all 16 rooms + tower",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "All 16 rooms and the final tower climb are scored.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "full-hall",
+          "title": "Lobby (room 0): find the exit into room 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -5,
+              -58,
+              15
+            ]
+          }
+        },
+        {
+          "id": "full-r1",
+          "title": "Room 1 \"Get the drowned to the red wools!\": enter room 2",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -5,
+              -58,
+              7
+            ]
+          }
+        },
+        {
+          "id": "full-r2",
+          "title": "Room 2 \"Find the exit!\": enter room 3",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -4,
+              -57,
+              1
+            ]
+          }
+        },
+        {
+          "id": "full-r3",
+          "title": "Room 3 \"Find the exit!\": enter room 4",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              4,
+              -59,
+              21
+            ]
+          }
+        },
+        {
+          "id": "full-r4",
+          "title": "Room 4 \"Find the exit!\": enter room 5",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              9,
+              -59,
+              19
+            ]
+          }
+        },
+        {
+          "id": "full-r5",
+          "title": "Room 5 \"A Golden Opportunity\": enter room 6",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              16,
+              -58,
+              20
+            ]
+          }
+        },
+        {
+          "id": "full-r6-7",
+          "title": "Rooms 6 \"Honey? I'm Home!\" and 7 \"A complex problem\": enter room 8",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              19,
+              -58,
+              7
+            ]
+          }
+        },
+        {
+          "id": "full-r8",
+          "title": "Room 8 \"Let's mine.. or.. press?\": enter room 9",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              22,
+              -59,
+              0
+            ]
+          }
+        },
+        {
+          "id": "full-r9",
+          "title": "Room 9 \"The mystery of the lush cave\": enter room 10",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              11,
+              -61,
+              -11
+            ]
+          }
+        },
+        {
+          "id": "full-r10",
+          "title": "Room 10 \"A warm ballad\": enter room 11",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              7,
+              -60,
+              -3
+            ]
+          }
+        },
+        {
+          "id": "full-r11",
+          "title": "Room 11 \"A quite hot bath\": enter room 12",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              5,
+              -60,
+              2
+            ]
+          }
+        },
+        {
+          "id": "full-r12",
+          "title": "Room 12 \"The void Jump\": enter room 13",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              13,
+              -60,
+              4
+            ]
+          }
+        },
+        {
+          "id": "full-r13",
+          "title": "Room 13 \"A Lode of.. Fun?\": enter room 14",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  11,
+                  -56,
+                  13
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  11,
+                  -55,
+                  12
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "full-r14",
+          "title": "Room 14 \"Spittin' bars\": enter room 15",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              1,
+              -55,
+              13
+            ]
+          }
+        },
+        {
+          "id": "full-r15",
+          "title": "Room 15 \"The 2 pots\": enter room 16",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              7,
+              -60,
+              8
+            ]
+          }
+        },
+        {
+          "id": "full-r16-mid",
+          "title": "Room 16 \"The Tower\": reach the mid-tower checkpoint",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              8,
+              -29,
+              8
+            ]
+          }
+        },
+        {
+          "id": "full-r16-top",
+          "title": "Room 16 \"The Tower\": reach the top (map finished)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              4,
+              40,
+              4,
+              8,
+              5,
+              8
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

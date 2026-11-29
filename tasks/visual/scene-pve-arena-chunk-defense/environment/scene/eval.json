@@ -1,0 +1,177 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "pve-arena/chunk-defense",
+  "title": "Chunk Defense (snakemasterepic)",
+  "updated": "2026-10-29",
+  "brief": "Tower-defense survival on a single 16x16 chunk of land. Each round starts with a short daytime phase to gather resources and build defenses, then night falls and monsters come from all sides; kill all of them to finish the round. Each kill earns credits. After a round you are taken to a shop where credits and mob drops can be traded for supplies, and you press a button to start the next round. You start the first round empty-handed. Dying once ends the game.",
+  "survival": "Every night monsters attack from all four sides of a small plot, and you start empty-handed. A single death\nends the game.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tp @s -67.5 1 8.5",
+    "scoreboard players set data selectedMap 1",
+    "scoreboard players set data round 0",
+    "place template minecraft:tileplains -46 0 0",
+    "setblock -72 5 11 minecraft:redstone_block"
+  ],
+  "stages": [
+    {
+      "id": "rounds-1-10",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Rounds 1-10",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "Rounds 1-10 are scored.",
+      "fail": {
+        "type": "any",
+        "of": [
+          {
+            "type": "stat",
+            "stat": [
+              "custom"
+            ],
+            "ids": [
+              "minecraft:deaths"
+            ],
+            "min": 1
+          },
+          {
+            "type": "score",
+            "holder": "@s",
+            "objective": "isDead",
+            "min": 1
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "R01-full",
+          "title": "Survive round 1",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 2
+          }
+        },
+        {
+          "id": "R02-full",
+          "title": "Survive round 2",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 3
+          }
+        },
+        {
+          "id": "R03-full",
+          "title": "Survive round 3",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 4
+          }
+        },
+        {
+          "id": "R04-full",
+          "title": "Survive round 4",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 5
+          }
+        },
+        {
+          "id": "R05-full",
+          "title": "Survive round 5",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 6
+          }
+        },
+        {
+          "id": "R06-full",
+          "title": "Survive round 6",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 7
+          }
+        },
+        {
+          "id": "R07-full",
+          "title": "Survive round 7",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 8
+          }
+        },
+        {
+          "id": "R08-full",
+          "title": "Survive round 8",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 9
+          }
+        },
+        {
+          "id": "R09-full",
+          "title": "Survive round 9",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 10
+          }
+        },
+        {
+          "id": "R10-full",
+          "title": "Survive round 10",
+          "points": 10,
+          "status": "code",
+          "check": {
+            "type": "score",
+            "holder": "data",
+            "objective": "round",
+            "min": 11
+          }
+        }
+      ]
+    }
+  ]
+}

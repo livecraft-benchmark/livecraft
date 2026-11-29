@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "seed": 2024,
+  "world_path": null,
+  "resolution": [
+    960,
+    540
+  ],
+  "gui_scale": 2,
+  "max_episode_ticks": 576000,
+  "max_action_ticks": 400
+}

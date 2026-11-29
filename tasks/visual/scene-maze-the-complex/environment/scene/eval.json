@@ -1,0 +1,2477 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/the-complex",
+  "title": "The Complex: An Open-World Maze",
+  "updated": "2026-10-29",
+  "brief": "An open-world maze. From the lobby, enter the maze through the green garden passage. Find the eight towers at the edges of the map, in any order, and press the button inside each one; every tower lights one of the eight stairs to the sky in the middle of the lobby (an unlit stair throws you back down). Then climb to the very top of the central tower, which is the end of the map. The checkpoint teleporters are operated through chat links, which you cannot use. Do not take off your hat: removing it sends you back to the lobby.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "tag @s add nointro",
+    "tag @s remove midintro1",
+    "gamemode adventure @s",
+    "tp @s 0.5 -48 0.5 0 0",
+    "forceload add -3 -3 3 3"
+  ],
+  "stages": [
+    {
+      "id": "full-run",
+      "sets": [
+        "full"
+      ],
+      "title": "Full run",
+      "start": "map",
+      "budget_minutes": 180,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "A1",
+          "title": "Came within 40 blocks of 1 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 1,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T1",
+          "title": "1 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 1,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A2",
+          "title": "Came within 40 blocks of 2 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 2,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T2",
+          "title": "2 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 2,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A3",
+          "title": "Came within 40 blocks of 3 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 3,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T3",
+          "title": "3 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 3,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A4",
+          "title": "Came within 40 blocks of 4 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 4,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T4",
+          "title": "4 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 4,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A5",
+          "title": "Came within 40 blocks of 5 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 5,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T5",
+          "title": "5 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 5,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A6",
+          "title": "Came within 40 blocks of 6 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 6,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T6",
+          "title": "6 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 6,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A7",
+          "title": "Came within 40 blocks of 7 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 7,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T7",
+          "title": "7 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 7,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "A8",
+          "title": "Came within 40 blocks of 8 different tower(s)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 8,
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      143.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      3,
+                      0,
+                      0
+                    ],
+                    "block": "minecraft:red_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      75.5,
+                      -46,
+                      -67.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      1,
+                      -2
+                    ],
+                    "block": "minecraft:orange_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      -142.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      2,
+                      -3
+                    ],
+                    "block": "minecraft:yellow_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -67.5,
+                      -46,
+                      -74.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      3,
+                      -2
+                    ],
+                    "block": "minecraft:lime_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -142.5,
+                      -46,
+                      0.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -3,
+                      4,
+                      0
+                    ],
+                    "block": "minecraft:light_blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      -74.5,
+                      -46,
+                      68.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -2,
+                      5,
+                      2
+                    ],
+                    "block": "minecraft:blue_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      0.5,
+                      -46,
+                      143.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      0,
+                      6,
+                      3
+                    ],
+                    "block": "minecraft:purple_concrete_powder"
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "position",
+                    "dimension": "minecraft:overworld",
+                    "center3": [
+                      68.5,
+                      -46,
+                      75.5
+                    ],
+                    "radius": 40
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      2,
+                      7,
+                      2
+                    ],
+                    "block": "minecraft:pink_concrete_powder"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "T8",
+          "title": "8 tower(s) activated",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 8,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  0,
+                  0
+                ],
+                "block": "minecraft:red_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  1,
+                  -2
+                ],
+                "block": "minecraft:orange_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  2,
+                  -3
+                ],
+                "block": "minecraft:yellow_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  3,
+                  -2
+                ],
+                "block": "minecraft:lime_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -3,
+                  4,
+                  0
+                ],
+                "block": "minecraft:light_blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -2,
+                  5,
+                  2
+                ],
+                "block": "minecraft:blue_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  0,
+                  6,
+                  3
+                ],
+                "block": "minecraft:purple_concrete_powder"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  2,
+                  7,
+                  2
+                ],
+                "block": "minecraft:pink_concrete_powder"
+              }
+            ]
+          }
+        },
+        {
+          "id": "C19",
+          "title": "Climb checkpoint below the eight stairs",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  69,
+                  -47,
+                  -7
+                ],
+                "block": "minecraft:redstone_wire"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  69,
+                  -47,
+                  -5
+                ],
+                "block": "minecraft:redstone_wire"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  63,
+                  -47,
+                  -5
+                ],
+                "block": "minecraft:redstone_wire"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -40,
+                  150,
+                  -5,
+                  3,
+                  16,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "C20",
+          "title": "Climb checkpoint above the eight stairs",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  69,
+                  -47,
+                  -5
+                ],
+                "block": "minecraft:redstone_wire"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  63,
+                  -47,
+                  -5
+                ],
+                "block": "minecraft:redstone_wire"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -40,
+                  150,
+                  -5,
+                  3,
+                  16,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "C10",
+          "title": "Checkpoint near the top of the central tower",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  63,
+                  -47,
+                  -5
+                ],
+                "block": "minecraft:redstone_wire"
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -40,
+                  150,
+                  -5,
+                  3,
+                  16,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "TOP",
+          "title": "Reach the top",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -40,
+              150,
+              -5,
+              3,
+              16,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

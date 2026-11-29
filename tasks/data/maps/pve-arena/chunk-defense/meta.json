@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pve-arena/chunk-defense",
+  "name": "Chunk Defense",
+  "creator": "snakemasterepic",
+  "category": "pve-arena",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "?",
+    "expected_compat": "check"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "wave_reached"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/pve-maps/chunk-defense"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/pve-maps/chunk-defense"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

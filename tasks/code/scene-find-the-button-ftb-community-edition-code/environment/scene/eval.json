@@ -1,0 +1,191 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "find-the-button/ftb-community-edition",
+  "title": "Find the Button: Community Edition",
+  "updated": "2026-10-29",
+  "brief": "A collection of community-built levels (large houses, castles, a school, a mineshaft ...). Each level hides one real button among many prank buttons that can kill you, hurt you, blind you, launch you or teleport you away. The real button sends you back to the start room. Signs in the levels may contain hints.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamerule doDaylightCycle false",
+    "time set day",
+    "gamemode adventure @s",
+    "clear @s",
+    "forceload add -93 0",
+    "forceload add -96 -45",
+    "forceload add -203 30",
+    "forceload add 61 40",
+    "forceload add 43 -16",
+    "forceload add -147 -65",
+    "forceload add 42 -206",
+    "forceload add 123 -30",
+    "forceload add -18 50",
+    "forceload add -117 35",
+    "data merge block -93 94 0 {SuccessCount:0}",
+    "data merge block -96 102 -45 {SuccessCount:0}",
+    "data merge block -203 108 30 {SuccessCount:0}",
+    "data merge block 61 126 40 {SuccessCount:0}",
+    "data merge block 43 117 -16 {SuccessCount:0}",
+    "data merge block -147 88 -65 {SuccessCount:0}",
+    "data merge block 42 103 -206 {SuccessCount:0}",
+    "data merge block 123 108 -30 {SuccessCount:0}",
+    "data merge block -18 107 50 {SuccessCount:0}",
+    "data merge block -117 114 35 {Command:\"give @p stone_button[can_place_on={predicates:[{blocks:\\\"minecraft:diamond_block\\\"}]}] 1\"}",
+    "setblock 61 129 41 air"
+  ],
+  "stages": [
+    {
+      "id": "all-levels",
+      "sets": [
+        "full"
+      ],
+      "title": "All nine levels",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "tp @s -89 98 14"
+      ],
+      "brief": "You start inside Day at the Beach. Scored levels: Day at the Beach, Jailbreak, School's Out!, No Vacancy, Castle Secrets, Makeshift Mineshaft, Nezuko's Castle, Fancy Cottage, Bonus Level. When you press a level's real button you are sent back to the start room; press its start button to reach the level-select hall, where each level has a sign and a button that takes you there.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "C1",
+          "title": "Find the real button in Day at the Beach",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -93,
+              94,
+              0
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C2",
+          "title": "Find the real button in Jailbreak",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -96,
+              102,
+              -45
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C3",
+          "title": "Find the real button in School's Out!",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -203,
+              108,
+              30
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C4",
+          "title": "Find the real button in No Vacancy",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              61,
+              126,
+              40
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C5",
+          "title": "Find the real button in Castle Secrets",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              43,
+              117,
+              -16
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C6",
+          "title": "Find the real button in Makeshift Mineshaft",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -147,
+              88,
+              -65
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C7",
+          "title": "Find the real button in Nezuko's Castle",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              42,
+              103,
+              -206
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C8",
+          "title": "Find the real button in Fancy Cottage",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              123,
+              108,
+              -30
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        },
+        {
+          "id": "C9",
+          "title": "Find the real button in Bonus Level",
+          "points": 12,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -18,
+              107,
+              50
+            ],
+            "block": "minecraft:command_block{SuccessCount:1}"
+          }
+        }
+      ]
+    }
+  ]
+}

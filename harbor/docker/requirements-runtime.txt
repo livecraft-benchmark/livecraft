@@ -1,0 +1,9 @@
+# Python packages of the game image used in the paper (pip freeze of those images).
+numpy==1.26.4
+gymnasium==1.4.0
+opencv-python-headless==4.11.0.86
+av==17.1.0
+cloudpickle==3.1.2
+typing_extensions==4.16.0
+Farama-Notifications==0.0.6
+packaging==26.3

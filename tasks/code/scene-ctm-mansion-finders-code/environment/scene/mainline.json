@@ -1,0 +1,7 @@
+{
+  "setting": "stage",
+  "stage": "diamonds-1-10",
+  "on_load": [],
+  "spec": "/opt/scene/eval.json",
+  "death_limit": 50
+}

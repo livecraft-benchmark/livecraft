@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pve-arena/apocalyptic-wave-survival",
+  "name": "Apocalyptic: Wave Survival",
+  "creator": "kingzustin",
+  "category": "pve-arena",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.20.4",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": [
+    3,
+    3
+  ],
+  "length": {
+    "levels": 8,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 14954,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "wave_reached",
+    "boss_kill"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/apocalyptic-wave-survival"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 641207,
+    "file_id": 4960942
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

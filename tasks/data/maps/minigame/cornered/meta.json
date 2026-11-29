@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "minigame/cornered",
+  "name": "Cornered",
+  "creator": "TheWorfer27 / Smarty",
+  "category": "minigame",
+  "artifact": "world",
+  "tags": [
+    "board-strategy-ai",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    4
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": "https://theworfer27.itch.io/cornered",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "unknown",
+  "success_signals": [],
+  "source": {
+    "page": "https://theworfer27.itch.io/cornered"
+  },
+  "download": {
+    "method": "manual",
+    "page": "https://theworfer27.itch.io/cornered"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

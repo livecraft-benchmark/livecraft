@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "find-the-button/leandrov-find-the-button",
+  "name": "FIND_THE_BUTTON",
+  "creator": "leandrov",
+  "category": "find-the-button",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    1,
+    2
+  ],
+  "length": {
+    "levels": 10,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 34867,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "button_pressed",
+    "teleport"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/find-the-buttons"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 1028574,
+    "file_id": 5689348
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

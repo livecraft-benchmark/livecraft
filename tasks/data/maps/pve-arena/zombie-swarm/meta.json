@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pve-arena/zombie-swarm",
+  "name": "Zombie Swarm: Wave Survival 3.4",
+  "creator": "kingzustin",
+  "category": "pve-arena",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.20.4",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": [
+    3,
+    3
+  ],
+  "length": {
+    "levels": 3,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 17468,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "wave_reached",
+    "advancement"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/zombie-swarm-wave-survival"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 644129,
+    "file_id": 5654438
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

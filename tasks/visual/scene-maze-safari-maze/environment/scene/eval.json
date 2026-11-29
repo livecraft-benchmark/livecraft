@@ -1,0 +1,251 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/safari-maze",
+  "title": "Safari Maze",
+  "updated": "2026-10-29",
+  "brief": "You live in a house in the middle of a big hedge maze. Five levers (named \"LEVER\") are hidden around the maze: one each in the House, the Well, the Horse Stable, the Windmill and the Farm, kept in containers or item frames. Under the house is a puzzle room (reached through the \"To The Puzzle Room\" sign) with five iron blocks: put a lever on each iron block and switch it on. When all five are on, the map is complete. The maze has four destinations and many dead ends.",
+  "survival": "You are very unlikely to die here: the map is peaceful and falls do no damage. What you can lose is the levers you have collected. Do not lose them.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s"
+  ],
+  "stages": [
+    {
+      "id": "full-run",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Full run",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "spawnpoint @s -80 58 -201",
+        "tp @s -80 59 -201 facing -80 59 -188",
+        "forceload add -120 -196 -108 -184",
+        "forceload add -83 -199",
+        "forceload add -1 -102",
+        "forceload add -151 -110",
+        "forceload add 6 -278",
+        "forceload add -151 -269"
+      ],
+      "brief": "This run: collect all five levers and place them in the puzzle room.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "take-house",
+          "title": "House lever taken (furnace)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@s unless items block -83 52 -199 container.* minecraft:lever"
+          }
+        },
+        {
+          "id": "take-well",
+          "title": "Well lever taken (item frame)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@s unless entity @e[type=minecraft:item_frame,x=-0.5,y=56.97,z=-101.5,distance=..0.5,nbt={Item:{}}]"
+          }
+        },
+        {
+          "id": "take-stable",
+          "title": "Horse Stable lever taken (hopper)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -151,
+              52,
+              -110
+            ],
+            "block": "minecraft:hopper{Items:[]}"
+          }
+        },
+        {
+          "id": "take-mill",
+          "title": "Windmill lever taken (item frame)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@s unless entity @e[type=minecraft:item_frame,x=6.5,y=57.03,z=-277.5,distance=..0.5,nbt={Item:{}}]"
+          }
+        },
+        {
+          "id": "take-farm",
+          "title": "Farm lever taken (hidden chest)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -151,
+              51,
+              -269
+            ],
+            "block": "minecraft:chest{Items:[]}"
+          }
+        },
+        {
+          "id": "on-1",
+          "title": "Lever on iron block 1 (-111 33 -194) switched on",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -119,
+              33,
+              -185
+            ],
+            "block": "minecraft:redstone_block"
+          }
+        },
+        {
+          "id": "on-2",
+          "title": "Lever on iron block 2 (-111 33 -193) switched on",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -117,
+              33,
+              -184
+            ],
+            "block": "minecraft:redstone_block"
+          }
+        },
+        {
+          "id": "on-3",
+          "title": "Lever on iron block 3 (-111 33 -192) switched on",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -117,
+              33,
+              -186
+            ],
+            "block": "minecraft:redstone_block"
+          }
+        },
+        {
+          "id": "on-4",
+          "title": "Lever on iron block 4 (-111 33 -191) switched on",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -115,
+              33,
+              -184
+            ],
+            "block": "minecraft:redstone_block"
+          }
+        },
+        {
+          "id": "on-5",
+          "title": "Lever on iron block 5 (-111 33 -190) switched on",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -115,
+              33,
+              -186
+            ],
+            "block": "minecraft:redstone_block"
+          }
+        },
+        {
+          "id": "end",
+          "title": "All five on: teleported to the finale",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "count",
+                "min": 5,
+                "of": [
+                  {
+                    "type": "block",
+                    "pos": [
+                      -119,
+                      33,
+                      -185
+                    ],
+                    "block": "minecraft:redstone_block"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -117,
+                      33,
+                      -184
+                    ],
+                    "block": "minecraft:redstone_block"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -117,
+                      33,
+                      -186
+                    ],
+                    "block": "minecraft:redstone_block"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -115,
+                      33,
+                      -184
+                    ],
+                    "block": "minecraft:redstone_block"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      -115,
+                      33,
+                      -186
+                    ],
+                    "block": "minecraft:redstone_block"
+                  }
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -86,
+                  48,
+                  -52,
+                  10,
+                  14,
+                  10
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

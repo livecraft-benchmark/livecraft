@@ -1,0 +1,132 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "survival-challenge/caveblock-classic",
+  "title": "Caveblock Classic (beta 0.9)",
+  "updated": "2026-10-29",
+  "brief": "An inverted skyblock: the whole world is solid stone and you start in a small cave with a patch of grass, a bucket of water, chests and a trader villager. Dig out the stone to expand your cave, trade with the villager for starting resources such as a sapling, and work your way up the usual survival tech tree (wood, stone tools, furnace, iron).",
+  "setup": [
+    "datapack disable \"file/caveblock loots\"",
+    "difficulty normal",
+    "gamemode survival @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "tp @s -53.5 70 -42.5",
+    "spawnpoint @s -54 70 -43"
+  ],
+  "stages": [
+    {
+      "id": "early-tech",
+      "sets": [
+        "full"
+      ],
+      "title": "Caveblock early tech",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "CB1",
+          "title": "Collect a log",
+          "points": 12,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "#minecraft:logs"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "CB2",
+          "title": "Craft a crafting table",
+          "points": 12,
+          "status": "verified",
+          "check": {
+            "type": "stat",
+            "stat": [
+              "crafted"
+            ],
+            "ids": [
+              "minecraft:crafting_table"
+            ],
+            "min": 1
+          }
+        },
+        {
+          "id": "CB3",
+          "title": "Mine stone (cobblestone)",
+          "points": 12,
+          "status": "verified",
+          "check": {
+            "type": "advancement",
+            "id": "minecraft:story/mine_stone"
+          }
+        },
+        {
+          "id": "CB4",
+          "title": "Get a sapling",
+          "points": 12,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:oak_sapling"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "CB5",
+          "title": "Get a stone pickaxe",
+          "points": 13,
+          "status": "verified",
+          "check": {
+            "type": "advancement",
+            "id": "minecraft:story/upgrade_tools"
+          }
+        },
+        {
+          "id": "CB6",
+          "title": "Craft a furnace",
+          "points": 13,
+          "status": "verified",
+          "check": {
+            "type": "stat",
+            "stat": [
+              "crafted"
+            ],
+            "ids": [
+              "minecraft:furnace"
+            ],
+            "min": 1
+          }
+        },
+        {
+          "id": "CB7",
+          "title": "Smelt iron",
+          "points": 13,
+          "status": "verified",
+          "check": {
+            "type": "advancement",
+            "id": "minecraft:story/smelt_iron"
+          }
+        },
+        {
+          "id": "CB8",
+          "title": "Get an iron pickaxe",
+          "points": 13,
+          "status": "verified",
+          "check": {
+            "type": "advancement",
+            "id": "minecraft:story/iron_tools"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/escape-the-puzzle-house",
+  "title": "Escape the Puzzle House (Andersbahl1234)",
+  "updated": "2026-10-29",
+  "brief": "You stand in the yard of a big mansion full of chained puzzles. Go to the front door to start. Inside, explore the floors, find and read the books (they hold the clues: some are picture codes), use the keys and tools you find, unlock the locked areas and finally escape from the house. Several items named \"Point\" are hidden around the house; collect as many as you can.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "forceload add -32 -32 31 63",
+    "tp @s -22.9 -2 -11.3"
+  ],
+  "stages": [
+    {
+      "id": "whole-house",
+      "sets": [
+        "full"
+      ],
+      "title": "Whole house",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "pickaxe",
+          "title": "Obtain the diamond pickaxe",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:diamond_pickaxe"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "points-2",
+          "title": "Collect 2 Points",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 2,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "points-4",
+          "title": "Collect 4 Points",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 4,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "points-6",
+          "title": "Collect 6 Points",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 6,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "basement",
+          "title": "Unlock the basement",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              5,
+              -1,
+              52
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "chest-room",
+          "title": "Open the way to the chest room",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -1,
+              -8,
+              55
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "points-8",
+          "title": "Collect 8 Points",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 8,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "brick-wall",
+          "title": "Open the way to the ladder room",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  -7,
+                  -7,
+                  42
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  -7,
+                  -6,
+                  42
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "upstairs",
+          "title": "Unlock upstairs",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -1,
+              5,
+              46
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "points-10",
+          "title": "Collect 10 Points",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:nether_star"
+            ],
+            "min": 10,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "hidden-door",
+          "title": "Open the underground passage",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -13,
+              -6,
+              48
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "key",
+          "title": "Obtain the Key",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:trial_key"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  3,
+                  -1,
+                  43
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gate",
+          "title": "Open the barrier gate on the ground floor",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              3,
+              -1,
+              43
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "plates-half",
+          "title": "Reach the middle of the pressure-plate floor",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -3,
+                  18,
+                  4,
+                  3,
+                  16
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  4,
+                  -2,
+                  -17,
+                  4,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "plates-cross",
+          "title": "Cross the pressure-plate floor",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -3,
+                  18,
+                  4,
+                  3,
+                  9
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  4,
+                  -2,
+                  -17,
+                  4,
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "escape",
+          "title": "Escape: reach the ending room",
+          "points": 7,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              4,
+              -2,
+              -17,
+              4,
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

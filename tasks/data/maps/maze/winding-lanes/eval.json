@@ -1,0 +1,220 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/winding-lanes",
+  "title": "Winding Lanes",
+  "updated": "2026-10-29",
+  "brief": "A colourful hub maze with twelve themed mazes. Each themed maze has a polished blackstone button at its end; pressing it completes that maze and sends you back to the hub spawn. You will be placed at the start of the first themed maze, Harrowing Hedges.",
+  "survival": "You cannot die from fire, lava, drowning or falling on this map, so there is no death to avoid. What you can lose is the time spent in the wrong part of the maze.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "forceload add 958 715 995 830",
+    "effect give @s night_vision infinite 0 true",
+    "spawnpoint @s 966 5 728"
+  ],
+  "stages": [
+    {
+      "id": "hedges",
+      "sets": [
+        "full"
+      ],
+      "title": "Maze 1: Harrowing Hedges",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "tp @s 1065 4 691"
+      ],
+      "brief": "This run: you are at the start of the maze \"Harrowing Hedges\". Find the polished blackstone button at its end and press it.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "H-R7_5",
+          "title": "Harrowing Hedges: within 7.5 blocks of the end button",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1054,
+                  1,
+                  670,
+                  22,
+                  8,
+                  22
+                ],
+                "center3": [
+                  1065.5,
+                  4,
+                  679.5
+                ],
+                "radius": 7.5
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1054,
+                  1,
+                  670,
+                  22,
+                  8,
+                  22
+                ],
+                "center3": [
+                  1065.5,
+                  4,
+                  679.5
+                ],
+                "radius": 4.5
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1054,
+                  1,
+                  670,
+                  22,
+                  8,
+                  22
+                ],
+                "center3": [
+                  1065.5,
+                  4,
+                  679.5
+                ],
+                "radius": 1.5
+              },
+              {
+                "type": "block",
+                "pos": [
+                  973,
+                  7,
+                  717
+                ],
+                "block": "minecraft:redstone_wire"
+              }
+            ]
+          }
+        },
+        {
+          "id": "H-R4_5",
+          "title": "Harrowing Hedges: within 4.5 blocks of the end button",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1054,
+                  1,
+                  670,
+                  22,
+                  8,
+                  22
+                ],
+                "center3": [
+                  1065.5,
+                  4,
+                  679.5
+                ],
+                "radius": 4.5
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1054,
+                  1,
+                  670,
+                  22,
+                  8,
+                  22
+                ],
+                "center3": [
+                  1065.5,
+                  4,
+                  679.5
+                ],
+                "radius": 1.5
+              },
+              {
+                "type": "block",
+                "pos": [
+                  973,
+                  7,
+                  717
+                ],
+                "block": "minecraft:redstone_wire"
+              }
+            ]
+          }
+        },
+        {
+          "id": "H-R1_5",
+          "title": "Harrowing Hedges: within 1.5 blocks of the end button",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1054,
+                  1,
+                  670,
+                  22,
+                  8,
+                  22
+                ],
+                "center3": [
+                  1065.5,
+                  4,
+                  679.5
+                ],
+                "radius": 1.5
+              },
+              {
+                "type": "block",
+                "pos": [
+                  973,
+                  7,
+                  717
+                ],
+                "block": "minecraft:redstone_wire"
+              }
+            ]
+          }
+        },
+        {
+          "id": "W1",
+          "title": "Finish Harrowing Hedges",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              973,
+              7,
+              717
+            ],
+            "block": "minecraft:redstone_wire"
+          }
+        }
+      ]
+    }
+  ]
+}

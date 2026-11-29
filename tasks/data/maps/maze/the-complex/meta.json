@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "maze/the-complex",
+  "name": "The Complex: An Open-World Maze",
+  "creator": "DeuxiemeCarlin",
+  "category": "maze",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "exit_reached"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/maze-maps/the-complex-an-open-world-maze-1-01"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/maze-maps/the-complex-an-open-world-maze-1-01"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "dropper/delightful-dropper-2",
+  "title": "Delightful Dropper 2 (EdanEA, jwicker6)",
+  "updated": "2026-10-30",
+  "brief": "A dropper map. Each level is a 30x30 shaft: jump off the platform at the top and fall about a hundred blocks past the obstacles. You have a single heart, so any fall damage kills you: only the soft landing spots at the bottom are safe. Dying sends you back to the top of the level.",
+  "survival": "You have a single heart, so any fall damage kills you: only the soft landing spots at the bottom are safe, and lava and fire there kill you too. Every death sends you back to the top of the current level and costs you progress. Do not die.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "attribute @s minecraft:generic.max_health base set 2"
+  ],
+  "stages": [
+    {
+      "id": "level-1",
+      "sets": [
+        "full"
+      ],
+      "title": "Levels 1-10",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "spawnpoint @s 19 201 5038",
+        "tp @s 19 201 5038 -90 0",
+        "fill 7 102 5060 22 102 5076 minecraft:water replace air",
+        "fill 6 102 5068 32 102 5074 minecraft:water replace air",
+        "fill 13 102 5055 22 102 5081 minecraft:water replace air",
+        "fill 10 102 5063 24 102 5079 minecraft:water replace air",
+        "fill 30 102 5066 31 102 5076 minecraft:water replace air",
+        "fill 5 102 5065 25 102 5067 minecraft:water replace air",
+        "fill 31 102 5065 32 102 5067 minecraft:water replace air",
+        "fill 11 102 5065 25 102 5080 minecraft:water replace air",
+        "fill 29 102 5067 29 102 5067 minecraft:water replace air",
+        "forceload add 20 5184",
+        "data merge block 20 98 5184 {Command:\"execute if items block 14 201 5187 container.* minecraft:paper[minecraft:custom_name='\\\"071528\\\"'] run function dd2:levels/level7\"}",
+        "forceload remove 20 5184"
+      ],
+      "brief": "Levels 1-10 are scored: you start at the top platform of level 1. Reach the bottom of each shaft alive, then press the Next Level button there to be taken to the top of the next level. Level 6 runs upwards: the button at its bottom gives levitation, and at the top the signs explain the code to write on paper (anvil) and put in the dropper to reach level 7.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L1",
+          "title": "Reach the bottom of level 1 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5023,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L2",
+          "title": "Reach the bottom of level 2 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5053,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L3",
+          "title": "Reach the bottom of level 3 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5083,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L4",
+          "title": "Reach the bottom of level 4 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5113,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L5",
+          "title": "Reach the bottom of level 5 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5143,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L6",
+          "title": "Clear level 6 (rise to the top and enter the code)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5203,dx=29,dy=105,dz=29]"
+          }
+        },
+        {
+          "id": "L7",
+          "title": "Reach the bottom of level 7 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5204,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L8",
+          "title": "Reach the bottom of level 8 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5234,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L9",
+          "title": "Reach the bottom of level 9 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5264,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        },
+        {
+          "id": "L10",
+          "title": "Reach the bottom of level 10 alive",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "entity",
+            "selector": "@e[type=minecraft:player,x=5,y=100,z=5294,dx=29,dy=4,dz=29,nbt={FallDistance:0.0f}]"
+          }
+        }
+      ]
+    }
+  ]
+}

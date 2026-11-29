@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pve-arena/aghanims-labyrinth-2",
+  "name": "Aghanim's Labyrinth 2",
+  "creator": "MrKheese",
+  "category": "pve-arena",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "room_cleared",
+    "boss_kill"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/pve-maps/aghanim-s-labyrinth-2-1-1-1"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/pve-maps/aghanim-s-labyrinth-2-1-1-1"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

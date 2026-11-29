@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "parkour/project-run-2",
+  "name": "Project Run 2",
+  "creator": "Minigame Makers (100+ builders)",
+  "category": "parkour",
+  "artifact": "world",
+  "tags": [
+    "collab",
+    "branching"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    1,
+    3
+  ],
+  "length": {
+    "levels": 95,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "reach_location",
+    "ending_reached"
+  ],
+  "source": {
+    "page": "https://www.planetminecraft.com/project/project-run-2-6442126/"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/parkour-maps/project-run-2"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

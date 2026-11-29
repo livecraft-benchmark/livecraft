@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "find-the-button/buttonquest-25-realms",
+  "name": "ButtonQuest: The 25 Mythical Realms",
+  "creator": "Yuliun, GHJURD & Xmmaud",
+  "category": "find-the-button",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.20.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": 25,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "button_pressed"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/finding-maps/buttonquest-the-25-mythical-realms"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/finding-maps/buttonquest-the-25-mythical-realms"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

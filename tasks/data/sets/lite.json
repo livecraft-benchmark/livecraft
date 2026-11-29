@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "minecraft": "1.21.1",
+  "name": "lite",
+  "description": "The 20 Lite maps of LiveCraft, two per category.",
+  "maps": [
+    {
+      "id": "parkour/hielke-parkour-paradise",
+      "category": "parkour",
+      "name": "Parkour Paradise",
+      "creator": "Hielke",
+      "task": "scene-parkour-hielke-parkour-paradise"
+    },
+    {
+      "id": "parkour/easy-parkour-smaximum",
+      "category": "parkour",
+      "name": "Easy Parkour!!!",
+      "creator": "Smaximum_yt",
+      "task": "scene-parkour-easy-parkour-smaximum"
+    },
+    {
+      "id": "dropper/the-drop-2",
+      "category": "dropper",
+      "name": "The Drop 2",
+      "creator": "Chocobodo",
+      "task": "scene-dropper-the-drop-2"
+    },
+    {
+      "id": "dropper/the-easiest-dropper",
+      "category": "dropper",
+      "name": "The Easiest Dropper",
+      "creator": "DrJones4",
+      "task": "scene-dropper-the-easiest-dropper"
+    },
+    {
+      "id": "maze/amazeing",
+      "category": "maze",
+      "name": "aMAZEing",
+      "creator": "Shumanman",
+      "task": "scene-maze-amazeing"
+    },
+    {
+      "id": "maze/safari-maze",
+      "category": "maze",
+      "name": "Safari Maze",
+      "creator": "Das_Skou",
+      "task": "scene-maze-safari-maze"
+    },
+    {
+      "id": "find-the-button/ftb-overworld",
+      "category": "find-the-button",
+      "name": "Find the Button: Overworld",
+      "creator": "Mento",
+      "task": "scene-find-the-button-ftb-overworld"
+    },
+    {
+      "id": "find-the-button/leandrov-find-the-button",
+      "category": "find-the-button",
+      "name": "FIND_THE_BUTTON",
+      "creator": "leandrov",
+      "task": "scene-find-the-button-leandrov-find-the-button"
+    },
+    {
+      "id": "escape/escape-rooms-4-2",
+      "category": "escape",
+      "name": "Escape Rooms 4^2",
+      "creator": "Fireless007",
+      "task": "scene-escape-escape-rooms-4-2"
+    },
+    {
+      "id": "escape/just-another-escape-house",
+      "category": "escape",
+      "name": "Just Another Escape House",
+      "creator": "Suhn Jhi",
+      "task": "scene-escape-just-another-escape-house"
+    },
+    {
+      "id": "puzzle/evergrowth",
+      "category": "puzzle",
+      "name": "Evergrowth",
+      "creator": "Gamemode 4",
+      "task": "scene-puzzle-evergrowth"
+    },
+    {
+      "id": "puzzle/variety",
+      "category": "puzzle",
+      "name": "Variety",
+      "creator": "FatalVortex",
+      "task": "scene-puzzle-variety"
+    },
+    {
+      "id": "ctm/mapwreck-7",
+      "category": "ctm",
+      "name": "Mapwreck 7: Subterranean",
+      "creator": "CTM Community",
+      "task": "scene-ctm-mapwreck-7"
+    },
+    {
+      "id": "ctm/mansion-finders",
+      "category": "ctm",
+      "name": "The Mansion - A Finders CTM",
+      "creator": "user_zysb6jpzjav9in4r",
+      "task": "scene-ctm-mansion-finders"
+    },
+    {
+      "id": "pve-arena/apocalyptic-wave-survival",
+      "category": "pve-arena",
+      "name": "Apocalyptic: Wave Survival",
+      "creator": "kingzustin",
+      "task": "scene-pve-arena-apocalyptic-wave-survival"
+    },
+    {
+      "id": "pve-arena/chunk-defense",
+      "category": "pve-arena",
+      "name": "Chunk Defense",
+      "creator": "?",
+      "task": "scene-pve-arena-chunk-defense"
+    },
+    {
+      "id": "survival-challenge/oneblock-crepi",
+      "category": "survival-challenge",
+      "name": "Oneblock Original v3.0.2",
+      "creator": "Crepi (Crimson Creations)",
+      "task": "scene-survival-challenge-oneblock-crepi"
+    },
+    {
+      "id": "survival-challenge/oneblock-reborn",
+      "category": "survival-challenge",
+      "name": "OneBlock Reborn 1.1.6",
+      "creator": "Gamerz_Riot",
+      "task": "scene-survival-challenge-oneblock-reborn"
+    },
+    {
+      "id": "minigame/cornered",
+      "category": "minigame",
+      "name": "Cornered",
+      "creator": "TheWorfer27 / Smarty",
+      "task": "scene-minigame-cornered"
+    },
+    {
+      "id": "minigame/build-boat-diamonds",
+      "category": "minigame",
+      "name": "Build a Boat for Diamonds",
+      "creator": "TheWorfer27",
+      "task": "scene-minigame-build-boat-diamonds"
+    }
+  ]
+}

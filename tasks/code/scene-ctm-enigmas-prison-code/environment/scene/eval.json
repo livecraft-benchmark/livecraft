@@ -1,0 +1,286 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "ctm/enigmas-prison",
+  "title": "Enigma's Prison (Link2012)",
+  "updated": "2026-10-29",
+  "brief": "A very hard, short survival Complete-the-Monument map with only two wools. You start in a small prison cell with the monument (a red and a blue slot, currently filled with glass) in front of you and two routes: the spicy route leads to the red wool, the windy route to the blue wool. Inside the map you only have one heart. Dying resets the map but keeps wools already placed on the monument.",
+  "survival": "You have only one heart, so almost any damage kills you. A death sends you back to the start of the prison and costs you the time to get back; wool you already placed on the monuments stays. Do not die.",
+  "setup": [
+    "difficulty normal",
+    "gamemode survival @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "scoreboard players set red temp 0",
+    "scoreboard players set blue temp 0"
+  ],
+  "stages": [
+    {
+      "id": "both-routes",
+      "sets": [
+        "full"
+      ],
+      "title": "Both routes (red and blue wool)",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "tp @s -359 69 1243 0 0",
+        "spawnpoint @s -359 69 1243 0"
+      ],
+      "brief": "Bring both wools to the monument: the red wool through the spicy route and the blue wool through the windy route, in any order. Getting closer to each wool, obtaining it and placing it are scored separately.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "red-near30",
+          "title": "Within 30 blocks of the red wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -316.5,
+                  51.5,
+                  1229.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:red_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "red",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "red-near20",
+          "title": "Within 20 blocks of the red wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -316.5,
+                  51.5,
+                  1229.5
+                ],
+                "radius": 20
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:red_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "red",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "red-near10",
+          "title": "Within 10 blocks of the red wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -316.5,
+                  51.5,
+                  1229.5
+                ],
+                "radius": 10
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:red_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "red",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "red-got",
+          "title": "Obtain the red wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:red_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "red",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "red-placed",
+          "title": "Place the red wool on the monument",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "red",
+            "objective": "temp",
+            "min": 1
+          }
+        },
+        {
+          "id": "blue-near20",
+          "title": "Within 20 blocks of the blue wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -342.5,
+                  91.5,
+                  1235.5
+                ],
+                "radius": 20
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blue_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "blue",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "blue-near10",
+          "title": "Within 10 blocks of the blue wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  -342.5,
+                  91.5,
+                  1235.5
+                ],
+                "radius": 10
+              },
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blue_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "blue",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "blue-got",
+          "title": "Obtain the blue wool",
+          "points": 11,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "inventory",
+                "ids": [
+                  "minecraft:blue_wool"
+                ],
+                "min": 1,
+                "when": "ever"
+              },
+              {
+                "type": "score",
+                "holder": "blue",
+                "objective": "temp",
+                "min": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "blue-placed",
+          "title": "Place the blue wool on the monument",
+          "points": 12,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "blue",
+            "objective": "temp",
+            "min": 1
+          }
+        }
+      ]
+    }
+  ]
+}

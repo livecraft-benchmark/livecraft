@@ -1,0 +1,339 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "dropper/pogdrop",
+  "title": "PogDrop (TheP8 / Vankkeri)",
+  "updated": "2026-10-30",
+  "brief": "A dropper map with 20 levels in four themed wings (Nether, The End, Nature, Underground; 5 levels each). From the central lobby, walk down a wing's corridor and drop into a level's entrance hole in the floor to be teleported to the start of that level. Get through the level without dying: long falls are only survivable when you land on something that breaks the fall (water, slime, cobwebs, vines and the like). At the end of each level, find and press the button to clear it: you return to the lobby, the level's entrance is sealed with black glass, and the next level of that wing opens. Dying sends you back to the start of the current level; each level's start also has a button back to the lobby.",
+  "survival": "A long fall kills you unless you land on something that breaks it, such as water, slime, cobwebs or vines. Every death sends you back to the start of the current level and costs you progress. Do not die.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect give @s minecraft:night_vision infinite 0 true",
+    "forceload add -32 -36 32 36",
+    "forceload add -33 55 -31 57",
+    "setblock -32 6 56 minecraft:oak_button[face=wall,facing=east]"
+  ],
+  "stages": [
+    {
+      "id": "all-wings",
+      "sets": [
+        "full"
+      ],
+      "title": "All four wings (20 levels)",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "spawnpoint @s 0 41 0",
+        "tp @s 0 41 0 90 0"
+      ],
+      "brief": "This run scores all 20 levels of the four wings, in any order.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "NE1",
+          "title": "Nether level 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              14,
+              39,
+              -15
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NE2",
+          "title": "Nether level 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              21,
+              39,
+              -15
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NE3",
+          "title": "Nether level 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              14,
+              39,
+              14
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NE4",
+          "title": "Nether level 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              21,
+              39,
+              14
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NE5",
+          "title": "Nether level 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              27,
+              39,
+              -1
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "EN1",
+          "title": "End level 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              14,
+              39,
+              20
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "EN2",
+          "title": "End level 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              14,
+              39,
+              27
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "EN3",
+          "title": "End level 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -15,
+              39,
+              20
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "EN4",
+          "title": "End level 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -15,
+              39,
+              27
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "EN5",
+          "title": "End level 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -1,
+              39,
+              33
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NA1",
+          "title": "Nature level 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -15,
+              39,
+              14
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NA2",
+          "title": "Nature level 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -22,
+              39,
+              14
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NA3",
+          "title": "Nature level 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -15,
+              39,
+              -15
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NA4",
+          "title": "Nature level 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -22,
+              39,
+              -15
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "NA5",
+          "title": "Nature level 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -29,
+              39,
+              -1
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "UN1",
+          "title": "Underground level 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -15,
+              39,
+              -21
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "UN2",
+          "title": "Underground level 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -15,
+              39,
+              -28
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "UN3",
+          "title": "Underground level 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              14,
+              39,
+              -21
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "UN4",
+          "title": "Underground level 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              14,
+              39,
+              -28
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        },
+        {
+          "id": "UN5",
+          "title": "Underground level 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -1,
+              39,
+              -35
+            ],
+            "block": "minecraft:black_stained_glass"
+          }
+        }
+      ]
+    }
+  ]
+}

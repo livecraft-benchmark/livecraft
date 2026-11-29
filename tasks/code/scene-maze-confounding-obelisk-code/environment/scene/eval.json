@@ -1,0 +1,256 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/confounding-obelisk",
+  "title": "Confounding Obelisk",
+  "updated": "2026-10-30",
+  "brief": "A giant tower of stacked mazes: every floor is an 80x80 themed maze. You start in the small entrance booth of a floor; the exit is a small booth on the opposite side of that floor. Step into the exit booth and you are teleported up to the start of the next floor. Climb as many floors as you can.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect give @s night_vision infinite 0 true",
+    "effect give @s instant_health 1 5 true"
+  ],
+  "stages": [
+    {
+      "id": "floors-28-up",
+      "sets": [
+        "full"
+      ],
+      "title": "Floors 28 and up",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "spawnpoint @s 0 -52 35",
+        "tp @s 0.5 -52 35.5 facing 0.5 -52 0.5"
+      ],
+      "brief": "This run starts at the entrance of floor 28. Climb floor after floor as far as you can; every floor you clear from 28 up to 47 scores the same.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "F28",
+          "title": "Clear floor 28 (The Honeyed Hive)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": -36
+          }
+        },
+        {
+          "id": "F29",
+          "title": "Clear floor 29 (The Complementary Scheme)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": -18
+          }
+        },
+        {
+          "id": "F30",
+          "title": "Clear floor 30 (The Volcanic Delta)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": -2
+          }
+        },
+        {
+          "id": "F31",
+          "title": "Clear floor 31",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 15
+          }
+        },
+        {
+          "id": "F32",
+          "title": "Clear floor 32",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 32
+          }
+        },
+        {
+          "id": "F33",
+          "title": "Clear floor 33",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 49
+          }
+        },
+        {
+          "id": "F34",
+          "title": "Clear floor 34",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 66
+          }
+        },
+        {
+          "id": "F35",
+          "title": "Clear floor 35",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 82
+          }
+        },
+        {
+          "id": "F36",
+          "title": "Clear floor 36 (The Gameboy Screen)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 99
+          }
+        },
+        {
+          "id": "F37",
+          "title": "Clear floor 37 (The Winter Relic)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 116
+          }
+        },
+        {
+          "id": "F38",
+          "title": "Clear floor 38 (The Flesh Floor)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 133
+          }
+        },
+        {
+          "id": "F39",
+          "title": "Clear floor 39",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 150
+          }
+        },
+        {
+          "id": "F40",
+          "title": "Clear floor 40",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 167
+          }
+        },
+        {
+          "id": "F41",
+          "title": "Clear floor 41",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 184
+          }
+        },
+        {
+          "id": "F42",
+          "title": "Clear floor 42",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 201
+          }
+        },
+        {
+          "id": "F43",
+          "title": "Clear floor 43",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 218
+          }
+        },
+        {
+          "id": "F44",
+          "title": "Clear floor 44 (The Ruby Mesa)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 235
+          }
+        },
+        {
+          "id": "F45",
+          "title": "Clear floor 45 (The Lifesize Pacmaze)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 252
+          }
+        },
+        {
+          "id": "F46",
+          "title": "Clear floor 46 (The Mardi Gras Gallery)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 269
+          }
+        },
+        {
+          "id": "F47",
+          "title": "Clear floor 47",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "y_min": 286
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "escape/whispers-in-hall",
+  "name": "Whispers in the Hall",
+  "creator": "That Dude",
+  "category": "escape",
+  "artifact": "world",
+  "tags": [
+    "investigation-horror",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": "https://www.minecraftmaps.com/50493-whispers-in-the-hall",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "unknown",
+  "success_signals": [],
+  "source": {
+    "page": "https://www.minecraftmaps.com/50493-whispers-in-the-hall"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/horror-maps/whispers-in-the-hall"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

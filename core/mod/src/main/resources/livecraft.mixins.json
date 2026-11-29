@@ -1,0 +1,28 @@
+{
+	"required": true,
+	"package": "livecraft.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"BackupConfirmScreenAccessor",
+		"BlockableEventLoopInvoker",
+		"ConfirmScreenAccessor",
+		"ConnectionAccessor",
+		"DatapackLoadFailureScreenAccessor",
+		"GameRendererMixin",
+		"HeadlessGlMixin",
+		"InputConstantsMixin",
+		"MinecraftMixin",
+		"MinecraftServerMixin",
+		"MouseHandlerInvoker",
+		"RenderSystemMixin",
+		"WindowMixin"
+	],
+	"server": [
+		"DedicatedServerMixin",
+		"CodeTimingMixin",
+		"CodeKeepAliveInvoker"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

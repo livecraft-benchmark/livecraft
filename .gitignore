@@ -1,0 +1,16 @@
+# Map worlds are installed by scripts/fetch_maps.py (separate package)
+tasks/*/scene-*/environment/scene/world.zip
+tasks/*/scene-*/environment/scene/world.zip.part
+# Build outputs, runtimes, results
+core/mod/build/
+core/mod/.gradle/
+core/mod/run/
+core/vendor/mine-ai-mcp/node_modules/
+.runtimes/
+.venv/
+core/.venv/
+jobs/
+validation/
+__pycache__/
+*.egg-info/
+*.env

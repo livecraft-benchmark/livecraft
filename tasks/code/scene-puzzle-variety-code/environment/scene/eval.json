@@ -1,0 +1,296 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "puzzle/variety",
+  "title": "Variety (FatalVortex)",
+  "updated": "2026-10-29",
+  "brief": "A collection map with several game types (find the button, mazes, puzzles, parkour, droppers and more), each with its own lobby. In a lobby, each level has its own entrance labelled with the level's name; entering it starts the level. Completing a level shows \"Level Completed\" and returns you to that lobby. Health does not regenerate naturally.",
+  "survival": "Your health does not regenerate on its own, so any damage you take lasts for the rest of the run. Dying throws\nyou out of the level you are in, and you have to start it again.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s"
+  ],
+  "stages": [
+    {
+      "id": "ftb-and-maze",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Find the Button and Maze: 18 levels",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "forceload add -210 -163 -192 -148",
+        "forceload add -210 -190 -195 -172",
+        "forceload add -262 -176 -247 -161",
+        "fill -249 65 -163 -260 67 -174 air replace barrier",
+        "setblock -253 252 -155 minecraft:stone_button[face=wall,facing=north]",
+        "spawnpoint @s -251 65 -165",
+        "tp @s -251 65 -165"
+      ],
+      "brief": "This run starts in the main lobby. Clear as many levels of the Find the Button and Maze game types as you can (nine Find the Button levels and eight Maze levels; The Cluttered Barn is not scored), in any order; other game types are not scored.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "ftb-prison",
+          "title": "Clear The Prison Cell",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -209,
+              64,
+              -149
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-forest",
+          "title": "Clear A Little Forest",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -193,
+              64,
+              -159
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-bakery",
+          "title": "Clear The Bland Bakery",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -193,
+              64,
+              -149
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-sandy",
+          "title": "Clear Sandy Station",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -206,
+              65,
+              -162
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-ruins",
+          "title": "Clear Ancient Ruins",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -193,
+              65,
+              -154
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-annoyance",
+          "title": "Clear Annoyance",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -196,
+              65,
+              -162
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-castle",
+          "title": "Clear King William's Castle",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -209,
+              64,
+              -159
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-meteor",
+          "title": "Clear Meteor Crater",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -201,
+              64,
+              -162
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "ftb-vortex",
+          "title": "Clear Vortex St.",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -209,
+              65,
+              -154
+            ],
+            "block": "minecraft:red_concrete"
+          }
+        },
+        {
+          "id": "maze-well",
+          "title": "Clear The Overgrown Well",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -196,
+              65,
+              -173
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-barrier",
+          "title": "Clear Barrier Blocks",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -209,
+              65,
+              -186
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-twenty",
+          "title": "Clear Twenty Seconds",
+          "points": 6,
+          "status": "todo",
+          "check": {
+            "type": "block",
+            "pos": [
+              -209,
+              64,
+              -176
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-sheep",
+          "title": "Clear Sheep Guiding",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -206,
+              65,
+              -173
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-library",
+          "title": "Clear The Library",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -201,
+              65,
+              -189
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-malicious",
+          "title": "Clear The Malicious Maze",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -209,
+              65,
+              -181
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-apartments",
+          "title": "Clear The Apartments",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -196,
+              64,
+              -189
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        },
+        {
+          "id": "maze-ever-end",
+          "title": "Clear Does It Ever End?",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              -206,
+              65,
+              -189
+            ],
+            "block": "minecraft:yellow_concrete"
+          }
+        }
+      ]
+    }
+  ]
+}

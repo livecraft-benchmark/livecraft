@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "find-the-button/ftb-plus-2",
+  "name": "Find The Button 2",
+  "creator": "d_de_diego_d",
+  "category": "find-the-button",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "?",
+    "expected_compat": "check"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 59725,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "button_pressed"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/find-the-button-plus-2"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 1310753,
+    "file_id": 7555415
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

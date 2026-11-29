@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "find-the-button/ftb-community-edition",
+  "name": "Find the Button: Community Edition",
+  "creator": "Drag0n_Tamer",
+  "category": "find-the-button",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.20.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "button_pressed"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/finding-maps/find-the-button-community-edition-1-0"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/finding-maps/find-the-button-community-edition-1-0"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

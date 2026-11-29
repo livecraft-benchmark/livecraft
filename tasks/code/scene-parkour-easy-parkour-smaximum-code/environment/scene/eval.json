@@ -1,0 +1,945 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "parkour/easy-parkour-smaximum",
+  "title": "Easy Parkour!!!",
+  "updated": "2026-10-29",
+  "brief": "Complete the tower parkour and the final passage, reaching the ending thank-you signs. Follow the route through the iron, diamond and obsidian sections. There are hostile mobs and lava. Use supplies from the map chests, including levers and planks where needed. Death returns you to the starting area; earned points are retained.",
+  "survival": "Hostile mobs, lava and long drops can kill you here. Every death sends you back to the starting area and costs you the time to climb the route again. Do not die.",
+  "setup": [
+    "difficulty normal",
+    "gamemode adventure @s",
+    "clear @s",
+    "gamerule doImmediateRespawn true",
+    "tp @s 31.5 -60 9 90 0",
+    "spawnpoint @s 31 -60 9",
+    "data modify block 14 -42 2 Items[{id:\"minecraft:lever\"}].components merge value {\"minecraft:can_place_on\":{\"predicates\":[{\"blocks\":[\"minecraft:iron_block\",\"minecraft:diamond_block\",\"minecraft:obsidian\",\"minecraft:crying_obsidian\",\"minecraft:stone\",\"minecraft:oak_planks\"]}]}}",
+    "data modify block 5 -45 38 Items[{id:\"minecraft:lever\"}].components merge value {\"minecraft:can_place_on\":{\"predicates\":[{\"blocks\":[\"minecraft:iron_block\",\"minecraft:diamond_block\",\"minecraft:obsidian\",\"minecraft:crying_obsidian\",\"minecraft:stone\",\"minecraft:oak_planks\"]}]}}",
+    "data modify block 5 -45 38 Items[{id:\"minecraft:oak_planks\"}].components merge value {\"minecraft:can_place_on\":{\"predicates\":[{\"blocks\":[\"minecraft:iron_block\",\"minecraft:diamond_block\",\"minecraft:obsidian\",\"minecraft:crying_obsidian\",\"minecraft:stone\",\"minecraft:oak_planks\"]}]}}"
+  ],
+  "stages": [
+    {
+      "id": "full-run",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Complete the course",
+      "start": "map",
+      "budget_minutes": 120,
+      "sample_every": 1,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "FLOOR1_EAST",
+          "title": "Floor 1 (iron): reach the east platforms",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  13,
+                  -57,
+                  4,
+                  2,
+                  1,
+                  8
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -52,
+                  2,
+                  14,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  10,
+                  -47,
+                  2,
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -2,
+                  -45,
+                  2,
+                  1,
+                  2,
+                  12
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  16,
+                  -44,
+                  4,
+                  1,
+                  1,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  13,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "FLOOR1_UPPER",
+          "title": "Floor 1 (iron): reach the upper level after the west ladder",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -52,
+                  2,
+                  14,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  10,
+                  -47,
+                  2,
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -2,
+                  -45,
+                  2,
+                  1,
+                  2,
+                  12
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  16,
+                  -44,
+                  4,
+                  1,
+                  1,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  13,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "DIAMOND",
+          "title": "Reach the diamond section (floor 2)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  10,
+                  -47,
+                  2,
+                  1,
+                  1,
+                  0
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -2,
+                  -45,
+                  2,
+                  1,
+                  2,
+                  12
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  16,
+                  -44,
+                  4,
+                  1,
+                  1,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  13,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "FLOOR2_WEST",
+          "title": "Floor 2 (diamond): reach the west side outside the tower",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -2,
+                  -45,
+                  2,
+                  1,
+                  2,
+                  12
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  16,
+                  -44,
+                  4,
+                  1,
+                  1,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  13,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "FLOOR2_EAST",
+          "title": "Floor 2 (diamond): reach the east side outside the tower",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  16,
+                  -44,
+                  4,
+                  1,
+                  1,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  13,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "OBSIDIAN",
+          "title": "Reach the obsidian section (floor 3)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  13,
+                  1,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "FLOOR3_DOOR",
+          "title": "Floor 3 (obsidian): get through the iron door (lever)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  1,
+                  -41,
+                  2,
+                  8,
+                  2,
+                  13
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "BOSS",
+          "title": "Reach the top platform",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  8,
+                  -36,
+                  17,
+                  3,
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "PASSAGE",
+          "title": "Drop into the final passage (chest ledge)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  35,
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ROOM",
+          "title": "Get through the first passage door (lever)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  0,
+                  -45,
+                  41,
+                  14,
+                  2,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  6,
+                  -45,
+                  53,
+                  1,
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "FINISH",
+          "title": "Reach the ending signs",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              6,
+              -45,
+              53,
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

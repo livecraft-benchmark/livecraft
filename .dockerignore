@@ -1,0 +1,16 @@
+**
+!core/LICENSE
+!core/env.sh
+!core/pyproject.toml
+!core/livecraft/**
+!core/mod/**
+!core/tools/build_mod.sh
+!core/code_limited/*.ts
+!core/vendor/mine-ai-mcp/**
+!harbor/adapters/**
+!harbor/docker/requirements-runtime.txt
+**/__pycache__
+core/mod/build
+core/mod/.gradle
+core/mod/run
+core/vendor/mine-ai-mcp/node_modules

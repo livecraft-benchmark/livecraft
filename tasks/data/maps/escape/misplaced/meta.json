@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "escape/misplaced",
+  "name": "Misplaced v8.4",
+  "creator": "InfiniteXgg",
+  "category": "escape",
+  "artifact": "world",
+  "tags": [
+    "horror-navigation",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": "https://www.curseforge.com/minecraft/worlds/misplaced-a-backrooms-horror-map",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "unknown",
+  "success_signals": [],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/misplaced-a-backrooms-horror-map"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 897142,
+    "file_id": 6388463
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

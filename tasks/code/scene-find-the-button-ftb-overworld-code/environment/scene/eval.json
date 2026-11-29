@@ -1,0 +1,293 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "find-the-button/ftb-overworld",
+  "title": "Find the Button: Overworld (Mento)",
+  "updated": "2026-10-24",
+  "brief": "Each level is a small themed room with exactly one button hidden somewhere in it (a few levels use a small trick hinted on a sign). Press the button to be teleported to the next level. Clear as many levels as you can.",
+  "survival": "There are no hostile mobs, but falls still hurt, and a death can set you back and cost you the items you carry. Do not die.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "data merge block -86 -14 77 {Command:'tellraw @a [{\"text\":\"Congratulations to \",\"color\":\"gray\"},{\"selector\":\"@p\",\"bold\":true,\"color\":\"gold\"},{\"text\":\" for beating the game!\",\"color\":\"gray\"}]'}"
+  ],
+  "stages": [
+    {
+      "id": "levels-1-16",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Levels 1-16",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "tp @s -16.5 -19 0.5"
+      ],
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L01",
+          "title": "Clear level 1 (Forest)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -52.5,
+              -18,
+              4.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L02",
+          "title": "Clear level 2 (Savannah)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -70.5,
+              -17,
+              6.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L03",
+          "title": "Clear level 3 (Beach)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -99.5,
+              -18,
+              -3.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L04",
+          "title": "Clear level 4 (Spruce)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -21.5,
+              -19,
+              29.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L05",
+          "title": "Clear level 5 (Desert)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -42.5,
+              -18,
+              16.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L06",
+          "title": "Clear level 6 (Birch)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -70.5,
+              -16,
+              15.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L07",
+          "title": "Clear level 7 (Mountain)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -82.5,
+              -17,
+              16.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L08",
+          "title": "Clear level 8 (Jungle)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -31.5,
+              -19,
+              38.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L09",
+          "title": "Clear level 9 (Mooshroom)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -47.5,
+              -16,
+              34.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L10",
+          "title": "Clear level 10 (Swamp)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -59.5,
+              -12,
+              36.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L11",
+          "title": "Clear level 11 (Badlands)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -83.5,
+              -16,
+              48.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L12",
+          "title": "Clear level 12 (Snowy Tundra)",
+          "points": 6,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -23.5,
+              -17,
+              57.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L13",
+          "title": "Clear level 13 (Plains)",
+          "points": 7,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -54.5,
+              -18,
+              62.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L14",
+          "title": "Clear level 14 (Rooftop)",
+          "points": 7,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -76.5,
+              -15,
+              69.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L15",
+          "title": "Clear level 15 (River)",
+          "points": 7,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "center3": [
+              -87.5,
+              -17,
+              57.5
+            ],
+            "radius": 3
+          }
+        },
+        {
+          "id": "L16",
+          "title": "Clear level 16 (Cherry Grove)",
+          "points": 7,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -61,
+              30,
+              29,
+              6,
+              18,
+              6
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

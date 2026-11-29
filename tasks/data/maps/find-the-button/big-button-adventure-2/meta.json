@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "find-the-button/big-button-adventure-2",
+  "name": "The Big Button Adventure 2",
+  "creator": "Milu012345",
+  "category": "find-the-button",
+  "artifact": "world",
+  "tags": [
+    "multi-skill-collection",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": 41,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": "https://www.curseforge.com/minecraft/worlds/the-big-button-adventure-2",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "unknown",
+  "success_signals": [],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/the-big-button-adventure-2"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 1680687,
+    "file_id": 8856761
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

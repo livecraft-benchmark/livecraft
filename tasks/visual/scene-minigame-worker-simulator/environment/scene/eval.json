@@ -1,0 +1,153 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "minigame/worker-simulator",
+  "title": "Worker Simulator (TEHEK)",
+  "updated": "2026-10-29",
+  "brief": "An economy simulator: take jobs around a big city to earn money. You start working as a loader at the harbour: take a box from the truck (interact with it), carry it to one of the delivery points and drop it off to get paid (farther points pay more; carrying a box slows you down). On-screen text shows untranslated keys. Earn as much money as you can.",
+  "setup": [
+    "difficulty normal",
+    "gamemode adventure @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "scoreboard players set @s pay 0",
+    "function ws:work/join/loader",
+    "forceload add -2005 -2108 -2003 -2082",
+    "execute as @e[type=minecraft:interaction,tag=interaction,x=-2003,y=43,z=-2095,distance=..14] at @s run tp @s ~-1.5 ~ ~"
+  ],
+  "stages": [
+    {
+      "id": "loader",
+      "sets": [
+        "full"
+      ],
+      "title": "Loader: earn 100",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "pay10",
+          "title": "Have 10 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 10
+          }
+        },
+        {
+          "id": "pay20",
+          "title": "Have 20 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 20
+          }
+        },
+        {
+          "id": "pay30",
+          "title": "Have 30 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 30
+          }
+        },
+        {
+          "id": "pay40",
+          "title": "Have 40 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 40
+          }
+        },
+        {
+          "id": "pay50",
+          "title": "Have 50 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 50
+          }
+        },
+        {
+          "id": "pay60",
+          "title": "Have 60 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 60
+          }
+        },
+        {
+          "id": "pay70",
+          "title": "Have 70 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 70
+          }
+        },
+        {
+          "id": "pay80",
+          "title": "Have 80 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 80
+          }
+        },
+        {
+          "id": "pay90",
+          "title": "Have 90 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 90
+          }
+        },
+        {
+          "id": "pay100",
+          "title": "Have 100 money",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "pay",
+            "min": 100
+          }
+        }
+      ]
+    }
+  ]
+}

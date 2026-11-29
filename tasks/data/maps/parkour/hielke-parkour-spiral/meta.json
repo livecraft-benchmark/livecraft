@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "parkour/hielke-parkour-spiral",
+  "name": "Parkour Spiral",
+  "creator": "Hielke",
+  "category": "parkour",
+  "artifact": "world",
+  "tags": [
+    "hielke",
+    "ranked",
+    "timer"
+  ],
+  "mc": {
+    "made_for": "1.21",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    1,
+    2
+  ],
+  "length": {
+    "levels": null,
+    "est_minutes": [
+      12,
+      90
+    ]
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": 1200000,
+    "views": null,
+    "source": "minecraftmaps.com",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "checkpoint",
+    "reach_location",
+    "timer",
+    "advancement"
+  ],
+  "source": {
+    "page": "https://hielkemaps.com/maps/parkour-spiral"
+  },
+  "download": {
+    "method": "github",
+    "repo": "HielkeMaps/Hielkemaps.com",
+    "commit": "dcef26ae3241d51c34b45935fc6039e03a91b1c1",
+    "path": "downloads/Parkour Spiral.zip"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

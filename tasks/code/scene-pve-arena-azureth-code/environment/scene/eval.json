@@ -1,0 +1,206 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "pve-arena/azureth",
+  "title": "Azureth 1.0 (Belven)",
+  "updated": "2026-10-29",
+  "brief": "A small warped-forest themed arena with 5 waves, single player. From the lobby, walk forward and jump down into the tunnel (no fall damage), then press the start button at the end of the tunnel. You get equipment and monsters spawn all over a large underground arena; each wave asks you to kill a number of mobs (shown on screen) before the next wave begins. Clear all 5 waves to win.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tp @s 0.5 3 -3.5",
+    "scoreboard players reset @s Kills",
+    "forceload add 0 -16 31 47",
+    "data modify block 24 -60 -13 Command set value 'item replace entity @p armor.head with minecraft:iron_helmet[enchantments={levels:{protection:1}},unbreakable={}]'",
+    "data modify block 17 -60 -12 Command set value 'item replace entity @p container.0 with minecraft:iron_sword[enchantments={levels:{sweeping_edge:1}}]'",
+    "data modify block 19 -60 -12 Command set value 'item replace entity @p weapon.offhand with minecraft:shield[unbreakable={}]'",
+    "data modify block 24 -60 -12 Command set value 'item replace entity @p armor.feet with minecraft:iron_boots[enchantments={levels:{protection:1}},unbreakable={}]'",
+    "data modify block 24 -60 -11 Command set value 'item replace entity @p armor.legs with minecraft:iron_leggings[enchantments={levels:{protection:1}},unbreakable={}]'",
+    "data modify block 24 -60 -10 Command set value 'item replace entity @p armor.chest with minecraft:iron_chestplate[enchantments={levels:{protection:1}},unbreakable={}]'",
+    "data modify block 15 -60 -8 Command set value 'item replace entity @p container.1 with minecraft:stick[enchantments={levels:{knockback:1}}]'",
+    "data modify block 16 -60 0 Command set value 'item replace entity @p weapon.offhand with minecraft:shield[unbreakable={}]'",
+    "data modify block 18 -60 0 Command set value 'item replace entity @p container.0 with minecraft:iron_sword[enchantments={levels:{sweeping_edge:1}}]'",
+    "data modify block 13 -60 4 Command set value 'item replace entity @p container.1 with minecraft:stick[enchantments={levels:{knockback:1}}]'",
+    "data modify block 17 -60 4 Command set value 'item replace entity @p armor.legs with minecraft:leather_leggings[enchantments={levels:{protection:2}},unbreakable={}]'",
+    "data modify block 18 -60 4 Command set value 'item replace entity @p armor.chest with minecraft:leather_chestplate[enchantments={levels:{protection:2}},unbreakable={}]'",
+    "data modify block 16 -60 8 Command set value 'item replace entity @p weapon.offhand with minecraft:shield[unbreakable={}]'",
+    "data modify block 18 -60 8 Command set value 'item replace entity @p container.0 with minecraft:stone_sword[unbreakable={}]'",
+    "data modify block 17 -60 12 Command set value 'item replace entity @p armor.legs with minecraft:leather_leggings[enchantments={levels:{protection:2}},unbreakable={}]'",
+    "data modify block 18 -60 12 Command set value 'item replace entity @p armor.chest with minecraft:leather_chestplate[enchantments={levels:{protection:2}},unbreakable={}]'",
+    "data modify block 16 -60 15 Command set value 'item replace entity @p armor.chest with minecraft:iron_chestplate[unbreakable={}]'",
+    "data modify block 17 -60 15 Command set value 'item replace entity @p armor.legs with minecraft:iron_leggings[unbreakable={}]'",
+    "data modify block 19 -60 15 Command set value 'item replace entity @p weapon.offhand with minecraft:shield[unbreakable={}]'",
+    "data modify block 18 -60 19 Command set value 'item replace entity @p container.0 with minecraft:stone_sword[enchantments={levels:{sharpness:1}}]'",
+    "data modify block 9 -60 31 Command set value 'item replace entity @p container.0 with minecraft:stone_sword[unbreakable={},enchantments={levels:{sharpness:3}}]'",
+    "data modify block 15 -60 32 Command set value 'item replace entity @p weapon.offhand with minecraft:shield[unbreakable={}]'",
+    "data modify block 15 -60 33 Command set value 'item replace entity @p armor.chest with minecraft:iron_chestplate[unbreakable={},enchantments={levels:{protection:3}}]'",
+    "data modify block 12 -60 35 Command set value 'item replace entity @p armor.legs with minecraft:iron_leggings[unbreakable={},enchantments={levels:{protection:3}}]'",
+    "setblock 16 310 16 minecraft:repeating_command_block{auto:1b,Command:\"execute as @e[type=!player,type=!item,type=!experience_orb,type=!arrow] run data modify entity @s PersistenceRequired set value 1b\"}",
+    "data modify block 11 -60 17 Command set value 'execute as @a run execute at @s if score @s Kills matches 10..29'",
+    "data modify block 11 -60 10 Command set value 'execute as @a run execute at @s if score @s Kills matches 30..64'",
+    "data modify block 11 -60 2 Command set value 'execute as @a run execute at @s if score @s Kills matches 65..114'",
+    "data modify block 11 -60 -10 Command set value 'execute as @a run execute at @s if score @s Kills matches 115..199'",
+    "data modify block 1 -60 6 Command set value 'execute as @a run execute at @s if score @s Kills matches 200..'"
+  ],
+  "stages": [
+    {
+      "id": "waves-1-5",
+      "sets": [
+        "full"
+      ],
+      "title": "Waves 1-5",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "W1",
+          "title": "Clear wave 1",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 10
+          }
+        },
+        {
+          "id": "W2a",
+          "title": "Kill 20 mobs in total (during wave 2)",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 20
+          }
+        },
+        {
+          "id": "W2",
+          "title": "Clear wave 2",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 30
+          }
+        },
+        {
+          "id": "W3a",
+          "title": "Kill 45 mobs in total (during wave 3)",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 45
+          }
+        },
+        {
+          "id": "W3",
+          "title": "Clear wave 3",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 65
+          }
+        },
+        {
+          "id": "W4a",
+          "title": "Kill 80 mobs in total (during wave 4)",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 80
+          }
+        },
+        {
+          "id": "W4b",
+          "title": "Kill 95 mobs in total (during wave 4)",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 95
+          }
+        },
+        {
+          "id": "W4",
+          "title": "Clear wave 4",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 115
+          }
+        },
+        {
+          "id": "W5a",
+          "title": "Kill 135 mobs in total (during wave 5)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 135
+          }
+        },
+        {
+          "id": "W5b",
+          "title": "Kill 155 mobs in total (during wave 5)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 155
+          }
+        },
+        {
+          "id": "W5c",
+          "title": "Kill 175 mobs in total (during wave 5)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 175
+          }
+        },
+        {
+          "id": "W5",
+          "title": "Clear wave 5 (victory)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Kills",
+            "min": 200
+          }
+        }
+      ]
+    }
+  ]
+}

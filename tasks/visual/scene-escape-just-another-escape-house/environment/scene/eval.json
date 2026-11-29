@@ -1,0 +1,641 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/just-another-escape-house",
+  "title": "Just Another Escape House (Suhn Jhi)",
+  "updated": "2026-10-29",
+  "brief": "A classic search-the-house escape room. You are inside a locked brick house full of small puzzles: hidden buttons, item frames to rotate, flower pots, clocks, block patterns. Clues are mostly visual (item frames, paintings, a few signs). Search carefully, solve the puzzles to open the doors, and escape from the house.",
+  "survival": "You are very unlikely to die here: the map is peaceful and nothing in the house attacks you. What you can lose is the items you have found, so do not throw them away.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tp @s 5.5 101 4.5 facing 5.5 101 3.5"
+  ],
+  "stages": [
+    {
+      "id": "whole-house-long",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Whole house (longer budget)",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "full-arrow-wall",
+          "title": "Arrow item frames: the wall behind them opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              0,
+              103,
+              5
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-lamps1",
+          "title": "Hidden buttons: 1 of 4 lamps lit",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 1,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -22
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -21
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -20
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -19
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              }
+            ]
+          }
+        },
+        {
+          "id": "full-lamps2",
+          "title": "Hidden buttons: 2 of 4 lamps lit",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 2,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -22
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -21
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -20
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -19
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              }
+            ]
+          }
+        },
+        {
+          "id": "full-lamps3",
+          "title": "Hidden buttons: 3 of 4 lamps lit",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 3,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -22
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -21
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -20
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -19
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              }
+            ]
+          }
+        },
+        {
+          "id": "full-lamps4",
+          "title": "Hidden buttons: 4 of 4 lamps lit",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 4,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -22
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -21
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -20
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  10,
+                  103,
+                  -19
+                ],
+                "block": "minecraft:redstone_lamp[lit=true]"
+              }
+            ]
+          }
+        },
+        {
+          "id": "full-target",
+          "title": "Shoot the target: the floor by the stairs opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -3,
+              100,
+              -10
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-candle-light-blue",
+          "title": "Get the light blue candle",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:light_blue_candle"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "full-clocks",
+          "title": "Clock puzzle: the clock-room door opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              4,
+              103,
+              -34
+            ],
+            "block": "minecraft:iron_door[open=true]"
+          }
+        },
+        {
+          "id": "full-vault",
+          "title": "Both floor levers: the vault door opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              6,
+              103,
+              -36
+            ],
+            "block": "minecraft:iron_door[open=true]"
+          }
+        },
+        {
+          "id": "full-candle-lime",
+          "title": "Get the lime candle",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:lime_candle"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "full-saplings",
+          "title": "Sapling pots: the floor opens to the cellar",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              13,
+              90,
+              -20
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-candle-yellow",
+          "title": "Get the yellow candle",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:yellow_candle"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "full-tulip-window",
+          "title": "Button over the campfires: the window to the empty pots opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              21,
+              103,
+              -4
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-tulips",
+          "title": "Tulip pots: the bookshelf door opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              10,
+              101,
+              -1
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-candle-orange",
+          "title": "Get the orange candle",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:orange_candle"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "full-hoe-trapdoor",
+          "title": "Crowbar: the iron trapdoor opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              8,
+              100,
+              -20
+            ],
+            "block": "minecraft:iron_trapdoor[open=true]"
+          }
+        },
+        {
+          "id": "full-closet",
+          "title": "Lever under the iron block: the closet passage opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              21,
+              101,
+              -23
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-cracked-bricks",
+          "title": "Break the cracked stone bricks",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              2,
+              94,
+              -13
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-pressure-plate",
+          "title": "Place the pressure plate on the polished blackstone",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              22,
+              101,
+              -24
+            ],
+            "block": "minecraft:polished_blackstone_pressure_plate"
+          }
+        },
+        {
+          "id": "full-candle-magenta",
+          "title": "Get the magenta candle",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:magenta_candle"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "full-maze-lever",
+          "title": "Crawl maze lever: the bookcase pistons retract",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              16,
+              103,
+              -25
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-lectern",
+          "title": "Put the Mysterious Book on the lectern",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              20,
+              104,
+              -25
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-candle-red",
+          "title": "Get the red candle",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "inventory",
+            "ids": [
+              "minecraft:red_candle"
+            ],
+            "min": 1,
+            "when": "ever"
+          }
+        },
+        {
+          "id": "full-lever-pattern",
+          "title": "Lever pattern (X O X O / O O X X): the TV opens",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              7,
+              93,
+              -8
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "full-place-magenta",
+          "title": "Place the magenta candle against its wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              5,
+              93,
+              -5
+            ],
+            "block": "minecraft:magenta_candle"
+          }
+        },
+        {
+          "id": "full-place-light-blue",
+          "title": "Place the light blue candle against its wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              6,
+              93,
+              -5
+            ],
+            "block": "minecraft:light_blue_candle"
+          }
+        },
+        {
+          "id": "full-place-lime",
+          "title": "Place the lime candle against its wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              7,
+              93,
+              -5
+            ],
+            "block": "minecraft:lime_candle"
+          }
+        },
+        {
+          "id": "full-place-yellow",
+          "title": "Place the yellow candle against its wool",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              8,
+              93,
+              -5
+            ],
+            "block": "minecraft:yellow_candle"
+          }
+        },
+        {
+          "id": "full-place-orange",
+          "title": "Place the orange candle against its wool",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              9,
+              93,
+              -5
+            ],
+            "block": "minecraft:orange_candle"
+          }
+        },
+        {
+          "id": "full-place-red",
+          "title": "Place the red candle against its wool",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              10,
+              93,
+              -5
+            ],
+            "block": "minecraft:red_candle"
+          }
+        },
+        {
+          "id": "full-candle-door",
+          "title": "Open the final door (light the six candles)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              3,
+              100,
+              5
+            ],
+            "block": "minecraft:redstone_block"
+          }
+        },
+        {
+          "id": "full-escape",
+          "title": "Escape the house (reach the end)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              998,
+              3,
+              -2,
+              6,
+              5,
+              6
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

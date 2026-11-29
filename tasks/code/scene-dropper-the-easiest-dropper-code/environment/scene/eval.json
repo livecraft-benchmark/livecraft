@@ -1,0 +1,340 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "dropper/the-easiest-dropper",
+  "title": "The Easiest Dropper (DrJones4)",
+  "updated": "2026-10-24",
+  "brief": "A dropper map spread over an open world. From a high starting platform you glide down with an elytra to teleporter spots on the ground; each teleporter takes you to the top of one dropper level. In level 1, press the button on the start platform to open the floor. Fall through each level and land in the water at the bottom to clear it (levels 7 to 9 end with a button instead: level 7 at the top after the levitation lift, levels 8 and 9 at the bottom; level 9 has no water). You are then sent back up into the sky above the hub. Dying sends you back to the start of the current level.",
+  "survival": "Missing the water at the bottom of a shaft, or crashing while gliding, can kill you. Every death sends you back to the start of the current level and costs you progress. Do not die.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "item replace entity @s armor.chest with minecraft:elytra"
+  ],
+  "stages": [
+    {
+      "id": "hub-levels-1-9",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "Levels 1-9 from the hub",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "spawnpoint @s 0 250 0",
+        "tp @s 0.5 250 0.5"
+      ],
+      "brief": "You start on the high platform; press its Start button to drop and glide to the teleporters. Levels 1-9 are scored, in any order; the final level 10 is not.",
+      "sample_every": 5,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "F1-clear",
+          "title": "Clear level 1 (Epilepsy Warning)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  1009,
+                  253,
+                  468
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F2-clear",
+          "title": "Clear level 2 (GLaDOS)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  2000,
+                  255,
+                  98
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F3-clear",
+          "title": "Clear level 3 (Gaming Rig)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  1036,
+                  169,
+                  761
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F4-clear",
+          "title": "Clear level 4 (Small World)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "any",
+                "of": [
+                  {
+                    "type": "respawn",
+                    "dimension": "minecraft:overworld",
+                    "pos": [
+                      560,
+                      177,
+                      1509
+                    ],
+                    "latch": false
+                  },
+                  {
+                    "type": "respawn",
+                    "dimension": "minecraft:overworld",
+                    "pos": [
+                      500,
+                      240,
+                      1555
+                    ],
+                    "latch": false
+                  }
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F5-clear",
+          "title": "Clear level 5 (Metropolis)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  347,
+                  250,
+                  -163
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F6-clear",
+          "title": "Clear level 6 (Solar System)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  150,
+                  256,
+                  983
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F7-clear",
+          "title": "Clear level 7 (The Nether)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  310,
+                  253,
+                  143
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F8-clear",
+          "title": "Clear level 8 (Pixel Art)",
+          "points": 11,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  300,
+                  252,
+                  -2
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        },
+        {
+          "id": "F9-clear",
+          "title": "Clear level 9 (Anatomy)",
+          "points": 12,
+          "status": "code",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  16,
+                  254,
+                  -546
+                ],
+                "latch": false
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "center3": [
+                  0.5,
+                  200,
+                  0.5
+                ],
+                "radius": 16,
+                "latch": false
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

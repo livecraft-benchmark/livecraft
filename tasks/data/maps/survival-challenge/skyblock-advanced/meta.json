@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "survival-challenge/skyblock-advanced",
+  "name": "SkyBlock: Advanced (Season 2 v1.7)",
+  "creator": "darkfated",
+  "category": "survival-challenge",
+  "artifact": "world",
+  "tags": [
+    "skyblock"
+  ],
+  "mc": {
+    "made_for": "1.18.1",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": [
+    2,
+    2
+  ],
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 468259,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "advancement"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/skyblock-advanced"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 264629,
+    "file_id": 3639238
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

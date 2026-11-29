@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "dropper/the-dropper-h4rs",
+  "name": "THE DROPPER (H4rs) v1.2",
+  "creator": "H4rs",
+  "category": "dropper",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.19.2",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    1,
+    3
+  ],
+  "length": {
+    "levels": 12,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 137200,
+    "views": null,
+    "source": "minecraftmaps.com",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "land_in_water",
+    "checkpoint"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/dropper-maps/the-dropper-by-h4rs-1-2"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/dropper-maps/the-dropper-by-h4rs-1-2"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

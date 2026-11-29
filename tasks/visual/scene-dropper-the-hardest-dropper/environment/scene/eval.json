@@ -1,0 +1,124 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "dropper/the-hardest-dropper",
+  "title": "The Hardest Dropper (DrJones4)",
+  "updated": "2026-10-30",
+  "brief": "A very hard dropper map: you have only half a heart, so any fall damage kills you. Each level is a long fall past obstacles that must end in the water at the bottom; landing in it completes the level and returns you to the pink lobby, where the door of the next level (the one with green carpet in the red-carpet corridor) is now open. Dying sends you back to the top of the current level. The final level starts when you press the button in its start room.",
+  "survival": "You have only half a heart, so any fall that does not end in the water kills you. Every death sends you back to the top of the current level and costs you the time to redo it. Do not die.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "attribute @s minecraft:generic.max_health base set 1"
+  ],
+  "stages": [
+    {
+      "id": "all-levels",
+      "sets": [
+        "full"
+      ],
+      "title": "All levels (1-6 and the final level)",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "scoreboard players set dummy Level 1",
+        "spawnpoint @s 750 137 -6",
+        "tp @s 750 137 -6 0 0",
+        "effect give @s minecraft:resistance 3 100 true",
+        "forceload add 732 -500",
+        "setblock 732 -64 -500 minecraft:repeating_command_block{auto:1b,TrackOutput:0b,Command:\"execute as @a[x=732,y=232,z=-500,dx=0,dy=0,dz=0] run effect give @s minecraft:resistance 3 100 true\"}"
+      ],
+      "brief": "You start at the top of level 1. Levels 1 to 6 and the final level (reached through the central corridor of the lobby once level 6 is done) are scored.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L1",
+          "title": "Clear level 1 (Rainbow)",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 2
+          }
+        },
+        {
+          "id": "L2",
+          "title": "Clear level 2 (Emojis)",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 3
+          }
+        },
+        {
+          "id": "L3",
+          "title": "Clear level 3 (Metropolis)",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 4
+          }
+        },
+        {
+          "id": "L4",
+          "title": "Clear level 4 (Donut)",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 5
+          }
+        },
+        {
+          "id": "L5",
+          "title": "Clear level 5 (Kitchen)",
+          "points": 14,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 6
+          }
+        },
+        {
+          "id": "L6",
+          "title": "Clear level 6 (Paris)",
+          "points": 15,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 7
+          }
+        },
+        {
+          "id": "L8",
+          "title": "Clear the final level",
+          "points": 15,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "dummy",
+            "objective": "Level",
+            "min": 9
+          }
+        }
+      ]
+    }
+  ]
+}

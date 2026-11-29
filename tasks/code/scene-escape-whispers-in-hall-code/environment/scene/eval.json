@@ -1,0 +1,394 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/whispers-in-hall",
+  "title": "Whispers in the Hall (That Dude)",
+  "updated": "2026-10-29",
+  "brief": "A night-time horror infiltration: you break into the closed MythRelic Museum. Grab the items from the back of your car, then complete the objectives shown in the chat (the progress bar at the top fills by 20 for each one), read the books in the security room, restore power, and avoid the moving statues (each has its own rule). Finally escape through the ventilation. It is very dark: hold a lantern to see. To crawl, look down and sneak; to stand up, jump or look up.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "forceload add 32 128 63 191",
+    "tp @s 86 34 179 facing 86 34 177",
+    "spawnpoint @s 86 34 179",
+    "time set midnight",
+    "weather rain",
+    "bossbar set minecraft:1 visible true"
+  ],
+  "stages": [
+    {
+      "id": "museum",
+      "sets": [
+        "full"
+      ],
+      "title": "Whole museum",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "objectives-1",
+          "title": "Complete 1 of the 5 objectives (progress bar 20)",
+          "points": 16,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 1,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  40,
+                  37,
+                  154
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  37,
+                  169
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  39,
+                  175
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  36,
+                  185
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  56,
+                  37,
+                  139
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "objectives-2",
+          "title": "Complete 2 of the 5 objectives (progress bar 40)",
+          "points": 16,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 2,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  40,
+                  37,
+                  154
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  37,
+                  169
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  39,
+                  175
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  36,
+                  185
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  56,
+                  37,
+                  139
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "objectives-3",
+          "title": "Complete 3 of the 5 objectives (progress bar 60)",
+          "points": 17,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 3,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  40,
+                  37,
+                  154
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  37,
+                  169
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  39,
+                  175
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  36,
+                  185
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  56,
+                  37,
+                  139
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "objectives-4",
+          "title": "Complete 4 of the 5 objectives (progress bar 80)",
+          "points": 17,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 4,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  40,
+                  37,
+                  154
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  37,
+                  169
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  39,
+                  175
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  36,
+                  185
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  56,
+                  37,
+                  139
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "objectives-5",
+          "title": "Complete 5 of the 5 objectives (progress bar 100)",
+          "points": 17,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 5,
+            "of": [
+              {
+                "type": "block",
+                "pos": [
+                  40,
+                  37,
+                  154
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  37,
+                  169
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  39,
+                  175
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  42,
+                  36,
+                  185
+                ],
+                "block": "minecraft:air"
+              },
+              {
+                "type": "block",
+                "pos": [
+                  56,
+                  37,
+                  139
+                ],
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        },
+        {
+          "id": "escape",
+          "title": "Escape through the ventilation after all five objectives (credits room)",
+          "points": 17,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "count",
+                "min": 5,
+                "of": [
+                  {
+                    "type": "block",
+                    "pos": [
+                      40,
+                      37,
+                      154
+                    ],
+                    "block": "minecraft:air"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      42,
+                      37,
+                      169
+                    ],
+                    "block": "minecraft:air"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      42,
+                      39,
+                      175
+                    ],
+                    "block": "minecraft:air"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      42,
+                      36,
+                      185
+                    ],
+                    "block": "minecraft:air"
+                  },
+                  {
+                    "type": "block",
+                    "pos": [
+                      56,
+                      37,
+                      139
+                    ],
+                    "block": "minecraft:air"
+                  }
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  14,
+                  3,
+                  167,
+                  12,
+                  4,
+                  6
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/amazing-bathroom-run",
+  "title": "An Amazing Bathroom Run",
+  "updated": "2026-10-29",
+  "brief": "A comic short maze: you desperately need a bathroom. You start in a dark corridor. Find the one room that has a toilet, then use it to reach the final room. The way there is not a plain walk: expect strange passages and tight spaces.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect give @s night_vision infinite 0 true",
+    "spawnpoint @s 355 -30 798",
+    "tp @s 355.5 -30 798.5 180 0"
+  ],
+  "stages": [
+    {
+      "id": "full-run",
+      "sets": [
+        "full"
+      ],
+      "title": "Full run",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "B1",
+          "title": "Reach the hotel floor",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  354,
+                  -9,
+                  753,
+                  2,
+                  2,
+                  2
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:the_end",
+                "y_min": -64
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -268
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -288
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -308
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -328
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D1",
+          "title": "Enter the second area",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:the_end",
+                "y_min": -64
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -268
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -288
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -308
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -328
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D2",
+          "title": "Second area: reach section 2",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -268
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -288
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -308
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -328
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D3",
+          "title": "Second area: reach section 3",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -288
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -308
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -328
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D4",
+          "title": "Second area: reach section 4",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -308
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -328
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D5",
+          "title": "Second area: reach the last section",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:the_end",
+                "pos": [
+                  -218,
+                  31,
+                  -328
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "FORK",
+          "title": "Return to the hotel floor",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  352,
+                  -3,
+                  663
+                ]
+              },
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "SUPPLY",
+          "title": "Reach the supply room",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "respawn",
+                "dimension": "minecraft:overworld",
+                "pos": [
+                  367,
+                  -9,
+                  635
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B2",
+          "title": "Find the bathroom",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  395,
+                  -10,
+                  620,
+                  10,
+                  4,
+                  10
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "PIPE",
+          "title": "Leave the bathroom downward",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  398,
+                  -30,
+                  624,
+                  7,
+                  17,
+                  4
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  378,
+                  -30,
+                  623,
+                  3,
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "B3",
+          "title": "Reach the final room",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              378,
+              -30,
+              623,
+              3,
+              1,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

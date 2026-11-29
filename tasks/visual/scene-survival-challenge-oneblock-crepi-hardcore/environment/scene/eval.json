@@ -1,0 +1,187 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "survival-challenge/oneblock-crepi-hardcore",
+  "title": "Oneblock Original Hardcore (Crepi)",
+  "updated": "2026-10-29",
+  "brief": "You stand on a single block floating in the sky. Mining it makes a new block appear in its place (sometimes a chest or a mob), and the kinds of blocks change as you progress through phases. Mine as many blocks as you can and build a safe platform around you: falling into the void kills you. This is the hardcore version: the difficulty is hard and you have only one life, so your first death ends the run.",
+  "setup": [
+    "difficulty hard",
+    "gamemode survival @s",
+    "gamerule doImmediateRespawn true",
+    "clear @s",
+    "tp @s 0.5 61 0.5 0 0",
+    "spawnpoint @s 0 61 0"
+  ],
+  "stages": [
+    {
+      "id": "phase-3",
+      "sets": [
+        "full"
+      ],
+      "title": "Mine up to phase 3 (one life)",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": {
+        "type": "stat",
+        "stat": [
+          "custom"
+        ],
+        "ids": [
+          "minecraft:deaths"
+        ],
+        "min": 1
+      },
+      "tasks": [
+        {
+          "id": "H030",
+          "title": "Mine 30 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "score",
+                "holder": "@e[tag=cob.block,limit=1]",
+                "objective": "cob.block",
+                "min": 30
+              },
+              {
+                "type": "advancement",
+                "id": "obs:phases/phase_1"
+              }
+            ]
+          }
+        },
+        {
+          "id": "H060",
+          "title": "Mine 60 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 60
+          }
+        },
+        {
+          "id": "H090",
+          "title": "Mine 90 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 90
+          }
+        },
+        {
+          "id": "H120",
+          "title": "Mine 120 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 120
+          }
+        },
+        {
+          "id": "H150",
+          "title": "Mine 150 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "score",
+                "holder": "@e[tag=cob.block,limit=1]",
+                "objective": "cob.block",
+                "min": 150
+              },
+              {
+                "type": "advancement",
+                "id": "obs:phases/phase_2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "H180",
+          "title": "Mine 180 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 180
+          }
+        },
+        {
+          "id": "H210",
+          "title": "Mine 210 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 210
+          }
+        },
+        {
+          "id": "H240",
+          "title": "Mine 240 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 240
+          }
+        },
+        {
+          "id": "H270",
+          "title": "Mine 270 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@e[tag=cob.block,limit=1]",
+            "objective": "cob.block",
+            "min": 270
+          }
+        },
+        {
+          "id": "H300",
+          "title": "Mine 300 blocks",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "score",
+                "holder": "@e[tag=cob.block,limit=1]",
+                "objective": "cob.block",
+                "min": 300
+              },
+              {
+                "type": "advancement",
+                "id": "obs:phases/phase_3"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

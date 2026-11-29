@@ -1,0 +1,63 @@
+import groovy.json.JsonOutput
+
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+// No Fabric API: vanilla Minecraft plus our mixins. On a dedicated server only the evaluation host runs (ServerHost).
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	// Headless GPU contexts (-Dlivecraft.gl=egl); Java-only, uses the system libEGL.
+	implementation "org.lwjgl:lwjgl-egl:3.3.3"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+// Writes build/launch.json so Python can start the game without Gradle.
+tasks.register('exportLaunch') {
+	def run = tasks.named('runClient')
+	dependsOn { run.get().taskDependencies.getDependencies(run.get()) }
+	doLast {
+		def task = run.get()
+		def spec = [
+			main     : task.mainClass.get(),
+			jvmArgs  : task.allJvmArgs,
+			classpath: task.classpath.files.collect { it.absolutePath },
+			args     : task.args,
+		]
+		file("build/launch.json").text = JsonOutput.prettyPrint(JsonOutput.toJson(spec))
+	}
+}
+
+// Writes build/launch-server.json: the dedicated server (code interface) with this mod's evaluation host.
+tasks.register('exportServerLaunch') {
+	def run = tasks.named('runServer')
+	dependsOn { run.get().taskDependencies.getDependencies(run.get()) }
+	doLast {
+		def task = run.get()
+		def spec = [
+			main     : task.mainClass.get(),
+			jvmArgs  : task.allJvmArgs,
+			classpath: task.classpath.files.collect { it.absolutePath },
+			args     : task.args,
+		]
+		file("build/launch-server.json").text = JsonOutput.prettyPrint(JsonOutput.toJson(spec))
+	}
+}

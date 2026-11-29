@@ -1,0 +1,319 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "parkour/tornado-parkour",
+  "title": "Tornado Parkour (Jerries)",
+  "updated": "2026-10-29",
+  "brief": "A tornado has hit the town and the mayor is trapped at its top. Climb the tornado by parkour. Glowing markers are checkpoints: touch them in order (skipped ones do not count) and you respawn at the last one you touched. A periodic wind pushes you sideways; directions on signs help you find the way.",
+  "survival": "Falls can kill you. Every death sends you back to the last checkpoint you touched and costs you the time to redo the stretch since. Do not die.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tag @s add good",
+    "scoreboard players set Enabled Wind 1",
+    "scoreboard players set Strength Wind 80"
+  ],
+  "stages": [
+    {
+      "id": "full-climb",
+      "sets": [
+        "full"
+      ],
+      "title": "Full tornado climb",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "tp @s 9.5 -38 9.5",
+        "spawnpoint @s 9 -38 9",
+        "scoreboard players set @s checkpoint 0",
+        "scoreboard players set @s Misses 0"
+      ],
+      "brief": "Climb all the way to the mayor at the top of the tornado.",
+      "fail": null,
+      "progress": {
+        "type": "score",
+        "holder": "@s",
+        "objective": "checkpoint"
+      },
+      "tasks": [
+        {
+          "id": "F01",
+          "title": "Touch checkpoint 1 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 2
+          }
+        },
+        {
+          "id": "F02",
+          "title": "Touch checkpoint 2 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 3
+          }
+        },
+        {
+          "id": "F03",
+          "title": "Touch checkpoint 3 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 4
+          }
+        },
+        {
+          "id": "F04",
+          "title": "Touch checkpoint 4 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 5
+          }
+        },
+        {
+          "id": "F05",
+          "title": "Touch checkpoint 5 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 6
+          }
+        },
+        {
+          "id": "F06",
+          "title": "Touch checkpoint 6 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 7
+          }
+        },
+        {
+          "id": "F07",
+          "title": "Touch checkpoint 7 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 8
+          }
+        },
+        {
+          "id": "F08",
+          "title": "Touch checkpoint 8 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 9
+          }
+        },
+        {
+          "id": "F09",
+          "title": "Touch checkpoint 9 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 10
+          }
+        },
+        {
+          "id": "F10",
+          "title": "Touch checkpoint 10 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 11
+          }
+        },
+        {
+          "id": "F11",
+          "title": "Touch checkpoint 11 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 12
+          }
+        },
+        {
+          "id": "F12",
+          "title": "Touch checkpoint 12 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 13
+          }
+        },
+        {
+          "id": "F13",
+          "title": "Touch checkpoint 13 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 14
+          }
+        },
+        {
+          "id": "F14",
+          "title": "Touch checkpoint 14 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 15
+          }
+        },
+        {
+          "id": "F15",
+          "title": "Touch checkpoint 15 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 16
+          }
+        },
+        {
+          "id": "F16",
+          "title": "Touch checkpoint 16 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 17
+          }
+        },
+        {
+          "id": "F17",
+          "title": "Touch checkpoint 17 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 18
+          }
+        },
+        {
+          "id": "F18",
+          "title": "Touch checkpoint 18 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 19
+          }
+        },
+        {
+          "id": "F19",
+          "title": "Touch checkpoint 19 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 20
+          }
+        },
+        {
+          "id": "F20",
+          "title": "Touch checkpoint 20 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 21
+          }
+        },
+        {
+          "id": "F21",
+          "title": "Touch checkpoint 21 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 22
+          }
+        },
+        {
+          "id": "F22",
+          "title": "Touch checkpoint 22 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 23
+          }
+        },
+        {
+          "id": "F23",
+          "title": "Touch checkpoint 23 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 24
+          }
+        },
+        {
+          "id": "F24",
+          "title": "Touch checkpoint 24 (in order)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "checkpoint",
+            "min": 25
+          }
+        },
+        {
+          "id": "FIN",
+          "title": "Reach the mayor at the top (finished)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "tag",
+            "tag": "finished"
+          }
+        }
+      ]
+    }
+  ]
+}

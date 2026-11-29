@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "survival-challenge/caveblock-classic",
+  "name": "Caveblock Classic (beta 0.9)",
+  "creator": "Crepi",
+  "category": "survival-challenge",
+  "artifact": "world",
+  "tags": [
+    "caveblock"
+  ],
+  "mc": {
+    "made_for": "1.16.2",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": [
+    2,
+    2
+  ],
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 40569,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "advancement"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/caveblock-original"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 387089,
+    "file_id": 3048232
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

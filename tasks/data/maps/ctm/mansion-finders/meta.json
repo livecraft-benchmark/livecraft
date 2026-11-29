@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "ctm/mansion-finders",
+  "name": "The Mansion - A Finders CTM",
+  "creator": "user_zysb6jpzjav9in4r",
+  "category": "ctm",
+  "artifact": "world",
+  "tags": [
+    "visual-search-monument",
+    "eval-candidate",
+    "expansion-20261022"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": "https://www.curseforge.com/minecraft/worlds/the-mansion-a-finders-ctm",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": true
+  },
+  "text_reliance": "unknown",
+  "success_signals": [],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/the-mansion-a-finders-ctm"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 1128370,
+    "file_id": 5929917
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

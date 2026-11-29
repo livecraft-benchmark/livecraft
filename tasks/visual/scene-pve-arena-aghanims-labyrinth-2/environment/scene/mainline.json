@@ -1,0 +1,7 @@
+{
+  "setting": "stage",
+  "stage": "floors-1-16",
+  "on_load": [],
+  "spec": "/opt/scene/eval.json",
+  "death_limit": 50
+}

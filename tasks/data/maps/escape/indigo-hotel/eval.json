@@ -1,0 +1,358 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/indigo-hotel",
+  "title": "INDIGO HOTEL - Escape Room (henrico)",
+  "updated": "2026-10-29",
+  "brief": "You are trapped in a strange hotel made of a long chain of escape rooms, with puzzles and mini-games such as finding hidden keys, memory sequences, jumping and mining challenges and picture fragments. Many doors are locked and open with a key: a stone axe that can only be used on the crimson log next to the door. Each solved room lets you into the next; a boss bar shows the current room number. On-screen texts and signs appear as untranslated keys (for example \"room.findkey\"). Only the first ten rooms are scored: in each of them, finding the key (where the room has one) and clearing the room count.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "scoreboard players set sala salas 1",
+    "scoreboard players set final final 0",
+    "forceload add 8 -810",
+    "forceload add -103 -979",
+    "forceload add -120 -965",
+    "forceload add 27 -1007",
+    "forceload add -98 -1046",
+    "data merge block 8 -26 -810 {Command:'execute positioned -2 -29 -807 run give @p stone_axe[can_place_on={predicates:[{blocks:[\"crimson_stem\",\"crimson_hyphae\"]}],show_in_tooltip:false}]'}",
+    "data merge block -103 -51 -979 {Command:'give @p stone_axe[can_place_on={predicates:[{blocks:[\"crimson_stem\",\"crimson_hyphae\"]}],show_in_tooltip:false}] 1'}",
+    "data merge block -120 -60 -965 {Command:'give @p stone_axe[can_place_on={predicates:[{blocks:[\"crimson_stem\",\"crimson_hyphae\"]}],show_in_tooltip:false}]'}",
+    "data merge block 27 8 -1007 {Command:'give @p stone_axe[can_place_on={predicates:[{blocks:[\"crimson_stem\",\"crimson_hyphae\"]}],show_in_tooltip:false}]'}",
+    "data merge block -98 -50 -1046 {Command:'summon item -98 -45 -1039 {Motion:[0.0,.25,0.0],Item:{id:\"minecraft:stone_axe\",count:1,components:{\"minecraft:can_place_on\":{predicates:[{blocks:[\"crimson_stem\",\"crimson_hyphae\"]}],show_in_tooltip:false}}}}'}",
+    "data merge block -265 -60 -889 {Command:'setblock -258 -56 -884 minecraft:chest[facing=north,type=single,waterlogged=false]{Items:[{Slot:13b,id:\"minecraft:stone_axe\",count:1,components:{\"minecraft:can_place_on\":{predicates:[{blocks:[\"crimson_stem\",\"crimson_hyphae\"]}],show_in_tooltip:false}}}]}'}",
+    "forceload remove 8 -810",
+    "forceload remove -103 -979",
+    "forceload remove -120 -965",
+    "forceload remove 27 -1007",
+    "forceload remove -98 -1046",
+    "tp @s -90.5 -60 -678.5",
+    "setblock -118 -60 -659 minecraft:redstone_block"
+  ],
+  "stages": [
+    {
+      "id": "rooms-1-10",
+      "sets": [
+        "full"
+      ],
+      "title": "Rooms 1-10",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "key-01",
+          "title": "Room 1: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-8.5,y=-42.5,z=-880.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-01",
+          "title": "Clear room 1 (room counter reaches 2)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 2
+          }
+        },
+        {
+          "id": "key-02",
+          "title": "Room 2: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-34.5,y=-59.5,z=-905.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-02",
+          "title": "Clear room 2 (room counter reaches 3)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 3
+          }
+        },
+        {
+          "id": "key-03",
+          "title": "Room 3: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-29.5,y=-57.5,z=-911.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 4
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-03",
+          "title": "Clear room 3 (room counter reaches 4)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 4
+          }
+        },
+        {
+          "id": "key-04",
+          "title": "Room 4: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-7.5,y=-54.5,z=-906.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 5
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-04",
+          "title": "Clear room 4 (room counter reaches 5)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 5
+          }
+        },
+        {
+          "id": "key-05",
+          "title": "Room 5: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=7.5,y=-54.5,z=-916.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 6
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-05",
+          "title": "Clear room 5 (room counter reaches 6)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 6
+          }
+        },
+        {
+          "id": "key-06",
+          "title": "Room 6: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-36.5,y=-54.5,z=-912.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 7
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-06",
+          "title": "Clear room 6 (room counter reaches 7)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 7
+          }
+        },
+        {
+          "id": "room-07",
+          "title": "Clear room 7 (room counter reaches 8)",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 8
+          }
+        },
+        {
+          "id": "key-08",
+          "title": "Room 8: find the key",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-41.5,y=-59.5,z=-945.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 9
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-08",
+          "title": "Clear room 8 (room counter reaches 9)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 9
+          }
+        },
+        {
+          "id": "key-09",
+          "title": "Room 9: find the key",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-73.5,y=-49.5,z=-943.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-09",
+          "title": "Clear room 9 (room counter reaches 10)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 10
+          }
+        },
+        {
+          "id": "key-10",
+          "title": "Room 10: find the key",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "entity",
+                "selector": "@a[x=-78.5,y=-49.5,z=-913.5,distance=..4,nbt={Inventory:[{id:\"minecraft:stone_axe\"}]}]"
+              },
+              {
+                "type": "score",
+                "holder": "sala",
+                "objective": "salas",
+                "min": 11
+              }
+            ]
+          }
+        },
+        {
+          "id": "room-10",
+          "title": "Clear room 10 (room counter reaches 11)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "sala",
+            "objective": "salas",
+            "min": 11
+          }
+        }
+      ]
+    }
+  ]
+}

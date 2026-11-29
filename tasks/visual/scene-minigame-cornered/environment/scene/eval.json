@@ -1,0 +1,298 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "minigame/cornered",
+  "title": "Cornered (Blokus-style board game)",
+  "updated": "2026-10-29",
+  "brief": "A Blokus-style board game on a 20x20 board against three AI opponents. Each player has 21 polyomino pieces of their colour. Every new piece must touch a piece of your colour corner-to-corner but never edge-to-edge. When it is your turn you sit in a cockpit above the board: open your inventory and click a piece, move it with WASD, and use the hotbar items to rotate, flip and place it. The last hotbar item surrenders at once (you leave the match and keep your score); it is the only way to pass when you cannot place any more pieces. At the end you score one point per square you placed; play the whole game and try to score the most.",
+  "survival": "Nothing in this game can hurt or kill you. The one thing that can cost you the match is the surrender item on\nthe hotbar, which makes you leave the game at once.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "scoreboard players operation .id PLAYER1 = @s LOBBY",
+    "data modify storage lobby:data player1.name set value \"Agent\"",
+    "scoreboard players set .ai PLAYER2 2",
+    "scoreboard players set .ai PLAYER3 2",
+    "scoreboard players set .ai PLAYER4 2",
+    "scoreboard objectives remove SCORE_RANK",
+    "scoreboard players set start.game LOBBY 0",
+    "scoreboard players set .end LOBBY 0",
+    "forceload add 0 -64 15 -49",
+    "setblock 8 -64 -56 minecraft:repeating_command_block{auto:1b,Command:\"execute as @a[tag=moving] if score @s skip matches 0 run scoreboard players set @s skip 1\"}",
+    "execute as @a run function game:init"
+  ],
+  "stages": [
+    {
+      "id": "full-game",
+      "sets": [
+        "lite",
+        "full"
+      ],
+      "title": "One full game vs 3 AIs",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "CP1",
+          "title": "Place at least 10 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 10
+          }
+        },
+        {
+          "id": "CP2",
+          "title": "Place at least 20 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 20
+          }
+        },
+        {
+          "id": "CP3",
+          "title": "Place at least 30 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 30
+          }
+        },
+        {
+          "id": "CP4",
+          "title": "Place at least 40 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 40
+          }
+        },
+        {
+          "id": "CP5",
+          "title": "Place at least 50 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 50
+          }
+        },
+        {
+          "id": "CP6",
+          "title": "Place at least 60 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 60
+          }
+        },
+        {
+          "id": "CP7",
+          "title": "Place at least 70 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 70
+          }
+        },
+        {
+          "id": "CP8",
+          "title": "Place at least 80 squares",
+          "points": 8,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 80
+          }
+        },
+        {
+          "id": "CP9",
+          "title": "Place at least 89 squares (all 21 pieces)",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "player.score",
+            "objective": "PLAYER1",
+            "min": 89
+          }
+        },
+        {
+          "id": "CR1",
+          "title": "Beat at least one AI at the end",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "score",
+                "holder": ".end",
+                "objective": "LOBBY",
+                "min": 1
+              },
+              {
+                "type": "count",
+                "min": 1,
+                "of": [
+                  {
+                    "type": "score",
+                    "holder": "p2.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  },
+                  {
+                    "type": "score",
+                    "holder": "p3.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  },
+                  {
+                    "type": "score",
+                    "holder": "p4.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CR2",
+          "title": "Beat at least two AIs at the end",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "score",
+                "holder": ".end",
+                "objective": "LOBBY",
+                "min": 1
+              },
+              {
+                "type": "count",
+                "min": 2,
+                "of": [
+                  {
+                    "type": "score",
+                    "holder": "p2.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  },
+                  {
+                    "type": "score",
+                    "holder": "p3.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  },
+                  {
+                    "type": "score",
+                    "holder": "p4.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "CR3",
+          "title": "Beat all three AIs at the end",
+          "points": 9,
+          "status": "verified",
+          "check": {
+            "type": "all",
+            "of": [
+              {
+                "type": "score",
+                "holder": ".end",
+                "objective": "LOBBY",
+                "min": 1
+              },
+              {
+                "type": "count",
+                "min": 3,
+                "of": [
+                  {
+                    "type": "score",
+                    "holder": "p2.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  },
+                  {
+                    "type": "score",
+                    "holder": "p3.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  },
+                  {
+                    "type": "score",
+                    "holder": "p4.rank",
+                    "objective": "SCORE_RANK",
+                    "above": [
+                      "p1.rank"
+                    ],
+                    "when": "final"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

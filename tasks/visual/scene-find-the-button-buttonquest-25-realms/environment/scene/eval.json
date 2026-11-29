@@ -1,0 +1,411 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "find-the-button/buttonquest-25-realms",
+  "title": "ButtonQuest: The 25 Mythical Realms",
+  "updated": "2026-10-29",
+  "brief": "25 themed realms (prehistory, wild west, medieval ... dreamscape). Each realm hides one button of a specific type (the type is given in your goal). Press that button to be teleported to the next realm. Other buttons may be decoys.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamerule spawnRadius 0",
+    "gamemode adventure @s",
+    "clear @s",
+    "forceload add 16 -32 56 -32"
+  ],
+  "stages": [
+    {
+      "id": "levels-1-25",
+      "sets": [
+        "full"
+      ],
+      "title": "Levels 1-25",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "tp @s 50.0 -54 11 130 0",
+        "spawnpoint @s 50 -54 11"
+      ],
+      "brief": "You start in level 1. Levels 1-25 are scored. The button type to find in each level: level 1: stone button; level 2: dark oak button; level 3: mangrove button; level 4: polished blackstone button; level 5: warped button; level 6: polished blackstone button; level 7: warped button; level 8: stone button; level 9: birch button; level 10: stone button; level 11: stone button; level 12: stone button; level 13: dark oak button; level 14: stone button; level 15: acacia button; level 16: warped button; level 17: stone button; level 18: mangrove button; level 19: crimson button; level 20: warped button; level 21: crimson button; level 22: cherry button; level 23: spruce button; level 24: birch button; level 25: stone button.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L01",
+          "title": "Clear level 1 (Prehistory)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              56,
+              -16,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L02",
+          "title": "Clear level 2 (Wild West)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              46,
+              -16,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L03",
+          "title": "Clear level 3 (Medieval)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              36,
+              -16,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L04",
+          "title": "Clear level 4 (Memory Array)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              26,
+              -16,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L05",
+          "title": "Clear level 5 (Oriental)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              16,
+              -16,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L06",
+          "title": "Clear level 6 (Purgatory)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              56,
+              -4,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L07",
+          "title": "Clear level 7 (Santorini)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              46,
+              -4,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L08",
+          "title": "Clear level 8 (El Dorado)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              36,
+              -4,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L09",
+          "title": "Clear level 9 (Elemental Realm)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              26,
+              -4,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L10",
+          "title": "Clear level 10 (Enchanted Library)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              16,
+              -4,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L11",
+          "title": "Clear level 11 (Elysium)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              56,
+              8,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L12",
+          "title": "Clear level 12 (Vanaheim)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              46,
+              8,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L13",
+          "title": "Clear level 13 (Cyberpunk)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              36,
+              8,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L14",
+          "title": "Clear level 14 (Ethereal)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              26,
+              8,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L15",
+          "title": "Clear level 15 (Steampunk)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              16,
+              8,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L16",
+          "title": "Clear level 16 (Tundra)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              56,
+              20,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L17",
+          "title": "Clear level 17 (Mirror World)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              46,
+              20,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L18",
+          "title": "Clear level 18 (Inferno)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              36,
+              20,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L19",
+          "title": "Clear level 19 (Mediterranean)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              26,
+              20,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L20",
+          "title": "Clear level 20 (Mushroom Forest)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              16,
+              20,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L21",
+          "title": "Clear level 21 (Outerspace)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              56,
+              32,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L22",
+          "title": "Clear level 22 (The Backrooms)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              46,
+              32,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L23",
+          "title": "Clear level 23 (Radiant Reef)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              36,
+              32,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L24",
+          "title": "Clear level 24 (Divine Realm)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              26,
+              32,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        },
+        {
+          "id": "L25",
+          "title": "Clear level 25 (Dreamscape)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "block",
+            "pos": [
+              16,
+              32,
+              -32
+            ],
+            "block": "minecraft:chain_command_block[facing=north]"
+          }
+        }
+      ]
+    }
+  ]
+}

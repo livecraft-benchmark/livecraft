@@ -1,0 +1,487 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "find-the-button/ftb-plus-2",
+  "title": "Find The Button 2 (Plus 2)",
+  "updated": "2026-10-29",
+  "brief": "25 small rooms in a row. Each room has one button that teleports you to the next room (other buttons may be decoration). Find and press it, room after room, as far as you can.",
+  "survival": "You regenerate health continuously and can breathe underwater, so you are unlikely to die here. Do not die.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect give @s minecraft:night_vision infinite 0 true",
+    "effect give @s minecraft:regeneration infinite 0 true",
+    "effect give @s minecraft:water_breathing infinite 0 true"
+  ],
+  "stages": [
+    {
+      "id": "rooms-1-25",
+      "sets": [
+        "full"
+      ],
+      "title": "Rooms 1-25",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "tp @s 2.45 -57.19 -12.68"
+      ],
+      "brief": "Rooms 1-25 are scored.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L01",
+          "title": "Clear room 1",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              14,
+              -64,
+              -21,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L02",
+          "title": "Clear room 2",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              35,
+              -64,
+              -21,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L03",
+          "title": "Clear room 3",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              55,
+              -64,
+              -21,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L04",
+          "title": "Clear room 4",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              75,
+              -64,
+              -21,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L05",
+          "title": "Clear room 5",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              95,
+              -64,
+              -21,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L06",
+          "title": "Clear room 6",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              115,
+              -64,
+              -22,
+              16,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L07",
+          "title": "Clear room 7",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              135,
+              -64,
+              -21,
+              16,
+              39,
+              16
+            ]
+          }
+        },
+        {
+          "id": "L08",
+          "title": "Clear room 8",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              155,
+              -64,
+              -21,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L09",
+          "title": "Clear room 9",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              176,
+              -64,
+              -21,
+              15,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L10",
+          "title": "Clear room 10",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -4,
+              -64,
+              -42,
+              14,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L11",
+          "title": "Clear room 11",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              14,
+              -64,
+              -42,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L12",
+          "title": "Clear room 12",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              35,
+              -64,
+              -42,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L13",
+          "title": "Clear room 13",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              55,
+              -64,
+              -42,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L14",
+          "title": "Clear room 14",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              74,
+              -64,
+              -42,
+              19,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L15",
+          "title": "Clear room 15",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              95,
+              -64,
+              -42,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L16",
+          "title": "Clear room 16",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              115,
+              -64,
+              -44,
+              17,
+              39,
+              19
+            ]
+          }
+        },
+        {
+          "id": "L17",
+          "title": "Clear room 17",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              135,
+              -64,
+              -42,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L18",
+          "title": "Clear room 18",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              155,
+              -64,
+              -42,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L19",
+          "title": "Clear room 19",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              175,
+              -64,
+              -42,
+              16,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L20",
+          "title": "Clear room 20",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -5,
+              -64,
+              -63,
+              15,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L21",
+          "title": "Clear room 21",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              14,
+              -64,
+              -63,
+              17,
+              39,
+              18
+            ]
+          }
+        },
+        {
+          "id": "L22",
+          "title": "Clear room 22",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              35,
+              -64,
+              -63,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L23",
+          "title": "Clear room 23",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              55,
+              -64,
+              -63,
+              17,
+              39,
+              18
+            ]
+          }
+        },
+        {
+          "id": "L24",
+          "title": "Clear room 24",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              75,
+              -64,
+              -63,
+              17,
+              39,
+              17
+            ]
+          }
+        },
+        {
+          "id": "L25",
+          "title": "Clear room 25",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              135,
+              -64,
+              -63,
+              16,
+              39,
+              17
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

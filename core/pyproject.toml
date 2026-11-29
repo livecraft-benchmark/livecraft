@@ -1,0 +1,20 @@
+[project]
+name = "livecraft"
+version = "0.1.0"
+description = "Minecraft 1.21.1 (Fabric) as a pixels + keyboard/mouse Gymnasium environment"
+requires-python = ">=3.10"
+dependencies = ["numpy", "gymnasium>=1.0", "opencv-python-headless", "av"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["livecraft"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "../harbor"]
+testpaths = ["tests"]

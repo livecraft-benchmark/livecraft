@@ -1,0 +1,1086 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "escape/misplaced",
+  "title": "Misplaced v8.4 - a Backrooms horror map (InfiniteXgg)",
+  "updated": "2026-10-29",
+  "brief": "A horror adventure in the Backrooms. After a strange dream you wake up and fall into the endless yellow rooms. Explore the levels, use your flashlight, avoid or escape the creatures hunting you, read documents and solve puzzles to find the way from one level to the next, and finally reach an ending. Sprinting uses stamina (shown on the experience bar). Dying sends you back to a checkpoint; the number of deaths changes which ending you get.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tag @s remove end",
+    "tag @s remove in.mainlobby",
+    "tag @s remove jerry_event",
+    "tag @s remove multiplayer",
+    "tag @s remove first.sandbox.game",
+    "tag @s remove jumpscare1",
+    "tag @s remove funexitsound",
+    "tag @s remove flashlight_set",
+    "tag @s remove camouflaged",
+    "tag @s remove newbuzz",
+    "tag @s remove ambientvoid",
+    "tag @s remove level2day",
+    "tag @s remove ambientengine",
+    "tag @s remove ambientlevel2",
+    "tag @s remove not_moving",
+    "scoreboard players set prestart start 1"
+  ],
+  "stages": [
+    {
+      "id": "campaign",
+      "sets": [
+        "full"
+      ],
+      "title": "Campaign",
+      "start": "map",
+      "budget_minutes": 180,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "levels-1",
+          "title": "Reach 1 of the 8 campaign areas",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 1,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-01",
+          "title": "Level 0: reach the first objective spot",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_5"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_6"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-02",
+          "title": "Level 0: reach the second objective spot",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_5"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_6"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-03",
+          "title": "Level 0: reach the third objective spot",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_5"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_6"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-04",
+          "title": "Level 0: reach the fourth objective spot",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_5"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_6"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-2",
+          "title": "Reach 2 of the 8 campaign areas",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 2,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-05",
+          "title": "Story objective 5",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_5"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_6"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-06",
+          "title": "Story objective 6: the exit chase begins",
+          "points": 3,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_6"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-3",
+          "title": "Reach 3 of the 8 campaign areas",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 3,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "jerry",
+          "title": "Level 2: find Jerry (the blue room)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:jerry"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:chess"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:scorch"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:the_real_end"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:uberhacker"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:opengate"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-07",
+          "title": "Story objective 7",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_7"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-4",
+          "title": "Reach 4 of the 8 campaign areas",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 4,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "chess",
+          "title": "Level 3: solve the chess puzzle",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:chess"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:scorch"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:the_real_end"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:uberhacker"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:opengate"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-5",
+          "title": "Reach 5 of the 8 campaign areas",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 5,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-08",
+          "title": "Story objective 8: escape the Scorch",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_8"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scorch",
+          "title": "Level 4: get through the Scorch",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:scorch"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:the_real_end"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:uberhacker"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:opengate"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-09",
+          "title": "Story objective 9: the house cinematic",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_9"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "the-real-end",
+          "title": "Decrypt the floppy disk",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:the_real_end"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:uberhacker"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:opengate"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-6",
+          "title": "Reach 6 of the 8 campaign areas",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 6,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-10",
+          "title": "Story objective 10",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_10"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uberhacker",
+          "title": "Get access to the highway computer",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:uberhacker"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:opengate"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-7",
+          "title": "Reach 7 of the 8 campaign areas",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 7,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "opengate",
+          "title": "Open the gate from the highway computer",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:opengate"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-11",
+          "title": "Story objective 11: reach the gate",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_11"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levels-8",
+          "title": "Reach 8 of the 8 campaign areas",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "count",
+            "min": 8,
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:level_0"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_3"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_4"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_hub"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_188"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:level_end"
+              }
+            ]
+          }
+        },
+        {
+          "id": "task-12",
+          "title": "Story objective 12: the highway ending teleport",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:tasks/task_12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ending",
+          "title": "Reach one of the three endings",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "advancement",
+                "id": "backroom:ending1"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending2"
+              },
+              {
+                "type": "advancement",
+                "id": "backroom:ending3"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

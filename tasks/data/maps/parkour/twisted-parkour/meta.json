@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "parkour/twisted-parkour",
+  "name": "Twisted Parkour",
+  "creator": "HavyFI",
+  "category": "parkour",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    3,
+    3
+  ],
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": 14900,
+    "views": null,
+    "source": "minecraftmaps.com",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "reach_location"
+  ],
+  "source": {
+    "page": "https://www.minecraftmaps.com/51915-twisted-parkour"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/parkour-maps/twisted-parkour"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

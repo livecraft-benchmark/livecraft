@@ -1,0 +1,1149 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "parkour/hielke-parkour-paradise-2",
+  "title": "Parkour Paradise 2 (Hielke)",
+  "updated": "2026-10-29",
+  "brief": "Parkour Paradise 2: a linear parkour course of 100 levels of increasing difficulty on a grid of floating islands, followed by a tall tower where you pick up an elytra and glide to the finish platform. You start at level 1; complete the levels in order. You cannot be hurt, but falling may drop you back to an earlier level. Get as far as you can.",
+  "survival": "You cannot be hurt on this map, but every fall drops you back to an earlier level and costs you the progress you made since. Do not fall.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "function main:restart",
+    "function main:tp/to_start"
+  ],
+  "stages": [
+    {
+      "id": "full-run",
+      "sets": [
+        "full"
+      ],
+      "title": "Levels 1-100 and the elytra finale",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "All 100 levels, the tower and the finish are scored.",
+      "fail": null,
+      "progress": {
+        "type": "score",
+        "holder": "@s",
+        "objective": "level"
+      },
+      "tasks": [
+        {
+          "id": "L002",
+          "title": "Clear levels 1-2",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 3
+          }
+        },
+        {
+          "id": "L003",
+          "title": "Clear level 3",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 4
+          }
+        },
+        {
+          "id": "L004",
+          "title": "Clear level 4",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 5
+          }
+        },
+        {
+          "id": "L005",
+          "title": "Clear level 5",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 6
+          }
+        },
+        {
+          "id": "L006",
+          "title": "Clear level 6",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 7
+          }
+        },
+        {
+          "id": "L007",
+          "title": "Clear level 7",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 8
+          }
+        },
+        {
+          "id": "L008",
+          "title": "Clear level 8",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 9
+          }
+        },
+        {
+          "id": "L009",
+          "title": "Clear level 9",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 10
+          }
+        },
+        {
+          "id": "L010",
+          "title": "Clear level 10",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 11
+          }
+        },
+        {
+          "id": "L011",
+          "title": "Clear level 11",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 12
+          }
+        },
+        {
+          "id": "L012",
+          "title": "Clear level 12",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 13
+          }
+        },
+        {
+          "id": "L013",
+          "title": "Clear level 13",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 14
+          }
+        },
+        {
+          "id": "L014",
+          "title": "Clear level 14",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 15
+          }
+        },
+        {
+          "id": "L015",
+          "title": "Clear level 15",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 16
+          }
+        },
+        {
+          "id": "L016",
+          "title": "Clear level 16",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 17
+          }
+        },
+        {
+          "id": "L017",
+          "title": "Clear level 17",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 18
+          }
+        },
+        {
+          "id": "L018",
+          "title": "Clear level 18",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 19
+          }
+        },
+        {
+          "id": "L019",
+          "title": "Clear level 19",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 20
+          }
+        },
+        {
+          "id": "L020",
+          "title": "Clear level 20",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 21
+          }
+        },
+        {
+          "id": "L021",
+          "title": "Clear level 21",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 22
+          }
+        },
+        {
+          "id": "L022",
+          "title": "Clear level 22",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 23
+          }
+        },
+        {
+          "id": "L023",
+          "title": "Clear level 23",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 24
+          }
+        },
+        {
+          "id": "L024",
+          "title": "Clear level 24",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 25
+          }
+        },
+        {
+          "id": "L025",
+          "title": "Clear level 25",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 26
+          }
+        },
+        {
+          "id": "L026",
+          "title": "Clear level 26",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 27
+          }
+        },
+        {
+          "id": "L027",
+          "title": "Clear level 27",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 28
+          }
+        },
+        {
+          "id": "L028",
+          "title": "Clear level 28",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 29
+          }
+        },
+        {
+          "id": "L029",
+          "title": "Clear level 29",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 30
+          }
+        },
+        {
+          "id": "L030",
+          "title": "Clear level 30",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 31
+          }
+        },
+        {
+          "id": "L031",
+          "title": "Clear level 31",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 32
+          }
+        },
+        {
+          "id": "L032",
+          "title": "Clear level 32",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 33
+          }
+        },
+        {
+          "id": "L033",
+          "title": "Clear level 33",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 34
+          }
+        },
+        {
+          "id": "L034",
+          "title": "Clear level 34",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 35
+          }
+        },
+        {
+          "id": "L035",
+          "title": "Clear level 35",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 36
+          }
+        },
+        {
+          "id": "L036",
+          "title": "Clear level 36",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 37
+          }
+        },
+        {
+          "id": "L037",
+          "title": "Clear level 37",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 38
+          }
+        },
+        {
+          "id": "L038",
+          "title": "Clear level 38",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 39
+          }
+        },
+        {
+          "id": "L039",
+          "title": "Clear level 39",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 40
+          }
+        },
+        {
+          "id": "L040",
+          "title": "Clear level 40",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 41
+          }
+        },
+        {
+          "id": "L041",
+          "title": "Clear level 41",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 42
+          }
+        },
+        {
+          "id": "L042",
+          "title": "Clear level 42",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 43
+          }
+        },
+        {
+          "id": "L043",
+          "title": "Clear level 43",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 44
+          }
+        },
+        {
+          "id": "L044",
+          "title": "Clear level 44",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 45
+          }
+        },
+        {
+          "id": "L045",
+          "title": "Clear level 45",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 46
+          }
+        },
+        {
+          "id": "L046",
+          "title": "Clear level 46",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 47
+          }
+        },
+        {
+          "id": "L047",
+          "title": "Clear level 47",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 48
+          }
+        },
+        {
+          "id": "L048",
+          "title": "Clear level 48",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 49
+          }
+        },
+        {
+          "id": "L049",
+          "title": "Clear level 49",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 50
+          }
+        },
+        {
+          "id": "L050",
+          "title": "Clear level 50",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 51
+          }
+        },
+        {
+          "id": "L051",
+          "title": "Clear level 51",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 52
+          }
+        },
+        {
+          "id": "L052",
+          "title": "Clear level 52",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 53
+          }
+        },
+        {
+          "id": "L053",
+          "title": "Clear level 53",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 54
+          }
+        },
+        {
+          "id": "L054",
+          "title": "Clear level 54",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 55
+          }
+        },
+        {
+          "id": "L055",
+          "title": "Clear level 55",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 56
+          }
+        },
+        {
+          "id": "L056",
+          "title": "Clear level 56",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 57
+          }
+        },
+        {
+          "id": "L057",
+          "title": "Clear level 57",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 58
+          }
+        },
+        {
+          "id": "L058",
+          "title": "Clear level 58",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 59
+          }
+        },
+        {
+          "id": "L059",
+          "title": "Clear level 59",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 60
+          }
+        },
+        {
+          "id": "L060",
+          "title": "Clear level 60",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 61
+          }
+        },
+        {
+          "id": "L061",
+          "title": "Clear level 61",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 62
+          }
+        },
+        {
+          "id": "L062",
+          "title": "Clear level 62",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 63
+          }
+        },
+        {
+          "id": "L063",
+          "title": "Clear level 63",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 64
+          }
+        },
+        {
+          "id": "L064",
+          "title": "Clear level 64",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 65
+          }
+        },
+        {
+          "id": "L065",
+          "title": "Clear level 65",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 66
+          }
+        },
+        {
+          "id": "L066",
+          "title": "Clear level 66",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 67
+          }
+        },
+        {
+          "id": "L067",
+          "title": "Clear level 67",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 68
+          }
+        },
+        {
+          "id": "L068",
+          "title": "Clear level 68",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 69
+          }
+        },
+        {
+          "id": "L069",
+          "title": "Clear level 69",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 70
+          }
+        },
+        {
+          "id": "L070",
+          "title": "Clear level 70",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 71
+          }
+        },
+        {
+          "id": "L071",
+          "title": "Clear level 71",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 72
+          }
+        },
+        {
+          "id": "L072",
+          "title": "Clear level 72",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 73
+          }
+        },
+        {
+          "id": "L073",
+          "title": "Clear level 73",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 74
+          }
+        },
+        {
+          "id": "L074",
+          "title": "Clear level 74",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 75
+          }
+        },
+        {
+          "id": "L075",
+          "title": "Clear level 75",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 76
+          }
+        },
+        {
+          "id": "L076",
+          "title": "Clear level 76",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 77
+          }
+        },
+        {
+          "id": "L077",
+          "title": "Clear level 77",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 78
+          }
+        },
+        {
+          "id": "L078",
+          "title": "Clear level 78",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 79
+          }
+        },
+        {
+          "id": "L079",
+          "title": "Clear level 79",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 80
+          }
+        },
+        {
+          "id": "L080",
+          "title": "Clear level 80",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 81
+          }
+        },
+        {
+          "id": "L081",
+          "title": "Clear level 81",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 82
+          }
+        },
+        {
+          "id": "L082",
+          "title": "Clear level 82",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 83
+          }
+        },
+        {
+          "id": "L083",
+          "title": "Clear level 83",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 84
+          }
+        },
+        {
+          "id": "L084",
+          "title": "Clear level 84",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 85
+          }
+        },
+        {
+          "id": "L085",
+          "title": "Clear level 85",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 86
+          }
+        },
+        {
+          "id": "L086",
+          "title": "Clear level 86",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 87
+          }
+        },
+        {
+          "id": "L087",
+          "title": "Clear level 87",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 88
+          }
+        },
+        {
+          "id": "L088",
+          "title": "Clear level 88",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 89
+          }
+        },
+        {
+          "id": "L089",
+          "title": "Clear level 89",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 90
+          }
+        },
+        {
+          "id": "L090",
+          "title": "Clear level 90",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 91
+          }
+        },
+        {
+          "id": "L091",
+          "title": "Clear level 91",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 92
+          }
+        },
+        {
+          "id": "L092",
+          "title": "Clear level 92",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 93
+          }
+        },
+        {
+          "id": "L093",
+          "title": "Clear level 93",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 94
+          }
+        },
+        {
+          "id": "L094",
+          "title": "Clear level 94",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 95
+          }
+        },
+        {
+          "id": "L095",
+          "title": "Clear level 95",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 96
+          }
+        },
+        {
+          "id": "L096",
+          "title": "Clear level 96",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 97
+          }
+        },
+        {
+          "id": "L097",
+          "title": "Clear level 97",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 98
+          }
+        },
+        {
+          "id": "L098",
+          "title": "Clear level 98",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 99
+          }
+        },
+        {
+          "id": "L099",
+          "title": "Clear level 99",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "objective": "level",
+            "min": 100
+          }
+        },
+        {
+          "id": "L100",
+          "title": "Clear level 100: climb the tower and pick up the elytra",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "tag",
+                "tag": "ontower"
+              },
+              {
+                "type": "tag",
+                "tag": "end"
+              },
+              {
+                "type": "tag",
+                "tag": "finished"
+              }
+            ]
+          }
+        },
+        {
+          "id": "FIN",
+          "title": "Glide to the finish",
+          "points": 1,
+          "status": "verified",
+          "check": {
+            "type": "tag",
+            "tag": "finished"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "maze/therapy-maze",
+  "title": "The Therapy Maze",
+  "updated": "2026-10-29",
+  "brief": "Therapy Maze, Prosol CO. 1964: you are trapped in a narrow, lit maze. Escape it: find the exit marked by an \"EXIT\" sign and press the button there. A locked iron door next to the exit (\"needs a key\") cannot be opened; ignore it.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "spawnpoint @s 18 -60 -6",
+    "tp @s 18 -60 -6"
+  ],
+  "stages": [
+    {
+      "id": "escape",
+      "sets": [
+        "full"
+      ],
+      "title": "Escape the maze",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": null,
+      "tasks": [
+        {
+          "id": "X-R70",
+          "title": "Within 70 blocks of the EXIT button",
+          "points": 20,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -45,
+                  -60,
+                  -76,
+                  65,
+                  4,
+                  72
+                ],
+                "center3": [
+                  -38.5,
+                  -59,
+                  -70.5
+                ],
+                "radius": 70
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -45,
+                  -60,
+                  -76,
+                  65,
+                  4,
+                  72
+                ],
+                "center3": [
+                  -38.5,
+                  -59,
+                  -70.5
+                ],
+                "radius": 50
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -45,
+                  -60,
+                  -76,
+                  65,
+                  4,
+                  72
+                ],
+                "center3": [
+                  -38.5,
+                  -59,
+                  -70.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -43,
+                  -60,
+                  -74,
+                  6,
+                  4,
+                  9
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -36,
+                  -60,
+                  26,
+                  10,
+                  5,
+                  9
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "X-R50",
+          "title": "Within 50 blocks of the EXIT button",
+          "points": 20,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -45,
+                  -60,
+                  -76,
+                  65,
+                  4,
+                  72
+                ],
+                "center3": [
+                  -38.5,
+                  -59,
+                  -70.5
+                ],
+                "radius": 50
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -45,
+                  -60,
+                  -76,
+                  65,
+                  4,
+                  72
+                ],
+                "center3": [
+                  -38.5,
+                  -59,
+                  -70.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -43,
+                  -60,
+                  -74,
+                  6,
+                  4,
+                  9
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -36,
+                  -60,
+                  26,
+                  10,
+                  5,
+                  9
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "X-R30",
+          "title": "Within 30 blocks of the EXIT button",
+          "points": 20,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -45,
+                  -60,
+                  -76,
+                  65,
+                  4,
+                  72
+                ],
+                "center3": [
+                  -38.5,
+                  -59,
+                  -70.5
+                ],
+                "radius": 30
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -43,
+                  -60,
+                  -74,
+                  6,
+                  4,
+                  9
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -36,
+                  -60,
+                  26,
+                  10,
+                  5,
+                  9
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "X1",
+          "title": "Reach the exit area",
+          "points": 20,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -43,
+                  -60,
+                  -74,
+                  6,
+                  4,
+                  9
+                ]
+              },
+              {
+                "type": "position",
+                "dimension": "minecraft:overworld",
+                "box": [
+                  -36,
+                  -60,
+                  26,
+                  10,
+                  5,
+                  9
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "X2",
+          "title": "Press EXIT and escape",
+          "points": 20,
+          "status": "verified",
+          "check": {
+            "type": "position",
+            "dimension": "minecraft:overworld",
+            "box": [
+              -36,
+              -60,
+              26,
+              10,
+              5,
+              9
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "find-the-button/big-button-adventure-2",
+  "title": "The Big Button Adventure 2",
+  "updated": "2026-10-29",
+  "brief": "An adventure-style find-the-button map: worlds made of levels connected by a level map. Step on a level's entrance to enter it; inside, find and press the correct button (there can be several buttons, decoys, items to use and hints in chat or titles). Completing a level sends you back to the level map and opens the path to the next entrance. Clear as many levels as you can; dying sends you back to the level's start.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "effect clear @s"
+  ],
+  "stages": [
+    {
+      "id": "worlds-1-3",
+      "sets": [
+        "full"
+      ],
+      "title": "Worlds 1-3 (levels 1-1 to 3-8)",
+      "start": "map",
+      "budget_minutes": 180,
+      "setup": [
+        "tp @s -229.5 0 17.5 180 0"
+      ],
+      "brief": "You start on the World 1 level map. Levels 1-1 to 1-8, 2-1 to 2-8 and 3-1 to 3-8 are scored. Finishing a world sends you to the path that opens the next world's level map.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "W1-1",
+          "title": "Clear World 1-1 (Peaceful Plains)",
+          "points": 4,
+          "status": "verified",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -230,
+              0,
+              15
+            ]
+          }
+        },
+        {
+          "id": "W1-2",
+          "title": "Clear World 1-2 (The Waterfall)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -232,
+              0,
+              49
+            ]
+          }
+        },
+        {
+          "id": "W1-3",
+          "title": "Clear World 1-3 (Iron Mine)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -228,
+              0,
+              74
+            ]
+          }
+        },
+        {
+          "id": "W1-4",
+          "title": "Clear World 1-4 (Oakwood Tower)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -204,
+              0,
+              81
+            ]
+          }
+        },
+        {
+          "id": "W1-5",
+          "title": "Clear World 1-5 (The Forest)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -184,
+              0,
+              82
+            ]
+          }
+        },
+        {
+          "id": "W1-6",
+          "title": "Clear World 1-6 (Mossy Meadow)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -179,
+              0,
+              52
+            ]
+          }
+        },
+        {
+          "id": "W1-7",
+          "title": "Clear World 1-7 (Scorching Moat)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -190,
+              0,
+              38
+            ]
+          }
+        },
+        {
+          "id": "W1-8",
+          "title": "Clear World 1-8 (The Castle)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -190,
+              0,
+              22
+            ]
+          }
+        },
+        {
+          "id": "W2-1",
+          "title": "Clear World 2-1 (Sandy Dunes)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -192,
+              0,
+              -116
+            ]
+          }
+        },
+        {
+          "id": "W2-2",
+          "title": "Clear World 2-2 (Desert Ruins)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -191,
+              0,
+              -157
+            ]
+          }
+        },
+        {
+          "id": "W2-3",
+          "title": "Clear World 2-3 (The Oasis)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -219,
+              0,
+              -166
+            ]
+          }
+        },
+        {
+          "id": "W2-4",
+          "title": "Clear World 2-4 (Sandstone Dungeon)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -250,
+              0,
+              -166
+            ]
+          }
+        },
+        {
+          "id": "W2-5",
+          "title": "Clear World 2-5 (Lonely House)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -288,
+              0,
+              -163
+            ]
+          }
+        },
+        {
+          "id": "W2-6",
+          "title": "Clear World 2-6 (Badlands Grove)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -325,
+              0,
+              -166
+            ]
+          }
+        },
+        {
+          "id": "W2-7",
+          "title": "Clear World 2-7 (Sizzling Sands)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -349,
+              0,
+              -170
+            ]
+          }
+        },
+        {
+          "id": "W2-8",
+          "title": "Clear World 2-8 (The Pyramid)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -367,
+              0,
+              -213
+            ]
+          }
+        },
+        {
+          "id": "W3-1",
+          "title": "Clear World 3-1 (Village Entrance)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -441,
+              0,
+              -207
+            ]
+          }
+        },
+        {
+          "id": "W3-2",
+          "title": "Clear World 3-2 (Tropical Town)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -458,
+              0,
+              -206
+            ]
+          }
+        },
+        {
+          "id": "W3-3",
+          "title": "Clear World 3-3 (Banana Boscage)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -476,
+              0,
+              -215
+            ]
+          }
+        },
+        {
+          "id": "W3-4",
+          "title": "Clear World 3-4 (The Treehouse)",
+          "points": 4,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -488,
+              0,
+              -240
+            ]
+          }
+        },
+        {
+          "id": "W3-5",
+          "title": "Clear World 3-5 (Melon Mayhem)",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -496,
+              0,
+              -268
+            ]
+          }
+        },
+        {
+          "id": "W3-6",
+          "title": "Clear World 3-6 (Tiki Hills)",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -514,
+              0,
+              -283
+            ]
+          }
+        },
+        {
+          "id": "W3-7",
+          "title": "Clear World 3-7 (The Canyon)",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -535,
+              0,
+              -275
+            ]
+          }
+        },
+        {
+          "id": "W3-8",
+          "title": "Clear World 3-8 (Jungle Temple)",
+          "points": 5,
+          "status": "code",
+          "check": {
+            "type": "respawn",
+            "dimension": "minecraft:overworld",
+            "pos": [
+              -573,
+              0,
+              -284
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

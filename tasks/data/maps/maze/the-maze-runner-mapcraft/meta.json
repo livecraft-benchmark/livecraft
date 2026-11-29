@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "maze/the-maze-runner-mapcraft",
+  "name": "The Maze Runner",
+  "creator": "Samster99 & David1220",
+  "category": "maze",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "?",
+    "expected_compat": "check"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "exit_reached"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/maze-maps/the-maze-runner"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/maze-maps/the-maze-runner"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

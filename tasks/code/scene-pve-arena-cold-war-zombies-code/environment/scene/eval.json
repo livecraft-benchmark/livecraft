@@ -1,0 +1,89 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "pve-arena/cold-war-zombies",
+  "title": "Minecraft Zombies: Cold War 1.0 (Dulmari_Games)",
+  "updated": "2026-10-29",
+  "brief": "A fan remake of the Call of Duty: Cold War zombies mode: endless rounds of zombies, each round bigger than the last. You start in the first map; pull the lever by the gate to begin. Kill every zombie to advance to the next round. Rotten flesh dropped by zombies is the currency: put it into hoppers to open doors and buy things. Do not break blocks. The guns of the original map do not work in this version, so you are given an iron sword. Dying ends the game. Survive as many rounds as you can.",
+  "setup": [
+    "difficulty easy",
+    "gamerule doImmediateRespawn true",
+    "gamemode survival @s",
+    "clear @s",
+    "give @s minecraft:iron_sword",
+    "forceload add -20 -160",
+    "setblock -17 252 -157 minecraft:redstone_block"
+  ],
+  "stages": [
+    {
+      "id": "rounds-1-4",
+      "sets": [
+        "full"
+      ],
+      "title": "Rounds 1-4",
+      "start": "map",
+      "budget_minutes": 120,
+      "fail": {
+        "type": "stat",
+        "stat": [
+          "custom"
+        ],
+        "ids": [
+          "minecraft:deaths"
+        ],
+        "min": 1
+      },
+      "tasks": [
+        {
+          "id": "R1",
+          "title": "Survive round 1",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Round",
+            "min": 2
+          }
+        },
+        {
+          "id": "R2",
+          "title": "Survive round 2",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Round",
+            "min": 3
+          }
+        },
+        {
+          "id": "R3",
+          "title": "Survive round 3",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Round",
+            "min": 4
+          }
+        },
+        {
+          "id": "R4",
+          "title": "Survive round 4",
+          "points": 25,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "@s",
+            "objective": "Round",
+            "min": 5
+          }
+        }
+      ]
+    }
+  ]
+}

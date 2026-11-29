@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "maze/confounding-obelisk",
+  "name": "Confounding Obelisk",
+  "creator": "DeuxiemeCarlin",
+  "category": "maze",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.17.1",
+    "expected_compat": "upgrade"
+  },
+  "difficulty": null,
+  "length": {
+    "levels": null,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    1
+  ],
+  "popularity": {
+    "downloads": null,
+    "views": null,
+    "source": null,
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "unknown",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "exit_reached"
+  ],
+  "source": {
+    "page": "https://mapcraft.me/maze-maps/confounding-obelisk"
+  },
+  "download": {
+    "method": "mapcraft",
+    "page": "https://mapcraft.me/maze-maps/confounding-obelisk"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "setting": "stage",
+  "stage": "hedges",
+  "on_load": [],
+  "spec": "/opt/scene/eval.json",
+  "death_limit": 50
+}

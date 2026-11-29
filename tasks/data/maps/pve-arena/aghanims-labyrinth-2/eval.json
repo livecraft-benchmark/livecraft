@@ -1,0 +1,315 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "pve-arena/aghanims-labyrinth-2",
+  "title": "Aghanim's Labyrinth 2: The Continuum Conundrum 1.1.1 (MrKheese)",
+  "updated": "2026-10-29",
+  "brief": "A roguelike combat labyrinth adapted from a Dota 2 custom mode. You start in a small lobby; press the Start Game button to begin. The run is a sequence of floors: enter each room and defeat all enemies in it, choose between rooms, buy items from shop villagers and use the spell items you are given (right click). Solo players get extra lives and starting items; when all lives are used up the game resets to the lobby. Clear as many floors as you can. The first door only opens after you buy a spell from the villager with your Magic Gem; after you clear a room, eat one of the three shards (dried kelp) you are given to finish the floor.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "scoreboard players set Kheese playedBefore 1",
+    "scoreboard players set Kheese difficulty 1",
+    "scoreboard players set Kheese progress 0",
+    "scoreboard players set @s playerPlaying 0",
+    "tp @s 0.5 65 0.5"
+  ],
+  "stages": [
+    {
+      "id": "floors-1-16",
+      "sets": [
+        "full"
+      ],
+      "title": "All 16 floors",
+      "start": "map",
+      "budget_minutes": 180,
+      "brief": "All floors up to the final boss are scored.",
+      "fail": {
+        "type": "all",
+        "of": [
+          {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 1
+          },
+          {
+            "type": "score",
+            "holder": "@s",
+            "objective": "playerPlaying",
+            "max": 0
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "id": "F01-full",
+          "title": "Clear floor 1",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 2
+          }
+        },
+        {
+          "id": "F02-full",
+          "title": "Clear floor 2",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 3
+          }
+        },
+        {
+          "id": "F03-full",
+          "title": "Clear floor 3",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 4
+          }
+        },
+        {
+          "id": "F04-full",
+          "title": "Clear floor 4",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 5
+          }
+        },
+        {
+          "id": "F05-full",
+          "title": "Clear floor 5",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 6
+          }
+        },
+        {
+          "id": "F06-full",
+          "title": "Clear floor 6",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 7
+          }
+        },
+        {
+          "id": "F07-full",
+          "title": "Clear floor 7",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 8
+          }
+        },
+        {
+          "id": "F08-full",
+          "title": "Clear floor 8",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 9
+          }
+        },
+        {
+          "id": "F09-full",
+          "title": "Clear floor 9",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 10
+          }
+        },
+        {
+          "id": "F10-full",
+          "title": "Clear floor 10",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 11
+          }
+        },
+        {
+          "id": "F11-full",
+          "title": "Clear floor 11",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 12
+          }
+        },
+        {
+          "id": "F12-full",
+          "title": "Clear floor 12",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 13
+          }
+        },
+        {
+          "id": "F13-full",
+          "title": "Clear floor 13",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 14
+          }
+        },
+        {
+          "id": "F14-full",
+          "title": "Clear floor 14",
+          "points": 5,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 15
+          }
+        },
+        {
+          "id": "F15-full",
+          "title": "Clear floor 15",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 16
+          }
+        },
+        {
+          "id": "PB75-full",
+          "title": "Bring The Primal Beast (floor 16 boss) down to 75% health or less (750/1000)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "score",
+                "holder": "@e[type=minecraft:ravager,tag=alive,name=\"Primal Beast\",limit=1]",
+                "objective": "mobHP",
+                "min": 1,
+                "max": 750
+              },
+              {
+                "type": "score",
+                "holder": "Kheese",
+                "objective": "progress",
+                "min": 17
+              }
+            ]
+          }
+        },
+        {
+          "id": "PB50-full",
+          "title": "Bring The Primal Beast (floor 16 boss) down to 50% health or less (500/1000)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "score",
+                "holder": "@e[type=minecraft:ravager,tag=alive,name=\"Primal Beast\",limit=1]",
+                "objective": "mobHP",
+                "min": 1,
+                "max": 500
+              },
+              {
+                "type": "score",
+                "holder": "Kheese",
+                "objective": "progress",
+                "min": 17
+              }
+            ]
+          }
+        },
+        {
+          "id": "PB25-full",
+          "title": "Bring The Primal Beast (floor 16 boss) down to 25% health or less (250/1000)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "any",
+            "of": [
+              {
+                "type": "score",
+                "holder": "@e[type=minecraft:ravager,tag=alive,name=\"Primal Beast\",limit=1]",
+                "objective": "mobHP",
+                "min": 1,
+                "max": 250
+              },
+              {
+                "type": "score",
+                "holder": "Kheese",
+                "objective": "progress",
+                "min": 17
+              }
+            ]
+          }
+        },
+        {
+          "id": "F16-full",
+          "title": "Clear floor 16: defeat the final boss, The Primal Beast (win)",
+          "points": 6,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Kheese",
+            "objective": "progress",
+            "min": 17
+          }
+        }
+      ]
+    }
+  ]
+}

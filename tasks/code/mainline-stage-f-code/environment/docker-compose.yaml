@@ -1,0 +1,55 @@
+services:
+  main:
+    image: livecraft-agent:v2
+    pull_policy: never
+    command: ["sleep", "infinity"]
+    depends_on:
+      minecraft:
+        condition: service_healthy
+    volumes:
+      - host-control:/run/livecraft-host:ro
+    security_opt:
+      - no-new-privileges:true
+
+  minecraft:
+    image: livecraft-code:v2
+    pull_policy: never
+    init: true
+    cpus: 6
+    mem_limit: 10g
+    shm_size: 256m
+    environment:
+      LIVECRAFT_CODE_TOOLS: ${LIVECRAFT_CODE_TOOLS:-full}
+      LIVECRAFT_CODE_TIMING: ${LIVECRAFT_CODE_TIMING:-realtime}
+      LIVECRAFT_CODE_BACKGROUND_SURVIVAL: ${LIVECRAFT_CODE_BACKGROUND_SURVIVAL:-normal}
+      LIVECRAFT_CODE_VIDEO_GL: ${LIVECRAFT_CODE_VIDEO_GL:-auto}
+      LIVECRAFT_CODE_VIDEO_GPU: ${LIVECRAFT_CODE_VIDEO_GPU:-0}
+      NVIDIA_DRIVER_CAPABILITIES: graphics,utility,compute
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - host-control:/run/livecraft-host
+      - type: bind
+        source: ${CONTEXT_DIR:-.}/scene
+        target: /opt/scene
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "python", "/opt/task/healthcheck_code.py"]
+      interval: 5s
+      timeout: 5s
+      start_period: 600s
+      retries: 6
+    stop_grace_period: 60s
+
+# Only this task's scene directory is bound read-only into the game service.
+# CONTEXT_DIR is supplied by Harbor; '.' supports standalone Compose usage.
+# Mutable game worlds are private container copies, never written into the mount.
+volumes:
+  host-control:

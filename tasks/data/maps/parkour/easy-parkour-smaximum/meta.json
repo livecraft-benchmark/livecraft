@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "parkour/easy-parkour-smaximum",
+  "name": "Easy Parkour!!!",
+  "creator": "Smaximum_yt",
+  "category": "parkour",
+  "artifact": "world",
+  "tags": [
+    "parkour",
+    "four-floors"
+  ],
+  "mc": {
+    "made_for": "1.21.1",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    1,
+    1
+  ],
+  "length": {
+    "levels": 4,
+    "est_minutes": null
+  },
+  "players": [
+    1,
+    null
+  ],
+  "popularity": {
+    "downloads": 54,
+    "views": 266,
+    "source": "planetminecraft.com",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": false
+  },
+  "text_reliance": "low",
+  "success_signals": [
+    "reach_location"
+  ],
+  "source": {
+    "page": "https://www.planetminecraft.com/project/easy-parkour-6366247/"
+  },
+  "download": {
+    "method": "manual",
+    "page": "https://www.planetminecraft.com/project/easy-parkour-6366247/"
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

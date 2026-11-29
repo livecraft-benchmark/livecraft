@@ -1,0 +1,21 @@
+{
+  "scenario": {
+    "schema_version": 1,
+    "seed": 2024,
+    "world_path": "/opt/scene/world.zip",
+    "resolution": [
+      960,
+      540
+    ],
+    "gui_scale": 2,
+    "max_episode_ticks": 576000,
+    "max_action_ticks": 400,
+    "world_sha256": "8fb04c43969afad9a91e60f32f18ea6eecfeb666d0c9378764309274dc7c0f12"
+  },
+  "mainline": {
+    "setting": "stage",
+    "stage": "B",
+    "on_load": [],
+    "spec": "/opt/scene/mainline-spec.json"
+  }
+}

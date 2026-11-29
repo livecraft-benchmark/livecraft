@@ -1,0 +1,34 @@
+schema_version = "1.3"
+
+[task]
+name = "livecraft/mainline-stage-b-code"
+
+[metadata]
+category = "minecraft"
+interface = "code-mcp"
+benchmark = "livecraft/mainline-v3"
+setting = "stage"
+stage = "B"
+start_checkpoint = "S_A"
+checkpoint_origin = "generated"
+reward = "step score: tasks passed / tasks"
+
+[agent]
+user = "agent"
+timeout_sec = 7200.0
+
+[verifier]
+environment_mode = "shared"
+user = "root"
+timeout_sec = 120.0
+
+[environment]
+docker_image = "livecraft-agent:v2"
+cpus = 2
+memory_mb = 2048
+storage_mb = 20480
+
+[[environment.mcp_servers]]
+name = "minecraft"
+transport = "streamable-http"
+url = "http://minecraft:8790/mcp"

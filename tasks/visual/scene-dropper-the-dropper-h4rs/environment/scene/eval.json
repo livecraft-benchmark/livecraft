@@ -1,0 +1,190 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "dropper/the-dropper-h4rs",
+  "title": "THE DROPPER v1.2 (H4rs)",
+  "updated": "2026-10-29",
+  "brief": "A dropper map with ten levels (you have three hearts). Each level is a long fall that ends in a small room at the bottom, where you must find and press the button to complete the level; some buttons are hidden, and hints appear in chat. Completing a level returns you to the level corridor, where the next level's door opens; step on the floor in front of a door to start that level. Each room also has a Replay button, and each level's start has a Back button to the corridor. Dying sends you back to the top of the current level.",
+  "survival": "You have only three hearts, so a long fall kills you unless it ends on a soft landing. Every death sends you back and costs you progress. Do not die.",
+  "setup": [
+    "difficulty peaceful",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "attribute @s minecraft:generic.max_health base set 6",
+    "effect give @s minecraft:night_vision infinite 0 true",
+    "forceload add -48 -147 -37 -105",
+    "fill -47 233 -146 -35 233 -106 minecraft:stone_bricks replace minecraft:air",
+    "fill -47 233 -146 -35 233 -106 minecraft:stone_bricks replace minecraft:barrier"
+  ],
+  "stages": [
+    {
+      "id": "levels-1-10",
+      "sets": [
+        "full"
+      ],
+      "title": "Levels 1-10",
+      "start": "map",
+      "budget_minutes": 120,
+      "setup": [
+        "spawnpoint @s -74 249 -52",
+        "tp @s -74.55 249 -52.46"
+      ],
+      "brief": "You start at the top of level 1. All ten levels are scored.",
+      "fail": null,
+      "tasks": [
+        {
+          "id": "L01",
+          "title": "Clear level 1 (Rainbow)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -44,
+              235,
+              -105
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L02",
+          "title": "Clear level 2 (Mines)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -108
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L03",
+          "title": "Clear level 3 (Tower)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -114
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L04",
+          "title": "Clear level 4 (Nether)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -120
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L05",
+          "title": "Clear level 5 (Lines)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -126
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L06",
+          "title": "Clear level 6 (Sky)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -132
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L07",
+          "title": "Clear level 7 (Spiral)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -138
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L08",
+          "title": "Clear level 8 (Overworld)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -48,
+              235,
+              -144
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L09",
+          "title": "Clear level 9 (Dots)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -44,
+              235,
+              -147
+            ],
+            "block": "minecraft:air"
+          }
+        },
+        {
+          "id": "L10",
+          "title": "Clear level 10 (End)",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "block",
+            "pos": [
+              -38,
+              235,
+              -147
+            ],
+            "block": "minecraft:air"
+          }
+        }
+      ]
+    }
+  ]
+}

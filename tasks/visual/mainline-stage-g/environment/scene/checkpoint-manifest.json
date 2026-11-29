@@ -1,0 +1,181 @@
+{
+  "checkpoint": "S_F",
+  "seed": 2024,
+  "origin": "generated",
+  "minecraft_version": "1.21.1",
+  "world_zip": "S_F-2024.zip",
+  "world_sha256": "2ec0787b7c5aac958106fd752d6754919dad507342099242c12cb64c7e0552d2",
+  "created_at": "2026-10-23T10:26:14Z",
+  "spec_revision": "3.3",
+  "setup": [
+    {
+      "command": "gamerule spawnRadius 0",
+      "success": true,
+      "messages": [
+        "Gamerule spawnRadius is now set to: 0"
+      ]
+    },
+    {
+      "command": "weather clear 6000",
+      "success": true,
+      "messages": [
+        "Set the weather to clear"
+      ]
+    },
+    {
+      "command": "tp @s 1458.5 -18.0 -444.5",
+      "success": true,
+      "messages": [
+        "Teleported Agent to 1458.500000, -18.000000, -444.500000"
+      ]
+    },
+    {
+      "command": "clear @s",
+      "success": false,
+      "messages": [
+        "No items were found on player Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:ender_eye 12",
+      "success": true,
+      "messages": [
+        "Gave 12 [Eye of Ender] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:diamond_pickaxe 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Diamond Pickaxe] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:iron_sword 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Iron Sword] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:bow 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [Bow] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:arrow 64",
+      "success": true,
+      "messages": [
+        "Gave 64 [Arrow] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:cooked_beef 24",
+      "success": true,
+      "messages": [
+        "Gave 24 [Steak] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:cobblestone 64",
+      "success": true,
+      "messages": [
+        "Gave 64 [Cobblestone] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:torch 32",
+      "success": true,
+      "messages": [
+        "Gave 32 [Torch] to Agent"
+      ]
+    },
+    {
+      "command": "give @s minecraft:white_bed 1",
+      "success": true,
+      "messages": [
+        "Gave 1 [White Bed] to Agent"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.head with minecraft:iron_helmet",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Helmet]"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.chest with minecraft:iron_chestplate",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Chestplate]"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.legs with minecraft:iron_leggings",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Leggings]"
+      ]
+    },
+    {
+      "command": "item replace entity @s armor.feet with minecraft:iron_boots",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Iron Boots]"
+      ]
+    },
+    {
+      "command": "item replace entity @s weapon.offhand with minecraft:shield",
+      "success": true,
+      "messages": [
+        "Replaced a slot on Agent with [Shield]"
+      ]
+    },
+    {
+      "command": "time set 174000",
+      "success": true,
+      "messages": [
+        "Set the time to 174000"
+      ]
+    },
+    {
+      "command": "spawnpoint @s ~ ~ ~",
+      "success": true,
+      "messages": [
+        "Set spawn point to 1458, -18, -445 [0.0] in minecraft:overworld for Agent"
+      ]
+    },
+    {
+      "command": "effect clear @s",
+      "success": false,
+      "messages": [
+        "Target has no effects to remove"
+      ]
+    }
+  ],
+  "on_load": [],
+  "start_state": {
+    "dimension": "minecraft:overworld",
+    "pos": [
+      1458.5,
+      -18.0,
+      -444.5
+    ],
+    "respawn": {
+      "dimension": "minecraft:overworld",
+      "pos": [
+        1458.0,
+        -18.0,
+        -445.0
+      ]
+    },
+    "world_spawn": [
+      0.0,
+      70.0,
+      0.0
+    ]
+  }
+}

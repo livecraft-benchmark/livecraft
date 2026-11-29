@@ -1,0 +1,170 @@
+{
+  "schema": "scene-eval/v1",
+  "curriculum_id": "scene",
+  "spec_revision": "scene-v1",
+  "map": "pve-arena/zombie-swarm",
+  "title": "Zombie Swarm: Wave Survival 3.4 (kingzustin)",
+  "updated": "2026-10-29",
+  "brief": "Zombie wave survival. Press the button in the lobby to start; after a short countdown you are brought into a random arena with some supplies, and waves of zombies start coming, more and stronger each wave. Supply chests appear around the arena from time to time. Dying ends the game. Survive as many waves as you can.",
+  "setup": [
+    "difficulty normal",
+    "gamerule doImmediateRespawn true",
+    "gamemode adventure @s",
+    "clear @s",
+    "tp @s -65.5 7 4.5",
+    "scoreboard players set @s dead 0",
+    "forceload add -176 153",
+    "forceload add -10 172",
+    "forceload add 128 150",
+    "forceload add -86 340",
+    "data modify block 25 4 22 Command set value '/give @a[gamemode=adventure] minecraft:stone_sword[unbreakable={}] 1'",
+    "data modify block 25 4 20 Command set value '/give @a[gamemode=adventure] minecraft:splash_potion[potion_contents={potion:\"minecraft:strong_healing\"}] 2'",
+    "data modify block 25 4 18 Command set value '/give @a[gamemode=adventure,tag=healerClass] minecraft:lingering_potion[potion_contents={potion:\"minecraft:strong_healing\"}] 1'",
+    "data modify block 25 4 19 Command set value 'give @a[gamemode=adventure,tag=archerClass] minecraft:crossbow[enchantments={levels:{piercing:1,quick_charge:1}}] 1'",
+    "data modify block -4 4 13 Command set value '/give @p[tag=respawn] minecraft:stone_sword[unbreakable={}] 1'"
+  ],
+  "stages": [
+    {
+      "id": "waves",
+      "sets": [
+        "full"
+      ],
+      "title": "Wave survival",
+      "start": "map",
+      "budget_minutes": 120,
+      "brief": "Waves up to 10 are scored.",
+      "fail": {
+        "type": "stat",
+        "stat": [
+          "custom"
+        ],
+        "ids": [
+          "minecraft:deaths"
+        ],
+        "min": 1
+      },
+      "tasks": [
+        {
+          "id": "W01",
+          "title": "Survive to wave 1",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 1
+          }
+        },
+        {
+          "id": "W02",
+          "title": "Survive to wave 2",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 2
+          }
+        },
+        {
+          "id": "W03",
+          "title": "Survive to wave 3",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 3
+          }
+        },
+        {
+          "id": "W04",
+          "title": "Survive to wave 4",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 4
+          }
+        },
+        {
+          "id": "W05",
+          "title": "Survive to wave 5",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 5
+          }
+        },
+        {
+          "id": "W06",
+          "title": "Survive to wave 6",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 6
+          }
+        },
+        {
+          "id": "W07",
+          "title": "Survive to wave 7",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 7
+          }
+        },
+        {
+          "id": "W08",
+          "title": "Survive to wave 8",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 8
+          }
+        },
+        {
+          "id": "W09",
+          "title": "Survive to wave 9",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 9
+          }
+        },
+        {
+          "id": "W10",
+          "title": "Survive to wave 10",
+          "points": 10,
+          "status": "verified",
+          "check": {
+            "type": "score",
+            "holder": "Wave",
+            "objective": "stats",
+            "min": 10
+          }
+        }
+      ]
+    }
+  ]
+}

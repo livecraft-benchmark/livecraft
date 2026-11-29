@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "escape/escape-rooms-4-2",
+  "name": "Escape Rooms 4^2",
+  "creator": "Fireless007",
+  "category": "escape",
+  "artifact": "world",
+  "tags": [],
+  "mc": {
+    "made_for": "1.21",
+    "expected_compat": "ok"
+  },
+  "difficulty": [
+    2,
+    3
+  ],
+  "length": {
+    "levels": 16,
+    "est_minutes": [
+      30,
+      120
+    ]
+  },
+  "players": [
+    1,
+    4
+  ],
+  "popularity": {
+    "downloads": 39172,
+    "views": null,
+    "source": "curseforge",
+    "as_of": "2026-10"
+  },
+  "requirements": {
+    "resource_pack": "none",
+    "mods": [],
+    "command_blocks": null
+  },
+  "text_reliance": "medium",
+  "success_signals": [
+    "room_cleared",
+    "reach_location"
+  ],
+  "source": {
+    "page": "https://www.curseforge.com/minecraft/worlds/escape-rooms-4-2"
+  },
+  "download": {
+    "method": "curseforge",
+    "project_id": 615677,
+    "file_id": 5585601
+  },
+  "license": {
+    "redistribution": "unknown",
+    "note": "All rights remain with the map creator; see source.page."
+  }
+}

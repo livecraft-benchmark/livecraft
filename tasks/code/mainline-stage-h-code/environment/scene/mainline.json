@@ -1,0 +1,8 @@
+{
+  "setting": "stage",
+  "stage": "H",
+  "on_load": [
+    "end_spawn_platform"
+  ],
+  "spec": "/opt/scene/mainline-spec.json"
+}
