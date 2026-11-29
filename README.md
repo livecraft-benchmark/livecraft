@@ -151,6 +151,8 @@ python3.12 -m venv .venv && .venv/bin/pip install harbor==0.24.0 && export PATH=
 pip install -U huggingface_hub
 hf download livecraft-benchmark/livecraft-maps --repo-type dataset --local-dir livecraft-maps
 python3 scripts/fetch_maps.py --from livecraft-maps
+#    Without the hf tool, download and install in one step:
+#    python3 scripts/fetch_maps.py --url https://huggingface.co/datasets/livecraft-benchmark/livecraft-maps/resolve/main
 
 # 4. Check the installation without a model: start tasks, run their verifiers, expect valid runs with reward 0.
 python3 -I -B harbor/checks/startup_check.py --only mainline-stage-a scene-maze-amazeing
