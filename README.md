@@ -24,8 +24,7 @@
   <a href="https://livecraft-benchmark.github.io/#leaderboard"><b>Leaderboard</b></a> ·
   <a href="https://livecraft-benchmark.github.io/tasks.html"><b>Task gallery</b></a> ·
   <a href="https://huggingface.co/datasets/livecraft-benchmark/livecraft-maps"><b>Maps on Hugging Face</b></a> ·
-  <a href="#quick-start"><b>Quick start</b></a> ·
-  <a href="#citation"><b>Citation</b></a>
+  <a href="#quick-start"><b>Quick start</b></a>
 </p>
 
 <img src="assets/teaser.gif" alt="Six recordings of agent runs: the dragon fight, the Nether, a parkour course, a dropper, a combat map and a one-block survival map" width="100%">
@@ -217,17 +216,6 @@ The environment can also be used as a library outside Harbor; see [core/README.m
 
 ```bash
 cd core && python3 -m venv .venv && .venv/bin/pip install -e ".[test]" && .venv/bin/python -m pytest
-```
-
-## Citation
-
-```bibtex
-@misc{livecraft2026,
-  title  = {LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds},
-  author = {Xie, Chengxing and Hong, Deyao and Zhu, Erle and Su, Mingyu and Yang, Tongkai and Wang, Hongning},
-  year   = {2026},
-  note   = {Paper in preparation}
-}
 ```
 
 ## License and acknowledgements
