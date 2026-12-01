@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://livecraft-benchmark.github.io/"><img alt="Project page" src="https://img.shields.io/badge/Project-Page-2B74C4?style=flat-square"></a>
-  <img alt="Paper: coming soon" src="https://img.shields.io/badge/Paper-coming%20soon-8593A0?style=flat-square">
+  <a href="https://arxiv.org/abs/2611.40397"><img alt="Paper on arXiv" src="https://img.shields.io/badge/arXiv-2611.40397-B31B1B?style=flat-square"></a>
   <a href="https://huggingface.co/datasets/livecraft-benchmark/livecraft-maps"><img alt="Dataset: 70 maps on Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-70%20maps-BF9A3F?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-5FA06D?style=flat-square"></a>
   <img alt="Minecraft Java 1.21.1" src="https://img.shields.io/badge/Minecraft-Java%201.21.1-4F9F93?style=flat-square">
@@ -24,7 +24,8 @@
   <a href="https://livecraft-benchmark.github.io/#leaderboard"><b>Leaderboard</b></a> ·
   <a href="https://livecraft-benchmark.github.io/tasks.html"><b>Task gallery</b></a> ·
   <a href="https://huggingface.co/datasets/livecraft-benchmark/livecraft-maps"><b>Maps on Hugging Face</b></a> ·
-  <a href="#quick-start"><b>Quick start</b></a>
+  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="#citation"><b>Citation</b></a>
 </p>
 
 <img src="assets/teaser.gif" alt="Six recordings of agent runs: the dragon fight, the Nether, a parkour course, a dropper, a combat map and a one-block survival map" width="100%">
@@ -216,6 +217,20 @@ The environment can also be used as a library outside Harbor; see [core/README.m
 
 ```bash
 cd core && python3 -m venv .venv && .venv/bin/pip install -e ".[test]" && .venv/bin/python -m pytest
+```
+
+## Citation
+
+```bibtex
+@misc{xie2026livecraft,
+  title         = {LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds},
+  author        = {Xie, Chengxing and Hong, Deyao and Zhu, Erle and Su, Mingyu and Yang, Tongkai and Wang, Hongning},
+  year          = {2026},
+  eprint        = {2611.40397},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.40397}
+}
 ```
 
 ## License and acknowledgements
